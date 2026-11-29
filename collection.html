@@ -13,15 +13,65 @@
 <body>
 
     <!---------------- HEADER -------------->
-    <header>
+    <header class="header">
+        <nav class="header__nav">
+            <ul class="header__logo">
+                <li><a href="index.html" class="heading-h3">ARCHI</a></li>
+                <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+            </ul>
 
+            <div id="popup-menu">
+                <div class="popup-menu__top">
+                    <a href="index.html" class="heading-h3">ARCHIE</a>
+                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                </div>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
+                    <li><a class="menu-link" href="#">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
+                    <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
+                </ul>
+                <div class="span-row">
+                    <a class="span" href="#">INSTAGRAM</a>
+                    <a class="span" href="#">¿ALGO QUE AÑADIR?</a>
+                </div>
+            </div>
+        </nav>
     </header>
 
-
     <main>
-        <section class="collection section">
-            <div class="collection__block block">
-                <div class="image__content collection__content">
+        <!---------------- HERO -------------->
+        <section class="hero-small section">
+            <div class="hero-small__block block">
+                <div class="title collection__title hero-small__title">
+                    <div class="title-row">
+                        <h2 class="mono">TODO LO QUE</h2>
+                        <h2 class="mono">NO SABÍAS</h2>
+                    </div>
+                    <div class="title-row">
+                        <h2 class="mono">QUE NECESITABAS</h2>
+                        <h2 class="mono">SABER</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!---------------- FILTROS -------------->
+        <section class="filtros section">
+            <div class="filtros__block block">
+                <ul class="filtros__list">
+                    <li><a href="#">MÁS RECIENTES</a></li>
+                    <li><a href="#">MÁS ANTIGUOS</a></li>
+                    <li><a href="#">FAVORITOS</a></li>
+                    <li><a href="#">??????</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!---------------- ARCHIVOS -------------->
+        <section class="archivos section">
+            <div class="archivos__block block">
+                <div class="image__content image__content--text archivos__content">
                     <picture class="picture">
                         <source srcset="media/Collection-1.avif" type="image/avif">
                         <source srcset="media/Collection-1.webp" type="image/webp">
@@ -32,7 +82,8 @@
                         <source srcset="media/Collection-1-hover.webp" type="image/webp">
                         <img class="image image-hover" src="media/Collection-1-hover.jpg">
                     </picture>
-                    <div class="title collection__title">
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
                         <div class="title-row">
                             <h4>EL DRAMA</h4>
                             <h4>ESTÉTICO</h4>
@@ -45,6 +96,569 @@
                         </div>
                     </div>
                 </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-2.avif" type="image/avif">
+                        <source srcset="media/Collection-2.webp" type="image/webp">
+                        <img class="image" src="media/Collection-2.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-2-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-2-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-2-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-3.avif" type="image/avif">
+                        <source srcset="media/Collection-3.webp" type="image/webp">
+                        <img class="image" src="media/Collection-3.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-3-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-3-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-3-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-4.avif" type="image/avif">
+                        <source srcset="media/Collection-4.webp" type="image/webp">
+                        <img class="image" src="media/Collection-4.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-4-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-4-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-4-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-5.avif" type="image/avif">
+                        <source srcset="media/Collection-5.webp" type="image/webp">
+                        <img class="image" src="media/Collection-5.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-5-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-5-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-5-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-6.avif" type="image/avif">
+                        <source srcset="media/Collection-6.webp" type="image/webp">
+                        <img class="image" src="media/Collection-6.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-6-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-6-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-6-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-7.avif" type="image/avif">
+                        <source srcset="media/Collection-7.webp" type="image/webp">
+                        <img class="image" src="media/Collection-7.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-7-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-7-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-7-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-8.avif" type="image/avif">
+                        <source srcset="media/Collection-8.webp" type="image/webp">
+                        <img class="image" src="media/Collection-8.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-8-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-8-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-8-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-9.avif" type="image/avif">
+                        <source srcset="media/Collection-9.webp" type="image/webp">
+                        <img class="image" src="media/Collection-9.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-9-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-9-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-9-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-10.avif" type="image/avif">
+                        <source srcset="media/Collection-10.webp" type="image/webp">
+                        <img class="image" src="media/Collection-10.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-10-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-10-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-10-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-11.avif" type="image/avif">
+                        <source srcset="media/Collection-11.webp" type="image/webp">
+                        <img class="image" src="media/Collection-11.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-11-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-11-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-11-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-12.avif" type="image/avif">
+                        <source srcset="media/Collection-12.webp" type="image/webp">
+                        <img class="image" src="media/Collection-12.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-12-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-12-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-12-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-13.avif" type="image/avif">
+                        <source srcset="media/Collection-13.webp" type="image/webp">
+                        <img class="image" src="media/Collection-13.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-13-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-13-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-13-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-14.avif" type="image/avif">
+                        <source srcset="media/Collection-14.webp" type="image/webp">
+                        <img class="image" src="media/Collection-14.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-14-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-14-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-14-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-15.avif" type="image/avif">
+                        <source srcset="media/Collection-15.webp" type="image/webp">
+                        <img class="image" src="media/Collection-15.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-15-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-15-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-15-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-16.avif" type="image/avif">
+                        <source srcset="media/Collection-16.webp" type="image/webp">
+                        <img class="image" src="media/Collection-16.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-16-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-16-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-16-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-17.avif" type="image/avif">
+                        <source srcset="media/Collection-17.webp" type="image/webp">
+                        <img class="image" src="media/Collection-17.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-17-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-17-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-17-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-18.avif" type="image/avif">
+                        <source srcset="media/Collection-18.webp" type="image/webp">
+                        <img class="image" src="media/Collection-18.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-18-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-18-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-18-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-19.avif" type="image/avif">
+                        <source srcset="media/Collection-19.webp" type="image/webp">
+                        <img class="image" src="media/Collection-19.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-19-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-19-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-19-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-20.avif" type="image/avif">
+                        <source srcset="media/Collection-20.webp" type="image/webp">
+                        <img class="image" src="media/Collection-20.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-21-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-21-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-21-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-21.avif" type="image/avif">
+                        <source srcset="media/Collection-21.webp" type="image/webp">
+                        <img class="image" src="media/Collection-21.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-21-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-21-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-21-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-22.avif" type="image/avif">
+                        <source srcset="media/Collection-22.webp" type="image/webp">
+                        <img class="image" src="media/Collection-22.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-22-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-22-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-22-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-23.avif" type="image/avif">
+                        <source srcset="media/Collection-23.webp" type="image/webp">
+                        <img class="image" src="media/Collection-23.jpg">
+                    </picture>
+                    <picture>
+                        <source srcset="media/Collection-23-hover.avif" type="image/avif">
+                        <source srcset="media/Collection-23-hover.webp" type="image/webp">
+                        <img class="image image-hover" src="media/Collection-23-hover.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>ARCHIVO Nº-23</span>
+                        <div class="title-row">
+                            <h4>EL DRAMA</h4>
+                            <h4>ESTÉTICO</h4>
+                            <h4>DE LOS</h4>
+                        </div>
+                        <div class="title-row">
+                            <h4>CONTENEDORES</h4>
+                            <h4>DE</h4>
+                            <h4>BASURA</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="image__content image__content--text archivos__content">
+                    <picture class="picture">
+                        <source srcset="media/Collection-24.avif" type="image/avif">
+                        <source srcset="media/Collection-24.webp" type="image/webp">
+                        <img class="image" src="media/Collection-24.jpg">
+                    </picture>
+                    <div class="title archivos__title">
+                        <span>??????</span>
+                    </div>
+                </div>
+
+
+
             </div>
         </section>
     </main>
@@ -77,7 +691,9 @@
                             <h2>AÑADIR?</h2>
                         </div>
                     </div>
-                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
+                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos
+                        conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia.
+                        Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
                 </div>
 
                 <form class="form" action="#" method="post">

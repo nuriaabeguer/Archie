@@ -43,13 +43,13 @@
     --font-h3: 600 clamp(1rem, 5vw, 1.5rem) "Overused Grotesk", sans-serif;
     --font-h3-mono: 400 clamp(1rem, 5vw, 1.5rem) "IBM Plex Mono", monospace;
 
-    --font-h4: 500 1.125rem "Overused Grotesk", sans-serif;
+    --font-h4: 500 1rem "Overused Grotesk", sans-serif;
 
     --font-p: 300 1.125rem "Overused Grotesk", sans-serif;
     --font-p-mono: 400 1.125rem "IBM Plex Mono", monospace;
 
     --font-link: 300 1rem "IBM Plex Mono", monospace;
-    --font-menu-link: 300 clamp(1.5rem, 5vw, 2rem) "IBM Plex Mono", monospace;
+    --font-menu-link: 300 clamp(2rem, 5vw, 4rem) "IBM Plex Mono", monospace;
 
     --font-span: 200 1rem "IBM Plex Mono", monospace;
 }
@@ -294,11 +294,102 @@ label {
     }
 }
 
+.image__content--text {
+    .title {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+
+        padding: var(--size-xxs);
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+
+        opacity: 0;
+        transition: opacity 300ms;
+    }
+
+    &:hover {
+        .image-hover,
+        .title {
+            opacity: 100%;
+        }
+    }
+}
+
+
 
 
 /****************************************************/
 /********************** HEADER **********************/
 /****************************************************/
+
+.header {
+    padding: var(--size-md) var(--size-xl);
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header__nav {
+}
+
+.header__logo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.burger {
+
+}
+
+
+/********************** POP UP **********************/
+
+#popup-menu {
+    background-color: var(--color-light);
+    height: 100vh;
+    width: 100vw;
+
+    padding: var(--size-md) var(--size-xl);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: none;
+
+    &:target {
+        display: flex;
+    }
+}
+
+.popup-menu__top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.popup-menu__nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-md);
+}
+
+
+.anim-appear {
+    animation-name: appear;
+    animation-timing-function: linear;
+    animation-timeline: view(block 90% 0%);
+}
 
 
 
@@ -440,6 +531,17 @@ label {
     right: 1%;
     z-index: 0;
 }
+
+
+
+
+
+/********************** HERO SMALL **********************/
+
+.hero-small__block {
+    padding: var(--size-xxl);
+}
+
 
 
 
@@ -725,6 +827,11 @@ label {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    order: 1;
+
+    @media (max-width: 768px) {
+        order: 2;
+    }
 }
 
 .footer__social, .footer__links {
@@ -744,6 +851,11 @@ label {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    order: 2;
+
+    @media (max-width: 768px) {
+        order: 1;
+    }
 }
 
 .footer__content {
@@ -767,13 +879,188 @@ label {
     display: flex;
     flex-direction: column;
     gap: var(--size-xl);
-
 }
 
 .form__block {
     display: flex;
     flex-direction: column;
     gap: var(--size-xxs);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**************************************************************/
+/********************** PÁGINA COLECCIÓN **********************/
+/**************************************************************/
+
+/********************** FILTROS **********************/
+
+.filtros {
+    background-color: var(--color-yellow);
+}
+
+.filtros__block {
+
+}
+
+.filtros__list {
+    display: flex;
+    justify-content: center;
+    gap: var(--size-xxl);
+}
+
+
+
+/********************** ARCHIVOS **********************/
+
+
+.archivos__block {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--size-md);
+}
+
+
+/******** FILA 1 *******/
+
+.archivos__content:nth-child(1) {
+    grid-column: 1 / 4;
+}
+
+.archivos__content:nth-child(2) {
+    grid-column: 4 / 7;
+}
+
+.archivos__content:nth-child(3) {
+    grid-column: 10 / 13;
+}
+
+
+
+/******** FILA 2 *******/
+
+.archivos__content:nth-child(4) {
+    grid-column: 1 / 4;
+}
+
+.archivos__content:nth-child(5) {
+    grid-column: 6 / 9;
+}
+
+.archivos__content:nth-child(6) {
+    grid-column: 9 / 12;
+}
+
+
+
+
+/******** FILA 3 *******/
+
+.archivos__content:nth-child(7) {
+    grid-column: 2 / 5;
+}
+
+.archivos__content:nth-child(8) {
+    grid-column: 5 / 8;
+}
+
+.archivos__content:nth-child(9) {
+    grid-column: 10 / 13;
+}
+
+
+
+
+/******** FILA 4 *******/
+
+.archivos__content:nth-child(10) {
+    grid-column: 1 / 4;
+}
+
+.archivos__content:nth-child(11) {
+    grid-column: 4 / 7;
+}
+
+.archivos__content:nth-child(12) {
+    grid-column: 8 / 11;
+}
+
+
+
+/******** FILA 5 *******/
+
+.archivos__content:nth-child(13) {
+    grid-column: 4 / 7;
+}
+
+.archivos__content:nth-child(14) {
+    grid-column: 7 / 10;
+}
+
+.archivos__content:nth-child(15) {
+    grid-column: 10 / 13;
+}
+
+
+
+
+/******** FILA 6 *******/
+
+.archivos__content:nth-child(16) {
+    grid-column: 2 / 5;
+}
+
+.archivos__content:nth-child(17) {
+    grid-column: 5 / 8;
+}
+
+.archivos__content:nth-child(18) {
+    grid-column: 10 / 13;
+}
+
+
+
+
+
+
+/******** FILA 7 *******/
+
+.archivos__content:nth-child(19) {
+    grid-column: 1 / 4;
+}
+
+.archivos__content:nth-child(20) {
+    grid-column: 6 / 9;
+}
+
+.archivos__content:nth-child(21) {
+    grid-column: 9 / 12;
+}
+
+
+
+/******** FILA 8 *******/
+
+.archivos__content:nth-child(22) {
+    grid-column: 1 / 4;
+}
+
+.archivos__content:nth-child(23) {
+    grid-column: 4 / 7;
+}
+
+.archivos__content:nth-child(24) {
+    grid-column: 10 / 13;
 }
 
 
@@ -790,4 +1077,3 @@ label {
 
     --size-block: 1280px;
 */
-
