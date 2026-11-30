@@ -815,7 +815,7 @@ label {
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
     gap: var(--size-xl);
 
     @media (max-width: 768px) {
