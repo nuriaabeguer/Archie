@@ -11,29 +11,52 @@
 </head>
 
 <body>
-    <header>
+    <!---------------- HEADER -------------->
+    <header class="header">
+        <nav class="header__nav">
+            <ul class="header__logo">
+                <li><a href="index.html" class="heading-h3">ARCHI</a></li>
+                <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+            </ul>
 
+            <div id="popup-menu">
+                <div class="popup-menu__top">
+                    <a href="index.html" class="heading-h3">ARCHIE</a>
+                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                </div>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
+                    <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
+                    <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
+                </ul>
+                <div class="span-row">
+                    <a class="span" href="#">INSTAGRAM</a>
+                    <a class="span" >¿ALGO QUE AÑADIR?</a>
+                </div>
+            </div>
+        </nav>
     </header>
     <main>
         <!---------------- HERO-ABOUT ---------------->
         <section class="hero-about section">
             <div class="hero-about__block block">
-                <picture>
+                <picture class="hero-about__mosca">
                     <source srcset="media/Mosca.avif" type="image/avif">
                     <source srcset="media/Mosca.webp" type="image/webp">
                     <img class="mosca" src="media/Mosca.png">
                 </picture>
-                <div class="hero-about__title">
-                    <div class="hero-about__title-row">
+                <div class="title">
+                    <div class="title-row">
                         <h2 class="heading-h1">NO SABEMOS</h2>
                         <h2 class="heading-h1">MUY BIEN</h2>
                     </div>
-                    <div class="hero-about__title-row">
+                    <div class="title-row">
                         <h2 class="heading-h1">QUE</h2>
                         <h2 class="heading-h1">ESTAMOS HACIENDO</h2>
                     </div>
                 </div>
-                <p class="font-p-mono">Pero tenemos preguntas. Y, aparentemente, muchas cosas que contarte...</p>
+                <h3 class="mono">Pero tenemos preguntas. Y, aparentemente, muchas cosas que contarte...</h3>
             </div>
         </section>
 
@@ -41,7 +64,6 @@
         <section class="introduction section">
             <div class="introduction__block block">
                 <div class="postits__group">
-                    <img>
                     <picture>
                         <source srcset="media/hero-postit-amarillo-1.avif" type="image/avif">
                         <source srcset="media/hero-postit-amarillo-1.webp" type="image/webp">
@@ -57,7 +79,35 @@
                 </div>
                 <div class="introduction__content">
                     <p>No tenemos todas las respuestas, ni siquiera estamos seguros de tener las preguntas adecuadas, aunque eso tampoco parece habernos impedido llegar hasta aquí, porque, al parecer, cuando uno siente curiosidad por algo, lo último que debería hacer es intentar ignorarlo. </p>
-                    <p>Así que aquí estamos, intentando explicar qué estamos haciendo. Una tarea que, si somos sinceros, probablemente habría sido mucho más sencilla si hubiésemos sabido responder a esa pregunta antes de empezar.</p>
+                    <div class="content__aparte">
+                        <p>Así que aquí estamos, intentando explicar qué estamos haciendo.</p>
+                        <p>Una tarea que, si somos sinceros, probablemente habría sido mucho más sencilla si hubiésemos sabido responder a esa pregunta antes de empezar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!---------------- INVESTIGATION ---------------->
+        <section class="investigation section">
+            <div class="investigation__block block">
+                <div class="investigation__content">
+                    <h3 class="heading-h2 mono uppercase">La investigación: el principio del desastre</h3>
+                    <p>Todo empezó con unas preguntas bastante sencillas que, como suele ocurrir cuando uno empieza a hacerse preguntas, acabaron convirtiéndose en otras preguntas, que a su vez dieron lugar a nuevas preguntas y así sucesivamente hasta que un día nos encontramos leyendo sobre la historia de las farolas a las dos de la mañana, sin saber muy bien qué había pasado ni en qué momento habíamos perdido el control de nuestras vidas, pero con una cantidad de información sobre alumbrado público que, sinceramente, no le deseamos a nadie.</p>
+                    <p>Investigamos, leemos, buscamos, abrimos 37 pestañas y, cuando creemos que por fin hemos encontrado lo que buscábamos, aparece una referencia a otra cosa que nos parece todavía más interesante, así que abrimos otra pestaña, y luego otra, y luego otra más, hasta que el navegador empieza a parecerse a una investigación policial y nosotros a una persona que necesita urgentemente salir a tocar un poco de césped.</p>
+                </div>
+                <div class="postits__group">
+                    <picture>
+                        <source srcset="media/hero-postit-amarillo-1.avif" type="image/avif">
+                        <source srcset="media/hero-postit-amarillo-1.webp" type="image/webp">
+                        <img class="postit__about about__silla" src="media/hero-postit-amarillo-1.jpg">
+                    </picture>
+                    <div class="postit__about about__verde-top">
+                        <img src="media/hero-postit-verde.svg">
+                    </div>
+                    <div class="postit__about about__negro-top">
+                        <img src="media/hero-postit-negro-2.svg">
+                    </div>
+                    <img>
                 </div>
             </div>
         </section>
@@ -65,15 +115,49 @@
         <!---------------- INTERESES ---------------->
         <section class="intereses section">
             <div class="intereses__block block">
-                <h3 class="heading-h2-mono">¿Qué nos interesa?: básicamente, todo</h3>
+                <h3 class="heading-h2 mono uppercase">¿Qué nos interesa?: básicamente, todo</h3>
                 <p>Y es que quizá la curiosidad sea precisamente eso, una incapacidad bastante incómoda para dejar las cosas como están, una necesidad de rascar un poquito más, de mirar debajo de la alfombra, detrás del cuadro y dentro de ese cajón que todo el mundo tiene en casa y en el que conviven pilas gastadas, cables misteriosos y garantías de electrodomésticos que ya no existen.</p>
-                <p>Tal vez por eso nos interesan tanto la historia, el arte, el diseño, la cultura y todas esas cosas que parecen perfectamente normales hasta que alguien decide hacer una pregunta que nadie había pedido, porque entonces resulta que detrás de una farola hay siglos de historia, detrás de una silla puede haber un señor con problemas de ego,  y detrás de una mosca pintada puede haber todo un debate sobre el virtuosismo artístico del siglo XV. En definitiva, nos interesan las cosas que probablemente nunca habías pensado investigar, pero que, una vez descubiertas, ya no puedes dejar de pensar.</p>
+                <p class="text__content">Tal vez por eso nos interesan tanto la historia, el arte, el diseño, la cultura y todas esas cosas que parecen perfectamente normales hasta que alguien decide hacer una pregunta que nadie había pedido, porque entonces resulta que detrás de una farola hay siglos de historia, detrás de una silla puede haber un señor con problemas de ego,  y detrás de una mosca pintada puede haber todo un debate sobre el virtuosismo artístico del siglo XV. En definitiva, nos interesan las cosas que probablemente nunca habías pensado investigar, pero que, una vez descubiertas, ya no puedes dejar de pensar.</p>
             </div>
         </section>
+
+
+        <!---------------- FILOSOFIA ---------------->
+        <section class="filosofia section">
+            <div class="filosofia__block block">
+                <h3 class="heading-h2 mono uppercase filosofia__title">Nuestra filosofía:</h3>
+                <div class="filosofia__content">
+                <p>No prometemos cambiarte la vida, ni hacerte una persona mejor, ni proporcionarte herramientas para alcanzar tu máximo potencial, porque bastante tenemos con intentar averiguar por qué los romanos tenían establecimientos de comida para llevar.</p>
+                <p>Como mucho, podemos cambiarte el tema de conversación y conseguir que seas esa persona que interrumpe una cena para explicar que Cleopatra tuvo una vida sentimental bastante más complicada que la de Tamara Falcó.</p>
+                </div>
+                <div class="about__cuño" >
+                    <img src="media/about-cuño.svg" alt="cuño">
+                </div>
+                <p class="filosofia__content-bottom">Tampoco somos una enciclopedia, ni un museo, ni un comité internacional de expertos en cosas que no le importan a nadie, aunque a veces nos comportemos como si nos hubiesen encargado elaborar un informe de quinientas páginas sobre la historia de una silla plegable. Nos gusta el cotilleo, sí, pero también nos gustan los datos reales, así que intentamos documentar lo que contamos, contrastar las historias y no venderte una leyenda como si fuera un hecho histórico, porque ya hay suficientes problemas ahí fuera como para inventarnos otros.</p>
+            </div>
+        </section>
+
+        <!---------------- FINAL ---------------->
+        <section class="final section">
+            <div class="final__block block">
+                <picture class="final__left">
+                    <source srcset="media/About-Final.avif" type="image/avif">
+                    <source srcset="media/About-Final.webp" type="image/webp">
+                    <img class="about-final" src="media/About-Final.jpeg">
+                </picture>
+                <div class="final__right">
+                    <h3 class="heading-h2 mono uppercase filosofia__title">ya que has llegado hasta aquí...</h3>
+                    <p>En fin, que después de todo este recorrido quizá sigas sin tener muy claro qué es ARCHIE, y tampoco podemos culparte, porque llevamos unos cuantos párrafos intentando explicarlo y no estamos seguros de haberlo conseguido. Lo que sí podemos decirte es que aquí encontrarás historias, datos inútiles, dramas históricos, personajes cuestionables y alguna que otra obsesión que se nos ha ido bastante de las manos. Así que pasa, cotillea y quédate un rato, que para eso hemos abierto todas estas pestañas.</p>
+                    <p>Y si al terminar te preguntas cómo has llegado hasta aquí, calma, respira, mira a tu alrededor y bebe agua. Nosotros tampoco sabemos muy bien cómo.</p>
+                    <a class="btn btn-light" href="collection.html">DESCUBRIR</a>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!---------------- FOOTER ---------------->
-    <footer class="footer">
+    <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__left">
                 <ul class="footer__links">
@@ -92,15 +176,17 @@
                 <div class="footer__content">
                     <div class="form__title">
                         <div class="form__title-row">
-                            <h3 class="heading-h2">¿TIENES</h3>
-                            <h3 class="heading-h2">ALGO</h3>
+                            <h2>¿TIENES</h2>
+                            <h2>ALGO</h2>
                         </div>
                         <div class="form__title-row">
-                            <h3 class="heading-h2">MÁS QUE</h3>
-                            <h3 class="heading-h2">AÑADIR?</h3>
+                            <h2>MÁS QUE</h2>
+                            <h2>AÑADIR?</h2>
                         </div>
                     </div>
-                    <p>¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
+                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos
+                        conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia.
+                        Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
                 </div>
 
                 <form class="form" action="#" method="post">

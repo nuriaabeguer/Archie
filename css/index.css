@@ -35,7 +35,7 @@
 
 
     /********** FONTS **********/    
-    --font-h1: 400 clamp(3rem, 5vw, 6rem) "IBM Plex Mono", monospace;
+    --font-h1: 400 clamp(2rem, 5vw, 6rem) "IBM Plex Mono", monospace;
 
     --font-h2: 600 clamp(1.5rem, 5vw, 3rem) "Overused Grotesk", sans-serif;
     --font-h2-mono: 400 clamp(2rem, 5vw, 2.5rem) "IBM Plex Mono", monospace;
@@ -54,6 +54,14 @@
     --font-span: 200 1rem "IBM Plex Mono", monospace;
 }
 
+
+
+/********************** ANIMATION **********************/
+.anim-appear {
+    animation-name: appear;
+    animation-timing-function: linear;
+    animation-timeline: view(block 90% 0%);
+}
 
 
 /********************** GENERAL **********************/
@@ -199,6 +207,9 @@ a.menu-link {
 }
 
 
+.uppercase {
+    text-transform: uppercase;
+}
 
 
 /********** FORM **********/
@@ -757,6 +768,9 @@ label {
 
 .about {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .about__block {
@@ -815,11 +829,12 @@ label {
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
     gap: var(--size-xl);
 
     @media (max-width: 768px) {
         grid-template-columns: repeat(1, 1fr);
+        gap: var(--size-xxl);
     }
 }
 
@@ -827,10 +842,9 @@ label {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    order: 1;
 
     @media (max-width: 768px) {
-        order: 2;
+        order: -1;
     }
 }
 
@@ -851,11 +865,6 @@ label {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    order: 2;
-
-    @media (max-width: 768px) {
-        order: 1;
-    }
 }
 
 .footer__content {
@@ -928,6 +937,11 @@ label {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     gap: var(--size-md);
+
+
+    @media (max-width: 768px) {
+        grid-template-columns: repeat(2, 1fr)
+    }
 }
 
 
@@ -1062,6 +1076,220 @@ label {
 .archivos__content:nth-child(24) {
     grid-column: 10 / 13;
 }
+
+
+
+
+
+
+
+
+
+
+/**************************************************************/
+/************************ PÁGINA ABOUT ************************/
+/**************************************************************/
+
+/********************** HERO **********************/
+.hero-about__block {
+    position: relative;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--size-xxl);
+
+}
+
+.hero-about__mosca {
+    mix-blend-mode: multiply;
+    width: 147px;
+
+    position: absolute;
+    top: 30%;
+    left: 20%;
+}
+
+
+/********************** INTRODUCTION **********************/
+.introduction {
+
+}
+
+.introduction__block {
+    display: flex;
+    gap: var(--size-lg);
+
+    flex-wrap: wrap;
+
+
+}
+
+.postits__group {
+    position: relative;
+    min-height: 300px;
+
+    flex: 1 1 300px;
+}
+
+.postit__about {
+    position: absolute;
+    width: 15.625rem;
+}
+
+
+.about__silla {
+    bottom: -9%;
+    left: 20%;
+    transform: rotate(-5deg);
+    z-index: 1;
+}
+
+.about__verde-top {
+    top: 0;
+    left: 0;
+}
+
+.about__negro-top {
+    bottom: 5%;
+    right: 10%;
+    transform: rotate(16.149deg);
+}
+
+
+
+.introduction__content {
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    flex: 1 1 350px;
+}
+
+.content__aparte {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-xs);
+}
+
+
+
+/********************** INVESTIGATION **********************/
+
+.investigation__block {
+    display: flex;
+    gap: var(--size-lg);
+
+    flex-wrap: wrap;
+}
+
+.investigation__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-md);
+
+    flex: 1 1 350px;
+}
+
+.postits__group {
+    flex: 3 1 350px;
+}
+
+
+
+/********************** INTERESES **********************/
+
+.intereses {
+    background-color: var(--color-yellow);
+}
+
+.intereses__block {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--size-md);
+}
+
+.text__content:nth-child(3) {
+    grid-column: span 2;
+}
+
+
+
+
+/********************** FILOSOFIA **********************/
+
+
+.filosofia {
+
+}
+
+.filosofia__block {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--size-md);
+}
+
+.filosofia__title {
+    grid-column: span 2;
+}
+
+.filosofia__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.about__cuño {
+    display: flex;
+    justify-content: center;
+    transform: rotate(15deg);
+
+}
+
+.filosofia__content-bottom {
+    grid-column: span 2;
+}
+
+
+
+
+
+
+/********************** FINAL **********************/
+
+
+.final {
+
+}
+
+.final__block {
+    display: flex;
+    gap: var(--size-lg)
+
+}
+
+.about-final {
+
+}
+
+.final__left {
+    flex: 1 1;
+}
+
+.final__right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--size-lg);
+    flex: 1 1;
+}
+
+
 
 
 
