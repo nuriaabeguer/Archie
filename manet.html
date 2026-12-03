@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCHIE</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
+    <link rel="icon" href="media/Favicon.svg">
+</head>
+
+<body>
+
+    <!---------------- HEADER -------------->
+    <header class="header">
+        <nav class="header__nav">
+            <ul class="header__logo">
+                <li><a href="index.html" class="heading-h3">ARCHI</a></li>
+                <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+            </ul>
+
+            <div id="popup-menu">
+                <div class="popup-menu__top">
+                    <a href="index.html" class="heading-h3">ARCHIE</a>
+                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                </div>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
+                    <li><a class="menu-link" href="#">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
+                    <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
+                </ul>
+                <div class="span-row">
+                    <a class="span" href="#">INSTAGRAM</a>
+                    <a class="span" href="#">¿ALGO QUE AÑADIR?</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <main>
+        
+    </main>
+
+
+
+
+
+    <!---------------- FOOTER ---------------->
+    <footer class="footer section">
+        <div class="footer__block block">
+            <div class="footer__left">
+                <ul class="footer__links">
+                    <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
+                </ul>
+                <ul class="footer__social">
+                    <li><span>SÍGUENOS</span></li>
+                    <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
+                </ul>
+                <a class="heading-h1 logo__footer" href="#">ARCHIE</a>
+            </div>
+            <div class="footer__right">
+                <div class="footer__content">
+                    <div class="form__title">
+                        <div class="form__title-row">
+                            <h2>¿TIENES</h2>
+                            <h2>ALGO</h2>
+                        </div>
+                        <div class="form__title-row">
+                            <h2>MÁS QUE</h2>
+                            <h2>AÑADIR?</h2>
+                        </div>
+                    </div>
+                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
+                </div>
+
+                <form class="form" action="#" method="post">
+                    <div class="form__block">
+                        <div class="form__field">
+                            <label for="name">Nombre</label>
+                            <input id="name" name="name" type="text" placeholder="Nombre" required>
+                        </div>
+                        <div class="form__field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form__field">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" placeholder="Mensaje" rows="4" required></textarea>
+                        </div>
+                        <div class="form__field">
+                            <label for="source">Fuente</label>
+                            <input id="source" name="source" type="url" placeholder="Fuente" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-light">ENVIAR</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
