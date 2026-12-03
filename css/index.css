@@ -93,9 +93,7 @@ ul, ol {
 }
 
 
-
 /********************** COMPONENTS **********************/
-
 /********** ENCABEZADOS **********/
 
 h1, .heading-h1 {
@@ -128,8 +126,6 @@ h4, .heading-h4 {
     letter-spacing: .15rem;
 }
 
-
-
 /********** TEXTOS **********/
 span, .span {
     font: var(--font-span);
@@ -147,8 +143,6 @@ p.mono {
     text-align: justify;
     letter-spacing: .1125rem;
 }
-
-
 
 
 /********** BOTONES **********/
@@ -215,7 +209,6 @@ a.menu-link {
     text-transform: uppercase;
 }
 
-
 /********** FORM **********/
 
 input, textarea {
@@ -256,7 +249,6 @@ label {
 
 
 
-
 /********** SECCIONES & BLOQUES **********/
 
 .section {
@@ -270,9 +262,6 @@ label {
     margin: 0 auto;
 
 }
-
-
-
 
 /********** ROWS **********/
 
@@ -288,8 +277,6 @@ label {
 
     z-index: 1;
 }
-
-
 
 /********** IMÁGENES **********/
 
@@ -335,6 +322,9 @@ label {
         }
     }
 }
+
+
+
 
 
 
@@ -409,12 +399,6 @@ label {
     animation-timing-function: linear;
     animation-timeline: view(block 90% 0%);
 }
-
-
-
-
-
-
 
 
 /********************** HERO **********************/
@@ -552,11 +536,6 @@ label {
 }
 
 
-
-
-
-
-
 /********************** YELLOW **********************/
 
 .yellow {
@@ -595,10 +574,6 @@ label {
 }
 
 
-
-
-
-
 /********************** INFO **********************/
 
 .info__block {
@@ -628,13 +603,8 @@ label {
 }
 
 .info__heading {
-    max-width: 60%;
+    max-width: 70%;
 }
-
-
-
-
-
 
 
 /********************** LAST **********************/
@@ -725,8 +695,6 @@ label {
 }
 
 
-
-
 /********************** FAVORITOS **********************/
 
 .favorites__block {
@@ -756,11 +724,6 @@ label {
     flex-direction: column;
     gap: var(--size-xs);
 }
-
-
-
-
-
 
 
 /*********************** ABOUT US **********************/
@@ -818,41 +781,19 @@ label {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /**************************************************************/
 /********************** PÁGINA COLECCIÓN **********************/
 /**************************************************************/
-
-
 
 /********************** BANER SMALL **********************/
 
 .banner-small__block {
     height: 50vh;
-    max-width: 50%;
+    max-width: 80%;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
-
-
 
     & h2 {
         width: 100%;
@@ -863,9 +804,6 @@ label {
         max-width: 85%;
     }
 }
-
-
-
 
 
 /********************** FILTROS **********************/
@@ -886,9 +824,7 @@ label {
 }
 
 
-
 /********************** ARCHIVOS **********************/
-
 
 .archives__block {
     display: grid;
@@ -905,10 +841,9 @@ label {
     }
 }
 
-
-/******** FILA 1 *******/
-
 @media (min-width: 1024px) {
+
+    /******** FILA 1 *******/
 
     .archives__content:nth-child(1) {
         grid-column: 1 / 4;
@@ -921,7 +856,6 @@ label {
     .archives__content:nth-child(3) {
         grid-column: 10 / 13;
     }
-
 
 
     /******** FILA 2 *******/
@@ -939,8 +873,6 @@ label {
     }
 
 
-
-
     /******** FILA 3 *******/
 
     .archives__content:nth-child(7) {
@@ -954,8 +886,6 @@ label {
     .archives__content:nth-child(9) {
         grid-column: 10 / 13;
     }
-
-
 
 
     /******** FILA 4 *******/
@@ -973,7 +903,6 @@ label {
     }
 
 
-
     /******** FILA 5 *******/
 
     .archives__content:nth-child(13) {
@@ -987,8 +916,6 @@ label {
     .archives__content:nth-child(15) {
         grid-column: 10 / 13;
     }
-
-
 
 
     /******** FILA 6 *******/
@@ -1006,10 +933,6 @@ label {
     }
 
 
-
-
-
-
     /******** FILA 7 *******/
 
     .archives__content:nth-child(19) {
@@ -1023,7 +946,6 @@ label {
     .archives__content:nth-child(21) {
         grid-column: 9 / 12;
     }
-
 
 
     /******** FILA 8 *******/
@@ -1051,22 +973,8 @@ label {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /**************************************************************/
-/************************ PÁGINA ABOUT ************************/
+/************************** ABOUT US **************************/
 /**************************************************************/
 
 /********************** HERO **********************/
@@ -1079,7 +987,6 @@ label {
     flex-direction: column;
     justify-content: center;
     gap: var(--size-xxl);
-
 }
 
 .hero-about__mosca {
@@ -1115,7 +1022,6 @@ label {
     width: 15.625rem;
 }
 
-
 .about__silla {
     bottom: -9%;
     left: 25%;
@@ -1133,8 +1039,6 @@ label {
     right: 10%;
     transform: rotate(16.149deg);
 }
-
-
 
 .introduction__content {
     min-height: 350px;
@@ -1201,7 +1105,7 @@ label {
 .philosophy__block {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: var(--size-md);
+    gap: var(--size-xl) var(--size-md);
 }
 
 .philosophy__title {
@@ -1212,18 +1116,18 @@ label {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-}
 
+    gap: var(--size-sm);
+}
 
 .about__cuño {
     display: flex;
     justify-content: center;
-    transform: rotate(15deg);
+    transform: rotate(8deg);
 
     & img {
         object-fit: contain;
     }
-    
 }
 
 .philosophy__content-bottom {
@@ -1233,57 +1137,42 @@ label {
 
 
 
-
-
 /********************** FINAL **********************/
 
-.final__block {
+.content__block {
     display: flex;
     gap: var(--size-lg);
 
     flex-wrap: wrap;
 }
 
-.about-final {
+.about-content {
     display: flex;
     width: 100%;
     height: 100%;
 }
 
-.final__left {
+.content__left {
     flex: 1 1 400px;
 }
 
-.final__right {
+.content__right {
     display: flex;
     flex-direction: column;
     justify-content: start;
-    align-items: center;
+    align-items: start;
     gap: var(--size-xxl);
 
     flex: 1 1 400px;
 }
 
-.final__right-content {
+.content__right-content {
     display: flex;
     flex-direction: column;
     flex-direction: column;
 
     gap: var(--size-lg);
 }
-
-.filosofia__title {
-    width: 100%;
-}
-
-
-
-
-
-
-
-
-
 
 
 
