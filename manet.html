@@ -4,36 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCHIE</title>
+    <title>Manet: hombre de mecha (muy) corta | ARCHIE</title>
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
-    <link rel="icon" href="media/Favicon.svg">
+    <link rel="icon" href="media/Mosca.png">
 </head>
+
 
 <body>
 
     <!---------------- HEADER -------------->
-    <header class="header">
+    <header class="header section">
         <nav class="header__nav">
-            <ul class="header__logo">
-                <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
-            </ul>
+            <h1>
+                <ul class="header__logo">
+                    <li><a href="index.html" class="heading-h3">ARCHI</a></li>
+                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                </ul>
+            </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
                     <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
-                <ul class="popup-menu__nav anim-appear">
+                <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                    <li><a class="menu-link" href="#">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
                     <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
                     <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
                 </ul>
                 <div class="span-row">
                     <a class="span" href="#">INSTAGRAM</a>
-                    <a class="span" href="#">¿ALGO QUE AÑADIR?</a>
+                    <a class="span" href="#contacto">¿ALGO QUE AÑADIR?</a>
                 </div>
             </div>
         </nav>
@@ -41,12 +44,69 @@
 
 
 
-
     <main>
-        
+        <!---------------- ARCHIVE CONTENT -------------->
+        <section class="hero-archives section">
+            <div class="hero-archives__block block">
+                <div class="span-row">
+                    <span>ARCHIVO Nº-22</span>
+                    <span>AUTOR ??</span>
+                </div>
+                <div class="yellow__content">
+                    <div class="title">
+                        <div class="title-row">
+                            <h2>MANET</h2>
+                            <h2>UN HOMBRE</h2>
+                            <h2>DE MECHA</h2>
+                        </div>
+                        <div class="title-row">
+                            <h2>(MUY) CORTA</h2>
+                            <h2>Y LARGO</h2>
+                            <h2>EGO</h2>
+                        </div>
+                    </div>
+                    <picture class="yellow__image">
+                        <source srcset="media/Manet-Torero muerto-Amarillo.avif" type="image/avif">
+                        <source srcset="media/Manet-Torero muerto-Amarillo.webp" type="image/webp">
+                        <img class="img-hero-archives" src="media/Manet-Torero muerto-Amarillo.jpg"
+                            alt="Torero muerto, Manet - Filtro amarillo">
+                    </picture>
+                </div>
+                <div class="span-row">
+                    <span><i class="ri-shining-2-fill"></i> FAVORITO</span>
+                    <span>AUTOR ??</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="big-hero-archives section">
+            <div class="big-hero-archives__block block">
+                <div class="title">
+                    <div class="title-row">
+                        <h2>MANET</h2>
+                        <h2>UN HOMBRE</h2>
+                        <h2>DE MECHA</h2>
+                    </div>
+                    <div class="title-row">
+                        <h2>(MUY) CORTA</h2>
+                        <h2>Y LARGO</h2>
+                        <h2>EGO</h2>
+                    </div>
+                </div>
+                <picture>
+                    <source srcset="media/Manet-Torero muerto.avif" type="image/avif">
+                    <source srcset="media/Manet-Torero muerto.webp" type="image/webp">
+                    <img class="img-big-hero-archives" src="media/Manet-Torero muerto.jpg" alt="Torero muerto, Manet">
+                </picture>
+            </div>
+        </section>
+
+        <section class="archive-blood section section-archives">
+            <div class="archive-blood__block block">
+                <p>Un cuadro de un torero muerto. que acaba convirtiendo una disputa artística en un duelo de esgrima. Porque, al parecer, en el siglo XIX no bastaba con escribir una reseña poniendo que un cuadro era una mierda. A veces había que sacar las espadas. Édouard Manet: pintó un muerto y casi acaba habiendo otro. </p>
+            </div>
+        </section>
     </main>
-
-
 
 
 
@@ -57,23 +117,24 @@
                 <ul class="footer__links">
                     <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
                     <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="#">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="index.html#random">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <!--La IA me indicó como poner el href para que llevara a una sección conreta en otra página-->
                     <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
                     <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
-                <a class="heading-h1 logo__footer" href="#">ARCHIE</a>
+                <a class="heading-h1 logo__footer" href="index.html">ARCHIE</a>
             </div>
             <div class="footer__right">
                 <div class="footer__content">
-                    <div class="form__title">
-                        <div class="form__title-row">
+                    <div class="title">
+                        <div class="title-row">
                             <h2>¿TIENES</h2>
                             <h2>ALGO</h2>
                         </div>
-                        <div class="form__title-row">
+                        <div class="title-row">
                             <h2>MÁS QUE</h2>
                             <h2>AÑADIR?</h2>
                         </div>
@@ -81,15 +142,16 @@
                     <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
                 </div>
 
-                <form class="form" action="#" method="post">
+                <form id="contacto" class="form" action="#" method="post">
                     <div class="form__block">
                         <div class="form__field">
                             <label for="name">Nombre</label>
-                            <input id="name" name="name" type="text" placeholder="Nombre" required>
+                            <input id="name" name="name" type="text" placeholder="Nombre" autocomplete="name" required>
                         </div>
                         <div class="form__field">
                             <label for="email">Email</label>
-                            <input id="email" name="email" type="email" placeholder="Email" required>
+                            <input id="email" name="email" type="email" placeholder="Email" autocomplete="email"
+                                required>
                         </div>
                         <div class="form__field">
                             <label for="message">Mensaje</label>

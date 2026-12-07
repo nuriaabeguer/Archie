@@ -4,36 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCHIE</title>
+    <title>Colección | ARCHIE</title>
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
-    <link rel="icon" href="media/Favicon.svg">
+    <link rel="icon" href="media/Mosca.png"> 
 </head>
 
 <body>
 
     <!---------------- HEADER -------------->
-    <header class="header">
+    <header class="header section">
         <nav class="header__nav">
-            <ul class="header__logo">
-                <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
-            </ul>
+            <h1>
+                <ul class="header__logo">
+                    <li><a href="index.html" class="heading-h3">ARCHI</a></li>
+                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                </ul>
+            </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
                     <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
-                <ul class="popup-menu__nav anim-appear">
+                <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                    <li><a class="menu-link" href="#">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="index.html#random">02. ARCHIVO ALEATORIO</a></li>
                     <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
                     <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
                 </ul>
                 <div class="span-row">
                     <a class="span" href="#">INSTAGRAM</a>
-                    <a class="span" href="#">¿ALGO QUE AÑADIR?</a>
+                    <a class="span" href="#contacto">¿ALGO QUE AÑADIR?</a>
                 </div>
             </div>
         </nav>
@@ -51,10 +53,10 @@
         <section class="filtros section">
             <div class="filtros__block block">
                 <ul class="filtros__list">
-                    <li><a href="#">MÁS RECIENTES</a></li>
-                    <li><a href="#">MÁS ANTIGUOS</a></li>
-                    <li><a href="#">FAVORITOS</a></li>
-                    <li><a href="#">??????</a></li>
+                    <li><a class="link" href="#" title="">MÁS RECIENTES</a></li>
+                    <li><a class="link" href="#" title="">MÁS ANTIGUOS</a></li>
+                    <li><a class="link" href="#" title="">FAVORITOS</a></li>
+                    <li><a class="link" href="#" title="">??????</a></li>
                 </ul>
             </div>
         </section>
@@ -63,16 +65,16 @@
         <section class="archives section">
             <div class="archives__block block">
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="El drama estético de los contenedores de basura">
                         <picture class="picture">
                             <source srcset="media/Collection-1.avif" type="image/avif">
                             <source srcset="media/Collection-1.webp" type="image/webp">
-                            <img class="image" src="media/Collection-1.jpg">
+                            <img class="image" src="media/Collection-1.jpg" alt="Contenedores de Madrid">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-1-hover.avif" type="image/avif">
                             <source srcset="media/Collection-1-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-1-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-1-hover.jpg" alt="Contenedores de Madrid - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-23</span>
@@ -90,232 +92,232 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="manet.html">
+                    <a href="manet.html" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-2.avif" type="image/avif">
                             <source srcset="media/Collection-2.webp" type="image/webp">
-                            <img class="image" src="media/Collection-2.jpg">
+                            <img class="image" src="media/Collection-2.jpg" alt="Torero Muerto, Manet">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-2-hover.avif" type="image/avif">
                             <source srcset="media/Collection-2-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-2-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-2-hover.jpg" alt="Torero Muerto, Manet - Filtro amarillo" loading="lazy"> 
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-22</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>MANET:</h4>
+                                <h4>UN HOMBRE</h4>
+                                <h4>DE MECHA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>(MUY) CORTA</h4>
+                                <h4>Y LARGO</h4>
+                                <h4>EGO</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-3.avif" type="image/avif">
                             <source srcset="media/Collection-3.webp" type="image/webp">
-                            <img class="image" src="media/Collection-3.jpg">
+                            <img class="image" src="media/Collection-3.jpg" alt="Egg Chair">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-3-hover.avif" type="image/avif">
                             <source srcset="media/Collection-3-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-3-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-3-hover.jpg" alt="Egg Chair - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-21</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>LA MEJOR</h4>
+                                <h4>SILLA</h4>
+                                <h4>DE LA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>HISTORIA</h4>
+                                <h4>(SEGÚN</h4>
+                                <h4>NOSOTROS)</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-4.avif" type="image/avif">
                             <source srcset="media/Collection-4.webp" type="image/webp">
-                            <img class="image" src="media/Collection-4.jpg">
+                            <img class="image" src="media/Collection-4.jpg" alt="Barbie" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-4-hover.avif" type="image/avif">
                             <source srcset="media/Collection-4-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-4-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-4-hover.jpg" alt="Barbie - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-20</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>LA</h4>
+                                <h4>(ABSURDA)</h4>
+                                <h4>GUERRA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
                                 <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>LOS</h4>
+                                <h4>COLORES</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-5.avif" type="image/avif">
                             <source srcset="media/Collection-5.webp" type="image/webp">
-                            <img class="image" src="media/Collection-5.jpg">
+                            <img class="image" src="media/Collection-5.jpg" alt="Retrato Cleopatra" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-5-hover.avif" type="image/avif">
                             <source srcset="media/Collection-5-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-5-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-5-hover.jpg" alt="Retrato Cleopatra - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-19</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>CLEOPATRA</h4>
+                                <h4>Y SU</h4>
+                                <h4>TRAUMÁTICO</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>DRAMA</h4>
+                                <h4>AMOROSO</h4>
+                                <h4>(Y DE ESTADO)</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-6.avif" type="image/avif">
                             <source srcset="media/Collection-6.webp" type="image/webp">
-                            <img class="image" src="media/Collection-6.jpg">
+                            <img class="image" src="media/Collection-6.jpg" alt="Encaustica romana" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-6-hover.avif" type="image/avif">
                             <source srcset="media/Collection-6-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-6-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-6-hover.jpg" alt="Encaustica romana - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-18</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>LOS ROMANOS</h4>
+                                <h4>Y EL</h4>
+                                <h4>NOBLE</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>ARTE</h4>
+                                <h4>DE NO</h4>
+                                <h4>COCINAR</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-7.avif" type="image/avif">
                             <source srcset="media/Collection-7.webp" type="image/webp">
-                            <img class="image" src="media/Collection-7.jpg">
+                            <img class="image" src="media/Collection-7.jpg" alt="Retrato mosca" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-7-hover.avif" type="image/avif">
                             <source srcset="media/Collection-7-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-7-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-7-hover.jpg" alt="Retrato mosca - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-17</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>LAS</h4>
+                                <h4>MOSCAS:</h4>
+                                <h4>UNA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>OBRA</h4>
+                                <h4>MAESTRA</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-8.avif" type="image/avif">
                             <source srcset="media/Collection-8.webp" type="image/webp">
-                            <img class="image" src="media/Collection-8.jpg">
+                            <img class="image" src="media/Collection-8.jpg" alt="Torre Eiffel" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-8-hover.avif" type="image/avif">
                             <source srcset="media/Collection-8-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-8-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-8-hover.jpg" alt="Torre Eiffel - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-16</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>AQUEL</h4>
+                                <h4>QUE</h4>
+                                <h4>INTENTÓ</h4>
+                                <h4>VENDER</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>LA TORRE</h4>
+                                <h4>EIFFEL</h4>
+                                <h4>(DOS VECES)</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-9.avif" type="image/avif">
                             <source srcset="media/Collection-9.webp" type="image/webp">
-                            <img class="image" src="media/Collection-9.jpg">
+                            <img class="image" src="media/Collection-9.jpg" alt="Zendaya" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-9-hover.avif" type="image/avif">
                             <source srcset="media/Collection-9-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-9-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-9-hover.jpg" alt="Zendaya - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-15</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>¿ES</h4>
+                                <h4>ZENDAYA UN</h4>
+                                <h4>MONUMENTO</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>HISTÓRICO</h4>
+                                <h4>EN</h4>
+                                <h4>VIDA?</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-10.avif" type="image/avif">
                             <source srcset="media/Collection-10.webp" type="image/webp">
-                            <img class="image" src="media/Collection-10.jpg">
+                            <img class="image" src="media/Collection-10.jpg" alt="Dibujo medieval" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-10-hover.avif" type="image/avif">
                             <source srcset="media/Collection-10-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-10-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-10-hover.jpg" alt="Dibujo medieval - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-14</span>
@@ -333,365 +335,364 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-11.avif" type="image/avif">
                             <source srcset="media/Collection-11.webp" type="image/webp">
-                            <img class="image" src="media/Collection-11.jpg">
+                            <img class="image" src="media/Collection-11.jpg" alt="Paris Hilton" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-11-hover.avif" type="image/avif">
                             <source srcset="media/Collection-11-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-11-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-11-hover.jpg" alt="Paris Hilton - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-13</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>COMO</h4>
+                                <h4>CONVERTIR</h4>
+                                <h4>UN</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>CHÁNDAL</h4>
+                                <h4>EN ALTA</h4>
+                                <h4>COSTURA</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-12.avif" type="image/avif">
                             <source srcset="media/Collection-12.webp" type="image/webp">
-                            <img class="image" src="media/Collection-12.jpg">
+                            <img class="image" src="media/Collection-12.jpg" alt="La muerte de la Virgen, Caravaggio" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-12-hover.avif" type="image/avif">
                             <source srcset="media/Collection-12-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-12-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-12-hover.jpg" alt="La muerte de la Virgen, Caravaggio - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-12</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>CARAVAGGIO:</h4>
+                                <h4>EL TERROR</h4>
+                                <h4>DE</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>LOS</h4>
+                                <h4>ENCARGOS</h4>
+                                <h4>RELIGIOSOS</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-13.avif" type="image/avif">
                             <source srcset="media/Collection-13.webp" type="image/webp">
-                            <img class="image" src="media/Collection-13.jpg">
+                            <img class="image" src="media/Collection-13.jpg" alt="La Fuente, Duchamp" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-13-hover.avif" type="image/avif">
                             <source srcset="media/Collection-13-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-13-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-13-hover.jpg" alt="La Fuente, Duchamp - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-11</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>EL</h4>
+                                <h4>VÁTER</h4>
+                                <h4>TODA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>UNA</h4>
+                                <h4>OBRA DE</h4>
+                                <h4>ARTE</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-14.avif" type="image/avif">
                             <source srcset="media/Collection-14.webp" type="image/webp">
-                            <img class="image" src="media/Collection-14.jpg">
+                            <img class="image" src="media/Collection-14.jpg" alt="Silla plegable" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-14-hover.avif" type="image/avif">
                             <source srcset="media/Collection-14-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-14-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-14-hover.jpg" alt="Silla plegable - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-10</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>EL</h4>
+                                <h4>DRAMA</h4>
+                                <h4>DE</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>LOS</h4>
+                                <h4>MUEBLES</h4>
+                                <h4>PLEGABLES</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-15.avif" type="image/avif">
                             <source srcset="media/Collection-15.webp" type="image/webp">
-                            <img class="image" src="media/Collection-15.jpg">
+                            <img class="image" src="media/Collection-15.jpg" alt="Ilustración tinte púrpura" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-15-hover.avif" type="image/avif">
                             <source srcset="media/Collection-15-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-15-hover.jpg">
+                            <img class="image image-hover" alt="Ilustración tinte púrpura - Filtro amarillo" src="media/Collection-15-hover.jpg" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-09</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
+                                <h4>LA</h4>
+                                <h4>CONQUISTA</h4>
                                 <h4>DE LOS</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>CARACOLES</h4>
+                                <h4>(MÁS O</h4>
+                                <h4>MENOS)</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-16.avif" type="image/avif">
                             <source srcset="media/Collection-16.webp" type="image/webp">
-                            <img class="image" src="media/Collection-16.jpg">
+                            <img class="image" src="media/Collection-16.jpg" alt="Última cena, Veronesse" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-16-hover.avif" type="image/avif">
                             <source srcset="media/Collection-16-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-16-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-16-hover.jpg" alt="Última cena, Veronesse - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-08</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>COMO</h4>
+                                <h4>VACILAR</h4>
+                                <h4>A LA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>INQUISICIÓN</h4>
+                                <h4>CON</h4>
+                                <h4>VERONESSE</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-17.avif" type="image/avif">
                             <source srcset="media/Collection-17.webp" type="image/webp">
-                            <img class="image" src="media/Collection-17.jpg">
+                            <img class="image" src="media/Collection-17.jpg" alt="Perro medieval" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-17-hover.avif" type="image/avif">
                             <source srcset="media/Collection-17-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-17-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-17-hover.jpg" alt="Perro medieval - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-07</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>LOS</h4>
+                                <h4>¿PERROS?</h4>
+                                <h4>MEDIEVALES:</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>UN</h4>
+                                <h4>ESTUDIO DE</h4>
+                                <h4>ANATOMÍA</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-18.avif" type="image/avif">
                             <source srcset="media/Collection-18.webp" type="image/webp">
-                            <img class="image" src="media/Collection-18.jpg">
+                            <img class="image" src="media/Collection-18.jpg" alt="Ilustración fanáticos helechos" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-18-hover.avif" type="image/avif">
                             <source srcset="media/Collection-18-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-18-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-18-hover.jpg" alt="Ilustración fanáticos helechos - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-06</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>LA</h4>
+                                <h4>HUMANIDAD</h4>
+                                <h4>Y SU</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>OBSESIÓN</h4>
+                                <h4>CON LOS</h4>
+                                <h4>HELECHOS</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-19.avif" type="image/avif">
                             <source srcset="media/Collection-19.webp" type="image/webp">
-                            <img class="image" src="media/Collection-19.jpg">
+                            <img class="image" src="media/Collection-19.jpg" alt="arbitro" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-19-hover.avif" type="image/avif">
                             <source srcset="media/Collection-19-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-19-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-19-hover.jpg" alt="arbitro - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-05</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>UN APELLIDO</h4>
+                                <h4>FUERA</h4>
+                                <h4>DE JUEGO</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>EN LA</h4>
+                                <h4>ESPAÑA</h4>
+                                <h4>FRANQUISTA</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-20.avif" type="image/avif">
                             <source srcset="media/Collection-20.webp" type="image/webp">
-                            <img class="image" src="media/Collection-20.jpg">
+                            <img class="image" src="media/Collection-20.jpg" alt="Cuadro juicio Papa" loading="lazy">
                         </picture>
                         <picture>
-                            <source srcset="media/Collection-21-hover.avif" type="image/avif">
-                            <source srcset="media/Collection-21-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-21-hover.jpg">
+                            <source srcset="media/Collection-20-hover.avif" type="image/avif">
+                            <source srcset="media/Collection-20-hover.webp" type="image/webp">
+                            <img class="image image-hover" src="media/Collection-20-hover.jpg" alt="Cuadro juicio Papa - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-04</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>NI</h4>
+                                <h4>MUERTO</h4>
+                                <h4>LE</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>DEJAN</h4>
+                                <h4>TRANQUILO</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-21.avif" type="image/avif">
                             <source srcset="media/Collection-21.webp" type="image/webp">
-                            <img class="image" src="media/Collection-21.jpg">
+                            <img class="image" src="media/Collection-21.jpg" alt="Periodico emu" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-21-hover.avif" type="image/avif">
                             <source srcset="media/Collection-21-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-21-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-21-hover.jpg" alt="Periodico emu - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-03</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>AUSTRALIA</h4>
+                                <h4>Y SU</h4>
+                                <h4>GUERRA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>CONTRA</h4>
+                                <h4>LOS</h4>
+                                <h4>EMÚS</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-22.avif" type="image/avif">
                             <source srcset="media/Collection-22.webp" type="image/webp">
-                            <img class="image" src="media/Collection-22.jpg">
+                            <img class="image" src="media/Collection-22.jpg" alt="Hombre cambiando bombilla" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-22-hover.avif" type="image/avif">
                             <source srcset="media/Collection-22-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-22-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-22-hover.jpg" alt="Hombre cambiando bombilla - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-02</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>¿QUIÉN</h4>
+                                <h4>PUSO UNA</h4>
+                                <h4>BOMBILLA</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
-                                <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>ENCIMA</h4>
+                                <h4>DE UN</h4>
+                                <h4>PALO?</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-23.avif" type="image/avif">
                             <source srcset="media/Collection-23.webp" type="image/webp">
-                            <img class="image" src="media/Collection-23.jpg">
+                            <img class="image" src="media/Collection-23.jpg" alt="Cuadro granadas" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/Collection-23-hover.avif" type="image/avif">
                             <source srcset="media/Collection-23-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/Collection-23-hover.jpg">
+                            <img class="image image-hover" src="media/Collection-23-hover.jpg" alt="Cuadro granadas - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-01</span>
                             <div class="title-row">
-                                <h4>EL DRAMA</h4>
-                                <h4>ESTÉTICO</h4>
-                                <h4>DE LOS</h4>
+                                <h4>¿QUÉ</h4>
+                                <h4>FRUTA GANARÍA </h4>
+                                <h4>UN</h4>
                             </div>
                             <div class="title-row">
-                                <h4>CONTENEDORES</h4>
+                                <h4>CONCURSO</h4>
                                 <h4>DE</h4>
-                                <h4>BASURA</h4>
+                                <h4>ARQUITECTURA?</h4>
                             </div>
                         </div>
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#">
+                    <a href="#" title="">
                         <picture class="picture">
                             <source srcset="media/Collection-24.avif" type="image/avif">
                             <source srcset="media/Collection-24.webp" type="image/webp">
-                            <img class="image" src="media/Collection-24.jpg">
+                            <img class="image" src="media/Collection-24.jpg" alt="Colección objetos" loading="lazy">
                         </picture>
                         <div class="title archives__title">
-                            <span>??????</span>
+                            <h3 class="mono">???????</h3>
                         </div>
                     </a>
                 </div>
@@ -702,36 +703,37 @@
         <!---------------- LAST COLLECTION -------------->
         <section class="banner-small section">
             <div class="banner-small__block block">
-                <h2 class="mono">NO SABEMOS POR DONDE EMPEZAR. TÚ TAMPOCO.</h2>
+                <h2 class="mono">NO SABEMOS POR DONDE EMPEZAR.</h2>
+                <h2 class="mono">TÚ TAMPOCO.</h2>
             </div>
         </section>
     </main>
 
-
-    <!---------------- FOOTER ---------------->
+<!---------------- FOOTER ---------------->
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__left">
                 <ul class="footer__links">
                     <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
                     <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="#">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="index.html#random">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <!--La IA me indicó como poner el href para que llevara a una sección conreta en otra página-->
                     <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
                     <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
-                <a class="heading-h1 logo__footer" href="#">ARCHIE</a>
+                <a class="heading-h1 logo__footer" href="index.html">ARCHIE</a>
             </div>
             <div class="footer__right">
                 <div class="footer__content">
-                    <div class="form__title">
-                        <div class="form__title-row">
+                    <div class="title">
+                        <div class="title-row">
                             <h2>¿TIENES</h2>
                             <h2>ALGO</h2>
                         </div>
-                        <div class="form__title-row">
+                        <div class="title-row">
                             <h2>MÁS QUE</h2>
                             <h2>AÑADIR?</h2>
                         </div>
@@ -739,15 +741,15 @@
                     <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
                 </div>
 
-                <form class="form" action="#" method="post">
+                <form id="contacto" class="form" action="#" method="post">
                     <div class="form__block">
                         <div class="form__field">
                             <label for="name">Nombre</label>
-                            <input id="name" name="name" type="text" placeholder="Nombre" required>
+                            <input id="name" name="name" type="text" placeholder="Nombre"  autocomplete="name" required>
                         </div>
                         <div class="form__field">
                             <label for="email">Email</label>
-                            <input id="email" name="email" type="email" placeholder="Email" required>
+                            <input id="email" name="email" type="email" placeholder="Email"  autocomplete="email" required>
                         </div>
                         <div class="form__field">
                             <label for="message">Mensaje</label>
@@ -764,5 +766,6 @@
         </div>
     </footer>
 </body>
+
 
 </html>

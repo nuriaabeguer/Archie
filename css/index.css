@@ -12,6 +12,7 @@
 }
 
 
+
 :root {
     /********** SIZES **********/
     --size-block: 80rem;
@@ -52,16 +53,15 @@
     --font-menu-link: 300 clamp(2rem, 5vw, 4rem) "IBM Plex Mono", monospace;
 
     --font-span: 200 1rem "IBM Plex Mono", monospace;
+
+    /********** SOMBRAS **********/
+    --shadow:2px 2px 10px rgba(28, 28, 28, 0.3);
 }
 
 
 
 /********************** ANIMATION **********************/
-.anim-appear {
-    animation-name: appear;
-    animation-timing-function: linear;
-    animation-timeline: view(block 90% 0%);
-}
+
 
 
 /********************** GENERAL **********************/
@@ -334,18 +334,13 @@ label {
 /****************************************************/
 
 .header {
-    padding: var(--size-md) var(--size-xl);
-    width: 100%;
-    
-    
+    padding: var(--size-md);
+
     position: fixed;
-    top: 0;
+    width: 100%;
     z-index: 10;
     /*mix-blend-mode: difference;
     color: white;*/
-}
-
-.header__nav {
 }
 
 .header__logo {
@@ -394,13 +389,6 @@ label {
 }
 
 
-.anim-appear {
-    animation-name: appear;
-    animation-timing-function: linear;
-    animation-timeline: view(block 90% 0%);
-}
-
-
 /********************** HERO **********************/
 
 .hero__block {
@@ -410,7 +398,7 @@ label {
 
 .hero__image {
     position: absolute;
-    box-shadow: 2px 2px 10px rgba(28, 28, 28, 0.3);
+    box-shadow:var(--shadow);
 }
 
 .moneda-cleo {
@@ -599,7 +587,7 @@ label {
     flex-direction: column;
     gap: var(--size-xxs);
 
-    box-shadow: 4px 4px 10px rgba(28, 28, 28, 0.5);
+    box-shadow: var(--shadow);
 }
 
 .info__heading {
@@ -631,7 +619,7 @@ label {
 
     @media (max-width: 768px) {
         grid-column: 1;
-        grid-row: auto;;
+        grid-row: auto;
     }
 
 }
@@ -647,17 +635,7 @@ label {
 }
 
 
-.last__title {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
 
-.last__image {
-    &:hover {
-
-    }
-}
 
 
 /********************** COLECCIÓN **********************/
@@ -680,7 +658,7 @@ label {
     flex-direction: column;
     gap: var(--size-xxl);
 
-    box-shadow: 4px 4px 10px rgba(28, 28, 28, 0.5);
+    box-shadow: var(--shadow);
 }
 
 .collection__postit-title {
@@ -811,10 +789,6 @@ label {
 .filtros {
     background-color: var(--color-yellow);
     padding: var(--size-lg);
-}
-
-.filtros__block {
-
 }
 
 .filtros__list {
@@ -1169,7 +1143,6 @@ label {
 .content__right-content {
     display: flex;
     flex-direction: column;
-    flex-direction: column;
 
     gap: var(--size-lg);
 }
@@ -1178,6 +1151,71 @@ label {
 
 
 
+
+/*********************************************************/
+/************************ ARCHIVES ***********************/
+/*********************************************************/
+
+/************************ HERO ***********************/
+.hero-archives__block {
+    height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--size-xl);
+}
+
+.img-hero-archives {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/************************ BIG HERO ***********************/
+
+.big-hero-archives__block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+}
+
+
+/************************ 2 COLUMNS ***********************/
+.archives-content {
+}
+
+.archives-content__block {
+    display: flex;
+    align-items: end;
+    gap: var(--size-md);
+    
+    flex-wrap: wrap;
+}
+
+.archives-content__left {
+    display: flex;
+    justify-content: ;
+    flex: 1 1 350px;
+}
+
+.archives-content__rigth {
+    flex: 1 1 350px;
+
+    position: relative;
+
+    @media (max-width: 350px) {
+        order: -1;
+    }
+}
+
+.Manet-Postit-Rigth {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: rotate(10deg);
+
+    max-width: 345px;
+}
 
 
 
@@ -1213,8 +1251,6 @@ label {
     justify-content: space-between;
 
     @media (max-width: 1024px) {
-        display: flex;
-        flex-direction: column;
         gap: var(--size-xxl);
     }
 }
@@ -1240,8 +1276,6 @@ label {
     @media (max-width: 1024px) {
         grid-row: 1 / 2;
 
-        display: flex;
-        flex-direction: column;
         gap: var(--size-xxs);
     }
 }
@@ -1250,17 +1284,6 @@ label {
     display: flex;
     flex-direction: column;
     gap: var(--size-xs);
-}
-
-.form__title {
-    display: flex;
-    flex-direction: column;
-    gap: 0rem;
-}
-
-.form__title-row {
-    display: flex;
-    justify-content: space-between;
 }
 
 .form {

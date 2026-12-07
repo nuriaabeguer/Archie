@@ -4,39 +4,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCHIE-About-Us</title>
+    <title>About Us | ARCHIE</title>
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
-    <link rel="icon" href="media/Favicon.svg">
+    <link rel="icon" href="media/Mosca.png">
 </head>
 
 <body>
     <!---------------- HEADER -------------->
     <header class="header">
         <nav class="header__nav">
-            <ul class="header__logo">
-                <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
-            </ul>
+            <h1>
+                <ul class="header__logo">
+                    <li><a href="index.html" class="heading-h3">ARCHI</a></li>
+                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                </ul>
+            </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
                     <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
-                <ul class="popup-menu__nav anim-appear">
+                <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                    <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="index.html#random">02. ARCHIVO ALEATORIO</a></li>
                     <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
                     <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
                 </ul>
                 <div class="span-row">
                     <a class="span" href="#">INSTAGRAM</a>
-                    <a class="span" >¿ALGO QUE AÑADIR?</a>
+                    <a class="span" href="#contacto">¿ALGO QUE AÑADIR?</a>
                 </div>
             </div>
         </nav>
     </header>
+
     <main>
         <!---------------- HERO-ABOUT ---------------->
         <section class="hero-about section">
@@ -44,7 +47,7 @@
                 <picture class="hero-about__mosca">
                     <source srcset="media/Mosca.avif" type="image/avif">
                     <source srcset="media/Mosca.webp" type="image/webp">
-                    <img class="mosca" src="media/Mosca.png">
+                    <img class="mosca" src="media/Mosca.png" alt="Ilustración mosca">
                 </picture>
                 <div class="title">
                     <div class="title-row">
@@ -67,15 +70,14 @@
                     <picture>
                         <source srcset="media/hero-postit-amarillo-1.avif" type="image/avif">
                         <source srcset="media/hero-postit-amarillo-1.webp" type="image/webp">
-                        <img class="postit__about about__silla" src="media/hero-postit-amarillo-1.jpg">
+                        <img class="postit__about about__silla" src="media/hero-postit-amarillo-1.jpg" alt="Egg Chair" loading="lazy">
                     </picture>
                     <div class="postit__about about__verde-top">
-                        <img src="media/hero-postit-verde.svg">
+                        <img src="media/hero-postit-verde.svg" alt="¿Cual es la silla más perfecta de la historia?" loading="lazy">
                     </div>
                     <div class="postit__about about__negro-top">
-                        <img src="media/hero-postit-negro-2.svg">
+                        <img src="media/hero-postit-negro-2.svg" alt="Todo lo que no sabias que necesitabas saber" loading="lazy">
                     </div>
-                    <img>
                 </div>
                 <div class="introduction__content">
                     <p>No tenemos todas las respuestas, ni siquiera estamos seguros de tener las preguntas adecuadas, aunque eso tampoco parece habernos impedido llegar hasta aquí, porque, al parecer, cuando uno siente curiosidad por algo, lo último que debería hacer es intentar ignorarlo. </p>
@@ -91,7 +93,7 @@
         <section class="investigation section">
             <div class="investigation__block block">
                 <div class="investigation__content">
-                    <h3 class="heading-h2 mono uppercase">La investigación: el principio del desastre</h3>
+                    <h3 class="mono uppercase">La investigación: el principio del desastre</h3>
                     <p>Todo empezó con unas preguntas bastante sencillas que, como suele ocurrir cuando uno empieza a hacerse preguntas, acabaron convirtiéndose en otras preguntas, que a su vez dieron lugar a nuevas preguntas y así sucesivamente hasta que un día nos encontramos leyendo sobre la historia de las farolas a las dos de la mañana, sin saber muy bien qué había pasado ni en qué momento habíamos perdido el control de nuestras vidas, pero con una cantidad de información sobre alumbrado público que, sinceramente, no le deseamos a nadie.</p>
                     <p>Investigamos, leemos, buscamos, abrimos 37 pestañas y, cuando creemos que por fin hemos encontrado lo que buscábamos, aparece una referencia a otra cosa que nos parece todavía más interesante, así que abrimos otra pestaña, y luego otra, y luego otra más, hasta que el navegador empieza a parecerse a una investigación policial y nosotros a una persona que necesita urgentemente salir a tocar un poco de césped.</p>
                 </div>
@@ -99,24 +101,23 @@
                     <picture>
                         <source srcset="media/about-postit-negro-farolas.avif" type="image/avif">
                         <source srcset="media/about-postit-negro-farolas.webp" type="image/webp">
-                        <img class="postit__about about-postit-negro-farolas" src="media/about-postit-negro-farolas.jpg">
+                        <img class="postit__about about-postit-negro-farolas" src="media/about-postit-negro-farolas.jpg" alt="¿Quien decidió como tienen que ser las farolas?" loading="lazy">
                     </picture>
                     <picture>
                         <source srcset="media/about-postit-cleopatra.avif" type="image/avif">
                         <source srcset="media/about-postit-cleopatra.webp" type="image/webp">
-                        <img class="postit__about about-postit-cleopatra" src="media/about-postit-cleopatra.jpg">
+                        <img class="postit__about about-postit-cleopatra" src="media/about-postit-cleopatra.jpg" alt="Retrato Cleopatra" loading="lazy">
                     </picture>
                     <picture>
                         <source srcset="media/about-postit-negro-fruta.avif" type="image/avif">
                         <source srcset="media/about-postit-negro-fruta.webp" type="image/webp">
-                        <img class="postit__about about-postit-negro-fruta" src="media/about-postit-negro-fruta.jpg">
+                        <img class="postit__about about-postit-negro-fruta" src="media/about-postit-negro-fruta.jpg" alt="¿Que fruta ganaria un concurso de arquitectura?" loading="lazy">
                     </picture>
                     <picture>
-                        <source srcset="media/about-postit-negro-fruta.avif" type="image/avif">
-                        <source srcset="media/about-postit-negro-fruta.webp" type="image/webp">
-                        <img class="postit__about about-postit-eiffel" src="media/about-postit-eiffel.jpg">
+                        <source srcset="media/about-postit-eiffel.avif" type="image/avif">
+                        <source srcset="media/about-postit-eiffel.webp" type="image/webp">
+                        <img class="postit__about about-postit-eiffel" src="media/about-postit-eiffel.jpg" alt="¿Se puede comprar la Torre Eiffel?" loading="lazy">
                     </picture>
-                    <img>
                 </div>
             </div>
         </section>
@@ -124,7 +125,7 @@
         <!---------------- INTERESES ---------------->
         <section class="intereses section">
             <div class="intereses__block block">
-                <h3 class="heading-h2 mono uppercase">¿Qué nos interesa?: básicamente, todo</h3>
+                <h3 class="mono uppercase">¿Qué nos interesa?: básicamente, todo</h3>
                 <p>Y es que quizá la curiosidad sea precisamente eso, una incapacidad bastante incómoda para dejar las cosas como están, una necesidad de rascar un poquito más, de mirar debajo de la alfombra, detrás del cuadro y dentro de ese cajón que todo el mundo tiene en casa y en el que conviven pilas gastadas, cables misteriosos y garantías de electrodomésticos que ya no existen.</p>
                 <p class="text__content">Tal vez por eso nos interesan tanto la historia, el arte, el diseño, la cultura y todas esas cosas que parecen perfectamente normales hasta que alguien decide hacer una pregunta que nadie había pedido, porque entonces resulta que detrás de una farola hay siglos de historia, detrás de una silla puede haber un señor con problemas de ego,  y detrás de una mosca pintada puede haber todo un debate sobre el virtuosismo artístico del siglo XV. En definitiva, nos interesan las cosas que probablemente nunca habías pensado investigar, pero que, una vez descubiertas, ya no puedes dejar de pensar.</p>
             </div>
@@ -134,13 +135,13 @@
         <!---------------- PHILOSOPHY ---------------->
         <section class="philosophy section">
             <div class="philosophy__block block">
-                <h3 class="heading-h2 mono uppercase philosophy__title">Nuestra filosofía:</h3>
+                <h3 class="mono uppercase philosophy__title">Nuestra filosofía:</h3>
                 <div class="philosophy__content">
                 <p>No prometemos cambiarte la vida, ni hacerte una persona mejor, ni proporcionarte herramientas para alcanzar tu máximo potencial, porque bastante tenemos con intentar averiguar por qué los romanos tenían establecimientos de comida para llevar.</p>
                 <p>Como mucho, podemos cambiarte el tema de conversación y conseguir que seas esa persona que interrumpe una cena para explicar que Cleopatra tuvo una vida sentimental bastante más complicada que la de Tamara Falcó.</p>
                 </div>
                 <div class="about__cuño" >
-                    <img src="media/about-cuño.svg" alt="cuño">
+                    <img src="media/about-cuño.svg" alt="cuño" loading="lazy">
                 </div>
                 <p class="philosophy__content-bottom">Tampoco somos una enciclopedia, ni un museo, ni un comité internacional de expertos en cosas que no le importan a nadie, aunque a veces nos comportemos como si nos hubiesen encargado elaborar un informe de quinientas páginas sobre la historia de una silla plegable. Nos gusta el cotilleo, sí, pero también nos gustan los datos reales, así que intentamos documentar lo que contamos, contrastar las historias y no venderte una leyenda como si fuera un hecho histórico, porque ya hay suficientes problemas ahí fuera como para inventarnos otros.</p>
             </div>
@@ -152,11 +153,11 @@
                 <picture class="content__left">
                     <source srcset="media/About-Final.avif" type="image/avif">
                     <source srcset="media/About-Final.webp" type="image/webp">
-                    <img class="about-content" src="media/About-Final.jpeg">
+                    <img class="about-content" src="media/About-Final.jpeg" alt="Cuadro neoclasicista" loading="lazy">
                 </picture>
                 <div class="content__right">
                     <div class="content__right-content">
-                        <h3 class="heading-h2 mono uppercase">ya que has llegado hasta aquí...</h3>
+                        <h3 class="mono uppercase">ya que has llegado hasta aquí...</h3>
                         <p>En fin, que después de todo este recorrido quizá sigas sin tener muy claro qué es ARCHIE, y tampoco podemos culparte, porque llevamos unos cuantos párrafos intentando explicarlo y no estamos seguros de haberlo conseguido. Lo que sí podemos decirte es que aquí encontrarás historias, datos inútiles, dramas históricos, personajes cuestionables y alguna que otra obsesión que se nos ha ido bastante de las manos. Así que pasa, cotillea y quédate un rato, que para eso hemos abierto todas estas pestañas.</p>
                         <p>Y si al terminar te preguntas cómo has llegado hasta aquí, calma, respira, mira a tu alrededor y bebe agua. Nosotros tampoco sabemos muy bien cómo.</p>
                     </div>
@@ -167,6 +168,7 @@
         </section>
 
     </main>
+    
 
     <!---------------- FOOTER ---------------->
     <footer class="footer section">
@@ -175,41 +177,40 @@
                 <ul class="footer__links">
                     <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
                     <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="#">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="index.html#random">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <!--La IA me indicó como poner el href para que llevara a una sección conreta en otra página-->
                     <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
                     <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
-                <a class="heading-h1 logo__footer" href="#">ARCHIE</a>
+                <a class="heading-h1 logo__footer" href="index.html">ARCHIE</a>
             </div>
             <div class="footer__right">
                 <div class="footer__content">
-                    <div class="form__title">
-                        <div class="form__title-row">
+                    <div class="title">
+                        <div class="title-row">
                             <h2>¿TIENES</h2>
                             <h2>ALGO</h2>
                         </div>
-                        <div class="form__title-row">
+                        <div class="title-row">
                             <h2>MÁS QUE</h2>
                             <h2>AÑADIR?</h2>
                         </div>
                     </div>
-                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos
-                        conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia.
-                        Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
+                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
                 </div>
 
-                <form class="form" action="#" method="post">
+                <form id="contacto" class="form" action="#" method="post">
                     <div class="form__block">
                         <div class="form__field">
                             <label for="name">Nombre</label>
-                            <input id="name" name="name" type="text" placeholder="Nombre" required>
+                            <input id="name" name="name" type="text" placeholder="Nombre"  autocomplete="name" required>
                         </div>
                         <div class="form__field">
                             <label for="email">Email</label>
-                            <input id="email" name="email" type="email" placeholder="Email" required>
+                            <input id="email" name="email" type="email" placeholder="Email"  autocomplete="email" required>
                         </div>
                         <div class="form__field">
                             <label for="message">Mensaje</label>
@@ -228,5 +229,3 @@
 </body>
 
 </html>
-
-
