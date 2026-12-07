@@ -64,6 +64,7 @@
 
 
 
+
 /********************** GENERAL **********************/
 * {
     padding: 0;
@@ -73,7 +74,7 @@
 }
 
 body {
-    background-color: white;
+    background-color: var(--color-light);
 }
 
 img {
@@ -260,7 +261,10 @@ label {
 .block {
     max-width: var(--size-block);
     margin: 0 auto;
+}
 
+.section-archives {
+    padding: var(--size-md);
 }
 
 /********** ROWS **********/
@@ -348,9 +352,6 @@ label {
     justify-content: space-between;
 }
 
-.burger {
-
-}
 
 
 /********************** POP UP **********************/
@@ -389,11 +390,18 @@ label {
 }
 
 
+
+
 /********************** HERO **********************/
 
-.hero__block {
-    min-height: 90vh;
+.hero {
     position: relative;
+
+}
+
+.hero__block {
+    overflow: hidden;
+    min-height: 90vh;
 }
 
 .hero__image {
@@ -588,10 +596,18 @@ label {
     gap: var(--size-xxs);
 
     box-shadow: var(--shadow);
+
+    @media (max-width: 768px) {
+        padding: var(--size-lg)
+    }
 }
 
 .info__heading {
     max-width: 70%;
+
+    @media (max-width: 768px) {
+        max-width: 100%;
+    }
 }
 
 
@@ -703,6 +719,14 @@ label {
     gap: var(--size-xs);
 }
 
+.favorites__heading {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+
+    border-bottom: 1px solid var(--color-dark);
+    padding-bottom: var(--size-lg)
+}
 
 /*********************** ABOUT US **********************/
 
@@ -1152,6 +1176,11 @@ label {
 
 
 
+
+
+
+
+
 /*********************************************************/
 /************************ ARCHIVES ***********************/
 /*********************************************************/
@@ -1171,6 +1200,8 @@ label {
     margin: 0 auto;
 }
 
+
+
 /************************ BIG HERO ***********************/
 
 .big-hero-archives__block {
@@ -1180,42 +1211,111 @@ label {
 }
 
 
-/************************ 2 COLUMNS ***********************/
-.archives-content {
-}
 
-.archives-content__block {
+
+/************************ 2 COLUMNS ***********************/
+
+.archive-flex__block {
     display: flex;
-    align-items: end;
     gap: var(--size-md);
-    
+
     flex-wrap: wrap;
 }
 
-.archives-content__left {
+.archive-blood__block {
     display: flex;
-    justify-content: ;
-    flex: 1 1 350px;
+    flex-direction: column;
+
+    gap: var(--size-md)
 }
 
-.archives-content__rigth {
-    flex: 1 1 350px;
+.archive-flex__left {
+    flex: 1 1 300px;
 
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm)
+}
+
+.archive-flex__right {
     position: relative;
 
-    @media (max-width: 350px) {
-        order: -1;
-    }
+    flex: 1 1 300px;
 }
 
-.Manet-Postit-Rigth {
+.postit-archives {
     position: absolute;
     bottom: 0;
     left: 0;
-    transform: rotate(10deg);
 
-    max-width: 345px;
+    transform: rotate(9deg);
+
+    width: 250px;
 }
+
+.segundo {
+    order: -1;
+}
+
+.postit__left {
+    position: absolute;
+    bottom: 0;
+    left: calc(100% - 200px);
+
+    transform: rotate(-9deg);
+
+    width: 200px;
+}
+
+
+
+
+/************************ COMMENTS ***********************/
+.comments {
+    background-color: var(--color-yellow);
+
+}
+
+.comments__block {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--size-xxl)
+}
+
+.comments__heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    border-bottom: 1px solid var(--color-dark);
+    padding-bottom: var(--size-xl)
+}
+
+.comments__buttons {
+    display: flex;
+    gap: var(--size-md)
+}
+
+.comments__comments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: var(--size-md)
+}
+
+.comments__comment {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-lg)
+}
+
+
+
+
+
+
+
 
 
 
@@ -1236,7 +1336,7 @@ label {
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: var(--size-xl);
 
     @media (max-width: 600px) {
@@ -1273,7 +1373,7 @@ label {
     flex-direction: column;
     justify-content: space-between;
 
-    @media (max-width: 1024px) {
+    @media (max-width: 770px) {
         grid-row: 1 / 2;
 
         gap: var(--size-xxs);
