@@ -7,29 +7,30 @@
     <title>Colección | ARCHIE</title>
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
-    <link rel="icon" href="media/Mosca.png"> 
+    <link rel="icon" href="media/Mosca.png">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body>
 
     <!---------------- HEADER -------------->
-    <header class="header section">
+    <header class="header">
         <nav class="header__nav">
             <h1>
                 <ul class="header__logo">
                     <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
-                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                    <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
                 <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                    <li><a class="menu-link" href="index.html#random">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
                     <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
                     <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
                 </ul>
@@ -253,7 +254,7 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#" title="">
+                    <a href="eiffel.html" title="Aquel que intentó vender la Torre Eiffel (dos veces)">
                         <picture class="picture">
                             <source srcset="media/Collection-8.avif" type="image/avif">
                             <source srcset="media/Collection-8.webp" type="image/webp">
@@ -524,7 +525,7 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#" title="">
+                    <a href="helechos.html" title="La humanidad y su obsesión con los helechos">
                         <picture class="picture">
                             <source srcset="media/Collection-18.avif" type="image/avif">
                             <source srcset="media/Collection-18.webp" type="image/webp">
@@ -604,7 +605,7 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#" title="">
+                    <a href="emu.html" title="La guerra de los emus">
                         <picture class="picture">
                             <source srcset="media/Collection-21.avif" type="image/avif">
                             <source srcset="media/Collection-21.webp" type="image/webp">

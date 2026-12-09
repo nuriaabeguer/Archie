@@ -8,25 +8,26 @@
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="media/Mosca.png">
+    <script defer src="js/index.js"></script>
 </head>
 
 
 <body>
 
     <!---------------- HEADER -------------->
-    <header class="header section">
+    <header class="header">
         <nav class="header__nav">
             <h1>
                 <ul class="header__logo">
                     <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
-                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                    <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
                 <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
@@ -103,21 +104,14 @@
 
         <section class="archive-blood section section-archives">
             <div class="archive-blood__block block">
-                <p>Un cuadro de un torero muerto. que acaba convirtiendo una disputa artística en un duelo de esgrima.
-                    Porque, al parecer, en el siglo XIX no bastaba con escribir una reseña poniendo que un cuadro era
-                    una mierda. A veces había que sacar las espadas. Édouard Manet: pintó un muerto y casi acaba
-                    habiendo otro.</p>
+                <p>Un cuadro de un torero muerto. que acaba convirtiendo una disputa artística en un duelo de esgrima. Porque, al parecer, en el siglo XIX no bastaba con escribir una reseña poniendo que un cuadro era una mierda. A veces había que sacar las espadas. Édouard Manet: pintó un muerto y casi acaba habiendo otro.</p>
             </div>
         </section>
 
         <section class="archive-flex section section-archives">
             <div class="archive-flex__block block">
                 <div class="archive-flex__left">
-                    <p>La historia empieza en 1864, cuando Manet presenta Episodio de una corrida de toros en el Salón
-                        de París, una exposición importantísima en la que los artistas se jugaban buena parte de su
-                        prestigio. Y la crítica se lo comió vivo. Uno de los comentarios más memorables comparaba al
-                        torero con un muñeco de madera muerto por un ratón. Es decir, que no estaban precisamente
-                        repartiendo estrellas Michelin.</p>
+                    <p>La historia empieza en 1864, cuando Manet presenta Episodio de una corrida de toros en el Salón de París, una exposición importantísima en la que los artistas se jugaban buena parte de su prestigio. Y la crítica se lo comió vivo. Uno de los comentarios más memorables comparaba al torero con un muñeco de madera muerto por un ratón. Es decir, que no estaban precisamente repartiendo estrellas Michelin.</p>
                 </div>
                 <div class="archive-flex__right">
                     <picture>
@@ -133,9 +127,7 @@
 
         <section class="archive-blood section section-archives">
             <div class="archive-blood__block block">
-                <p>Manet, que estaba intentando romper con las convenciones pictóricas de la época y tenía una relación
-                    bastante complicada con las críticas, no se tomó demasiado bien que se rieran de su trabajo. Y aquí
-                    es donde la historia se pone interesante.</p>
+                <p>Manet, que estaba intentando romper con las convenciones pictóricas de la época y tenía una relación bastante complicada con las críticas, no se tomó demasiado bien que se rieran de su trabajo. Y aquí es donde la historia se pone interesante.</p>
             </div>
         </section>
 
@@ -143,14 +135,9 @@
             <div class="archive-flex__block block">
                 <div class="archive-flex__left">
                     <p>El problema no era solo el torero. Era Manet.</p>
-                    <p>En febrero de 1870, Manet se enfadó con Edmond Duranty, escritor y crítico de arte que, además,
-                        era amigo suyo. ¿El motivo? Duranty había publicado una crítica en la que, según Manet, no había
-                        prestado suficiente atención a su obra. Manet se lo encontró en el Café Guerbois, le soltó una
-                        bofetada y lo retó a un duelo. Porque, al parecer, decir «oye, tu crítica me ha sentado fatal»
-                        era demasiado poco francés para la ocasión.</p>
+                    <p>En febrero de 1870, Manet se enfadó con Edmond Duranty, escritor y crítico de arte que, además, era amigo suyo. ¿El motivo? Duranty había publicado una crítica en la que, según Manet, no había prestado suficiente atención a su obra. Manet se lo encontró en el Café Guerbois, le soltó una bofetada y lo retó a un duelo. Porque, al parecer, decir «oye, tu crítica me ha sentado fatal» era demasiado poco francés para la ocasión.</p>
                     <p>Y Duranty aceptó. ¡ACEPTÓ!</p>
-                    <p>El 23 de febrero de 1870, los dos se presentaron para resolver sus diferencias con espadas. El
-                        escritor Émile Zola estuvo presente como testigo y dejó constancia del enfrentamiento.</p>
+                    <p>El 23 de febrero de 1870, los dos se presentaron para resolver sus diferencias con espadas. El escritor Émile Zola estuvo presente como testigo y dejó constancia del enfrentamiento.</p>
                 </div>
                 <div class="archive-flex__right segundo">
                     <picture>
@@ -166,32 +153,23 @@
 
         <section class="archive-blood section section-archives">
             <div class="archive-blood__block block">
-                <p>Lo mejor es que aquello no terminó con uno de los dos atravesado como el pobre torero del cuadro.
-                    Según el relato del duelo, ambos se lanzaron a atacar con tanto entusiasmo que las hojas de las
-                    espadas acabaron doblándose. Hubo algunos cortes, pero ninguno murió. Al final, consideraron que el
-                    honor estaba satisfecho y se reconciliaron.</p>
+                <p>Lo mejor es que aquello no terminó con uno de los dos atravesado como el pobre torero del cuadro. Según el relato del duelo, ambos se lanzaron a atacar con tanto entusiasmo que las hojas de las espadas acabaron doblándose. Hubo algunos cortes, pero ninguno murió. Al final, consideraron que el honor estaba satisfecho y se reconciliaron.</p>
             </div>
         </section>
 
         <section class="archive-flex section section-archives">
             <div class="archive-flex__block block">
                 <div class="archive-flex__left">
-                    <p>Es decir: dos hombres adultos, en pleno siglo XIX, casi se hacen agujeros por una discusión
-                        artística y terminan doblando el material de esgrima. Todo por una crítica.</p>
-                    <p>Y ojo, porque el duelo no fue directamente por El torero muerto. La obra y las críticas que
-                        recibió forman parte de la historia de Manet como artista polémico, pero la disputa concreta con
-                        Duranty tuvo que ver con una crítica posterior a su trabajo. No vayamos a atribuirle al pobre
-                        torero también el mérito de organizar el combate.</p>
-                    <p>La ironía final es maravillosa: Manet quería que su pintura se tomara en serio y acabó
-                        protagonizando una historia que parece una comedia de época. Hoy El torero muerto está en la
-                        National Gallery of Art de Washington y se estudia como una obra importante de su trayectoria.
+                    <p>Es decir: dos hombres adultos, en pleno siglo XIX, casi se hacen agujeros por una discusión artística y terminan doblando el material de esgrima. Todo por una crítica.</p>
+                    <p>Y ojo, porque el duelo no fue directamente por El torero muerto. La obra y las críticas que recibió forman parte de la historia de Manet como artista polémico, pero la disputa concreta con Duranty tuvo que ver con una crítica posterior a su trabajo. No vayamos a atribuirle al pobre torero también el mérito de organizar el combate.</p>
+                    <p>La ironía final es maravillosa: Manet quería que su pintura se tomara en serio y acabó protagonizando una historia que parece una comedia de época. Hoy El torero muerto está en la National Gallery of Art de Washington y se estudia como una obra importante de su trayectoria.
                     </p>
                 </div>
                 <div class="archive-flex__right">
                     <picture>
                         <source srcset="media/Manet-Esgrima.avif" type="image/avif">
                         <source srcset="media/Manet-Esgrima.webp" type="image/webp">
-                        <img class="img-archive" src="media/Manet-Esgrima.jpg" alt="Retrato Manet">
+                        <img class="img-archive img-esgrima" src="media/Manet-Esgrima.jpg" alt="Retrato Manet">
                     </picture>
                     <img class="postit__bottom" src="media/Manet-Postit-2.svg"
                         alt="Algo nos dice que Manet no está disfrutando de las reseñas">
@@ -202,9 +180,7 @@
         <section class="archive-blood section section-archives">
             <div class="archive-blood__block block">
                 <h4 class="mono">MORALEJA: Ninguna</h4>
-                <p>Bueno, quizá una: si vas a dedicarte al arte, procura que tus amigos sepan aceptar críticas. Y si
-                    eres crítico de arte, igual no le digas a un pintor con mal genio que su torero parece un muñeco de
-                    madera. O hazlo, pero aprende esgrima primero. </p>
+                <p>Bueno, quizá una: si vas a dedicarte al arte, procura que tus amigos sepan aceptar críticas. Y si eres crítico de arte, igual no le digas a un pintor con mal genio que su torero parece un muñeco de madera. O hazlo, pero aprende esgrima primero. </p>
             </div>
         </section>
 
@@ -215,30 +191,24 @@
                 <div class="comments__heading">
                     <h4>COMENTARIOS</h4>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark" href="#" title="#"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark" href="#" title="#"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <a class="btn btn-dark-small" href="#" title="#"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
+                        <a class="btn btn-dark-small" href="#" title="#"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
                     </div>
                 </div>
                 <div class="comments__comments">
                     <div class="comments__comment">
-                        <h5>NOMBRE USUARIO</h5>
-                        <p>Amet consectetur. Turpis nunc arcu nulla scelerisque lobortis. Integer ultricies elementum
-                            nec sodales sagittis. Dis sed varius fringilla morbi mi. Mauris vulputate sed ullamcorper
-                            nunc praesent. </p>
+                        <h4>Martina Soler</h4>
+                        <p>No sabía que necesitaba leer esto hasta que lo he leído. Ahora tengo más preguntas que respuestas, pero al menos tengo criterio. O eso quiero creer.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
                     </div>
                     <div class="comments__comment">
-                        <h5>NOMBRE USUARIO</h5>
-                        <p>Amet consectetur. Turpis nunc arcu nulla scelerisque lobortis. Integer ultricies elementum
-                            nec sodales sagittis. Dis sed varius fringilla morbi mi. Mauris vulputate sed ullamcorper
-                            nunc praesent. </p>
+                        <h4>Javier Andreu</h4>
+                        <p>He entrado por curiosidad y he salido cuestionándome absolutamente todo. Gracias, Archie. Mi estabilidad mental os lo agradece (creo).</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
                     </div>
                     <div class="comments__comment">
-                        <h5>NOMBRE USUARIO</h5>
-                        <p>Amet consectetur. Turpis nunc arcu nulla scelerisque lobortis. Integer ultricies elementum
-                            nec sodales sagittis. Dis sed varius fringilla morbi mi. Mauris vulputate sed ullamcorper
-                            nunc praesent. </p>
+                        <h4>Lucas Lopez</h4>
+                        <p>Una lectura necesaria, aunque nadie la hubiera pedido. Como tantas cosas en esta vida, pero esta al menos tiene sentido del humor.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
                     </div>
                 </div>
@@ -388,9 +358,7 @@
                             <h2>AÑADIR?</h2>
                         </div>
                     </div>
-                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos
-                        conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia.
-                        Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
+                    <p class="span">¿Algún tema que te ronda la cabeza? ¿Alguna historia absurda que necesitamos conocer? Somos todo oídos. Aceptamos ideas, curiosidades y obsesiones de dudosa importancia. Nunca se sabe cuándo pueden acabar convertidas en nuestro próximo artículo.</p>
                 </div>
 
                 <form id="contacto" class="form" action="#" method="post">

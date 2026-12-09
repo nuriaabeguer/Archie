@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="media/Mosca.png">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body>
@@ -17,18 +18,18 @@
             <h1>
                 <ul class="header__logo">
                     <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
-                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                    <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
                 <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                    <li><a class="menu-link" href="index.html#random">02. ARCHIVO ALEATORIO</a></li>
+                    <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
                     <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
                     <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
                 </ul>

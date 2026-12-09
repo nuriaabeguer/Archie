@@ -50,17 +50,15 @@
     --font-p-mono: 400 1.125rem "IBM Plex Mono", monospace;
 
     --font-link: 300 1rem "IBM Plex Mono", monospace;
-    --font-menu-link: 300 clamp(2rem, 5vw, 4rem) "IBM Plex Mono", monospace;
+    --font-link-small: 300 .875rem "IBM Plex Mono", monospace;
+    --font-menu-link: 300 clamp(1.125rem, 5vw, 4rem) "IBM Plex Mono", monospace;
 
-    --font-span: 200 1rem "IBM Plex Mono", monospace;
+    --font-span: 200 clamp(.75rem, 5vw, 1rem) "IBM Plex Mono", monospace;
 
     /********** SOMBRAS **********/
     --shadow:2px 2px 10px rgba(28, 28, 28, 0.3);
 }
 
-
-
-/********************** ANIMATION **********************/
 
 
 
@@ -71,6 +69,10 @@
     margin: 0;
     box-sizing: border-box;
     font-family: "Overused Grotesk", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -183,6 +185,15 @@ a.btn, button {
     &.btn-light{
         background-color: var(--color-yellow);
         color: var(--color-green);
+    }
+
+        &.btn-dark-small {
+        font: var(--font-link-small);
+
+        background-color: var(--color-green);
+        color: var(--color-yellow); 
+
+        padding: var(--size-xxs) var(--size-xs);
     }
     
 
@@ -373,7 +384,7 @@ label {
 
     display: none;
 
-    &:target {
+    &.active {
         display: flex;
     }
 }
@@ -390,17 +401,14 @@ label {
 }
 
 
-
-
 /********************** HERO **********************/
 
 .hero {
-    position: relative;
-
+    overflow: hidden;
 }
 
 .hero__block {
-    overflow: hidden;
+    position: relative;
     min-height: 90vh;
 }
 
@@ -569,6 +577,16 @@ label {
     margin: 0 auto;
 }
 
+.span-row-random {
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        justify-content: start;
+        gap: var(--size-md);
+    }
+}
 
 /********************** INFO **********************/
 
@@ -598,7 +616,7 @@ label {
     box-shadow: var(--shadow);
 
     @media (max-width: 768px) {
-        padding: var(--size-lg)
+        padding: var(--size-sm)
     }
 }
 
@@ -819,6 +837,17 @@ label {
     display: flex;
     justify-content: center;
     gap: var(--size-xxl);
+
+    @media (max-width: 1024px) {
+        gap: var(--size-lg);
+    }
+
+    @media (max-width: 768px) {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--size-sm);
+    }
 }
 
 
@@ -1087,12 +1116,20 @@ label {
 
 .intereses__block {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--size-md);
+
+    @media (max-width: 768px) {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
 }
 
 .text__content:nth-child(3) {
     grid-column: span 2;
+
+    @media (max-width: 768px) {
+        grid-column: auto;
+    }
 }
 
 
@@ -1104,10 +1141,18 @@ label {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--size-xl) var(--size-md);
+
+    @media (max-width: 768px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
 
-.philosophy__title {
+.philosophy__title, .philosophy__content-bottom {
     grid-column: span 2;
+
+    @media (max-width: 768px) {
+        grid-column: auto;
+    }
 }
 
 .philosophy__content {
@@ -1128,11 +1173,6 @@ label {
     }
 }
 
-.philosophy__content-bottom {
-    grid-column: span 2;
-}
-
-
 
 
 /********************** CONTENT **********************/
@@ -1145,7 +1185,6 @@ label {
 }
 
 .about-content {
-    display: flex;
     width: 100%;
     height: 100%;
 }
@@ -1267,8 +1306,20 @@ label {
     width: 200px;
 }
 
+.img-archive {
+    height: 100%;
+} 
 
+.img-esgrima {
+    height: auto;
+}
 
+.carta-pokemon {
+    height: auto;
+    transform: rotate(4deg);
+    padding: var(--size-sm);
+    box-shadow: var(--shadow);
+}
 
 /************************ COMMENTS ***********************/
 .comments {
@@ -1286,28 +1337,55 @@ label {
 .comments__heading {
     display: flex;
     justify-content: space-between;
-    align-items: end;
+    align-items: end;ç
 
     border-bottom: 1px solid var(--color-dark);
-    padding-bottom: var(--size-xl)
+    padding-bottom: var(--size-xl);
+
+    flex-wrap: wrap;
+
+    border-bottom: 1px solid var(--color-dark);
+    padding-bottom: var(--size-lg)
+
+    @media (min-width: 1024px) {
+        justify-content: end;
+        gap: var(--size-md);
+    }
+
 }
 
 .comments__buttons {
     display: flex;
-    gap: var(--size-md)
+    gap: var(--size-sm);
+
+    @media (min-width: 1024px) {
+        width: 100%;
+        justify-content: space-between;
+    }
+
 }
 
 .comments__comments {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 
-    gap: var(--size-md)
+    gap: var(--size-lg);
 }
 
 .comments__comment {
     display: flex;
     flex-direction: column;
-    gap: var(--size-lg)
+    gap: var(--size-sm);
+
+    & h4 {
+        text-transform: uppercase;
+    }
+
+    & span {
+        display: flex;
+        align-items: center;
+        gap: var(--size-xs);
+    }
 }
 
 
@@ -1336,10 +1414,10 @@ label {
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--size-xl);
 
-    @media (max-width: 600px) {
+    @media (max-width:768px) {
         grid-template-columns: repeat(1, 1fr);
         gap: var(--size-xxl);
     }
@@ -1366,6 +1444,10 @@ label {
     font-size: clamp(3rem, 5vw, 6.25rem);
     letter-spacing: 3.4375rem;
     line-height: 0.8;
+
+    @media (max-width: 1024px) {
+        letter-spacing: 1.5rem;
+    }
 }
 
 .footer__right {
@@ -1373,9 +1455,8 @@ label {
     flex-direction: column;
     justify-content: space-between;
 
-    @media (max-width: 770px) {
+    @media (max-width: 768px) {
         grid-row: 1 / 2;
-
         gap: var(--size-xxs);
     }
 }

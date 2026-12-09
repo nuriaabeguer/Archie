@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="media/Mosca.png">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body>
@@ -19,14 +20,14 @@
             <h1>
                 <ul class="header__logo">
                     <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__top">
                     <a href="index.html" class="heading-h3">ARCHIE</a>
-                    <a class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                    <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
                 </div>
                 <ul class="popup-menu__nav">
                     <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
@@ -254,7 +255,7 @@
                         <img src="media/Home-5.jpg" alt="Bocetos monjes edad media" loading="lazy">
                     </picture>
                 </div>
-                <div class="span-row">
+                <div class="span-row span-row-random">
                     <span>ARCHIVO ALEATORIO</span>
                     <a class="btn btn-dark" href="#" title="Descubrir archivo aleatorio">DESCUBRIR</a>
                     <span>AUTOR ? - ? - ???</span>
@@ -323,7 +324,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="favorites__card" href="#" title="#">
+                        <a class="favorites__card" href="helechos.html" title="La humanidad y su obsesión con los helechos">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 06</span>
                                 <span>AUTOR ?</span>
@@ -355,7 +356,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="favorites__card" href="#" title="#">
+                        <a class="favorites__card" href="emu.html" title="La guerra de los emú">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 03</span>
                                 <span>AUTOR ??</span>
@@ -479,9 +480,15 @@
 <!-- poner loading=lazy en la img y alt en todas las fotos--> 
 
 
+
+
+
 <!-- PREGUNTAS
 - Que hago con el H1?? -> <h1>ARCHIE: curiosidades, dramas históricos y datos innecesarios</h1>.
+- Como hago responsive los span del popup-menu
+- Tiene que ser si o si un button en el header para hacer la animacion de JS?
+- No me cuadra bien la E del header con la X del popup
+- En que contenedor pongo los helechos?
 
 
 Light House -> PAGE SPEED INSIGHT -> Para comprobar seo, accesibilidad...
---> 
