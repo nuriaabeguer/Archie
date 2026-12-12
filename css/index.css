@@ -5,7 +5,7 @@
 
 @font-face {
     font-family: "Overused Grotesk";
-    src: url("../fonts/OverusedGrotesk-VF.woff2") format("woff2");
+    src: url("../fonts/OverusedGrotesk-VF.ttf") format("truetype");
     font-weight: 300 900;
     font-style: normal;
     font-display: swap;
@@ -162,7 +162,7 @@ a.link {
     transition: opacity 200ms;
 }
 
-a.btn, button {
+.btn {
     font: var(--font-link);
     letter-spacing: .1125rem;
 
@@ -285,10 +285,20 @@ label {
     flex-direction: column;
 }
 
-.span-row, .title-row {
+.span-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    z-index: 1;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
 
     z-index: 1;
 }
@@ -354,8 +364,6 @@ label {
     position: fixed;
     width: 100%;
     z-index: 10;
-    /*mix-blend-mode: difference;
-    color: white;*/
 }
 
 .header__logo {
@@ -369,10 +377,8 @@ label {
 
 #popup-menu {
     background-color: var(--color-light);
-    height: 100vh;
+    min-height: 100vh;
     width: 100vw;
-
-    padding: var(--size-md) var(--size-xl);
 
     display: flex;
     flex-direction: column;
@@ -387,6 +393,17 @@ label {
     &.active {
         display: flex;
     }
+}
+
+.popup-menu__block {
+    padding: var(--size-md) 0;
+
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .popup-menu__top {
@@ -440,6 +457,12 @@ label {
     left: 35%;
     transform: rotate(-2.746deg);
     z-index: 5;
+
+    @media (max-width: 768px) {
+        top: 18%;
+        right: 4%;
+        left: auto;
+    }
 }
 
 .postit__amarillo-silla {
@@ -472,6 +495,12 @@ label {
     left: 23%;
     transform: rotate(5.897deg);
     z-index: 3;
+
+    @media (max-width: 768px) {
+        width: 55vw;
+        top: 40%;
+        left: 8%;
+    }
 }
 
 .moneda-julio {
@@ -540,6 +569,7 @@ label {
 }
 
 
+
 /********************** YELLOW **********************/
 
 .yellow {
@@ -566,7 +596,7 @@ label {
     justify-content: center;
 
     position: relative;
-    height: 30rem;
+    min-height: 30rem;
 }
 
 .yellow__image {
@@ -590,6 +620,10 @@ label {
 
 /********************** INFO **********************/
 
+.info {
+    overflow: hidden;
+}
+
 .info__block {
     min-height: 90vh;
 
@@ -600,7 +634,7 @@ label {
 .info__card {
     padding: var(--size-xxl);
 
-    background-image: url(../media/Home-2.jpg);
+    background-image: url(../media/home-fondo-info.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -779,7 +813,7 @@ label {
 
     & h3 {
         font-family: "IBM Plex Mono";
-        font-size: clamp(2.5rem, 5vw, 4rem);
+        font-size: clamp(2rem, 5vw, 4rem);
         font-weight: 600;
     }
 
@@ -808,7 +842,7 @@ label {
 /********************** BANER SMALL **********************/
 
 .banner-small__block {
-    height: 50vh;
+    min-height: 50vh;
     max-width: 80%;
 
     display: flex;
@@ -1008,7 +1042,7 @@ label {
 .hero-about__block {
     position: relative;
 
-    height: 100vh;
+    min-height: 100vh;
 
     display: flex;
     flex-direction: column;
@@ -1030,6 +1064,11 @@ label {
 
 /********************** INTRODUCTION **********************/
 
+.introduction {
+    overflow: hidden;
+}
+
+
 .introduction__block {
     display: flex;
     gap: var(--size-lg);
@@ -1039,7 +1078,7 @@ label {
 
 .postits__group {
     position: relative;
-    min-height: 300px;
+    min-height: 18.75rem;
 
     flex: 1 1 300px;
 }
@@ -1068,7 +1107,7 @@ label {
 }
 
 .introduction__content {
-    min-height: 350px;
+    min-height: 21.875rem;
 
     display: flex;
     flex-direction: column;
@@ -1163,7 +1202,7 @@ label {
     gap: var(--size-sm);
 }
 
-.about__cuño {
+.about__cuno {
     display: flex;
     justify-content: center;
     transform: rotate(8deg);
@@ -1226,7 +1265,7 @@ label {
 
 /************************ HERO ***********************/
 .hero-archives__block {
-    height: 90vh;
+    min-height: 90vh;
 
     display: flex;
     flex-direction: column;
@@ -1364,7 +1403,7 @@ label {
 height: auto;
 }
 
-.cleopatra-cuño {
+.cleopatra-cuno {
     height: auto;
     transform: rotate(-10deg);
 }
@@ -1377,6 +1416,7 @@ height: auto;
     display: flex;
     justify-content: center;
 }
+
 
 
 /************************ COMMENTS ***********************/
