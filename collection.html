@@ -9,6 +9,27 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="media/mosca.png">
     <script defer src="js/index.js"></script>
+
+    <!-- META TAGS -->
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="ARCHIE — Curiosidades, dramas históricos y datos innecesarios" />
+    <meta name="description" content="Revista de curiosidades, arte y dramas históricos: objetos absurdos y preguntas que nadie había pedido. Datos innecesarios con los que ser insoportable." />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io/" />
+    <meta property="og:title" content="ARCHIE — Curiosidades, dramas históricos y datos innecesarios" />
+    <meta property="og:description" content="Revista de curiosidades, arte y dramas históricos: objetos absurdos y preguntas que nadie había pedido. Datos innecesarios con los que ser insoportable." />
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io/" />
+    <meta property="twitter:title" content="ARCHIE — Curiosidades, dramas históricos y datos innecesarios" />
+    <meta property="twitter:description" content="Revista de curiosidades, arte y dramas históricos: objetos absurdos y preguntas que nadie había pedido. Datos innecesarios con los que ser insoportable." />
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <!-- Meta Tags Generated with https://metatags.io -->
 </head>
 
 <body>
@@ -18,27 +39,27 @@
         <nav class="header__nav block">
             <h1>
                 <ul class="header__logo">
-                    <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a href="index.html" class="heading-h3" title="Ir a la home">ARCHI</a></li>
+                    <li><button id="trigger-menu" class="heading-h3 burger" title="Abrir el menú">E</button></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__block block">
                     <div class="popup-menu__top">
-                        <a href="index.html" class="heading-h3">ARCHIE</a>
-                        <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                        <a href="index.html" class="heading-h3" title="Ir a la home">ARCHIE</a>
+                        <button id="close-menu" class="close-popup heading-h3" title="Cerrar el menú"><i class="ri-close-large-line"></i></button>
                     </div>
                     <ul class="popup-menu__nav">
-                        <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                        <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
-                        <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
-                        <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
+                        <li><a class="menu-link" href="#" title="Ver el archivo del día">01. ARCHIVO DEL DÍA</a></li>
+                        <li><a class="menu-link" href="index.html#random" title="Ver el archivo aleatorio">02. ARCHIVO ALEATORIO</a></li>
+                        <li><a class="menu-link" href="collection.html" title="Ir a colección">03. COLECCIÓN</a></li>
+                        <li><a class="menu-link" href="about.html" title="Ir a About Us">04. ABOUT US</a></li>
                     </ul>
-                    <div class="span-row">
-                        <a class="span" href="#">INSTAGRAM</a>
-                        <a class="span" href="#contacto">¿ALGO QUE AÑADIR?</a>
-                    </div>
+                    <ul class="span-row">
+                        <li><a class="span" href="#" title="Ir a Instagram">INSTAGRAM</a></li>
+                        <li><a class="span" href="#contacto" title="Ir a contacto">¿ALGO QUE AÑADIR?</a></li>
+                    </ul>
                 </div>
             </div>
         </nav>
@@ -53,16 +74,16 @@
         </section>
 
         <!---------------- FILTROS -------------->
-        <section class="filtros section">
+        <div class="filtros section">
             <div class="filtros__block block">
                 <ul class="filtros__list">
-                    <li><a class="link" href="#" title="">MÁS RECIENTES</a></li>
-                    <li><a class="link" href="#" title="">MÁS ANTIGUOS</a></li>
-                    <li><a class="link" href="#" title="">FAVORITOS</a></li>
-                    <li><a class="link" href="#" title="">??????</a></li>
+                    <li><h3><a class="link" href="#" title="Filtrar más recientes">MÁS RECIENTES</a></h3></li>
+                    <li><h3><a class="link" href="#" title="Filtrar más antiguos">MÁS ANTIGUOS</a></h3></li>
+                    <li><h3><a class="link" href="#" title="Filtrar favoritos">FAVORITOS</a></h3></li>
+                    <li><h3><a class="link" href="#" title="??????">??????</a></h3></li>
                 </ul>
             </div>
-        </section>
+        </div>
 
         <!---------------- ARCHIVOS -------------->
         <section class="archives section">
@@ -95,7 +116,7 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="manet.html" title="">
+                    <a href="manet.html" title="Manet: Un hombre de mecha (muy) corta y largo ego">
                         <picture class="picture">
                             <source srcset="media/collection-torero.avif" type="image/avif">
                             <source srcset="media/collection-torero.webp" type="image/webp">
@@ -447,16 +468,16 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="veronesse.html" title="Como vacilar a la inquisición con Veronesse">
+                    <a href="veronesse.html" title="Como vacilar a la inquisición con Veronese">
                         <picture class="picture">
                             <source srcset="media/collection-veronesse.avif" type="image/avif">
                             <source srcset="media/collection-veronesse.webp" type="image/webp">
-                            <img class="image" src="media/collection-veronesse.jpg" alt="Última cena, Veronesse" loading="lazy">
+                            <img class="image" src="media/collection-veronesse.jpg" alt="Última cena, Veronese" loading="lazy">
                         </picture>
                         <picture>
                             <source srcset="media/collection-veronesse-hover.avif" type="image/avif">
                             <source srcset="media/collection-veronesse-hover.webp" type="image/webp">
-                            <img class="image image-hover" src="media/collection-veronesse-hover.jpg" alt="Última cena, Veronesse - Filtro amarillo" loading="lazy">
+                            <img class="image image-hover" src="media/collection-veronesse-hover.jpg" alt="Última cena, Veronese - Filtro amarillo" loading="lazy">
                         </picture>
                         <div class="title archives__title">
                             <span>ARCHIVO Nº-08</span>
@@ -468,7 +489,7 @@
                             <div class="title-row">
                                 <h4>INQUISICIÓN</h4>
                                 <h4>CON</h4>
-                                <h4>VERONESSE</h4>
+                                <h4>VERONESE</h4>
                             </div>
                         </div>
                     </a>
@@ -662,7 +683,7 @@
                     </a>
                 </div>
                 <div class="image__content image__content--text archives__content">
-                    <a href="#" title="">
+                    <a href="#" title="Tess">
                         <picture class="picture">
                             <source srcset="media/collection-tess.avif" type="image/avif">
                             <source srcset="media/collection-tess.webp" type="image/webp">
@@ -692,17 +713,17 @@
         <div class="footer__block block">
             <div class="footer__left">
                 <ul class="footer__links">
-                    <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="index.html#random">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ver archivo del día">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="collection.html" title="Ver colección">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="index.html#random" title="Ver archivo aleatorio">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
                     <!--La IA me indicó como poner el href para que llevara a una sección conreta en otra página-->
-                    <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="about.html" title="Ver About Us">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
-                    <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ir a Instagram">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
-                <a class="heading-h1 logo__footer" href="index.html">ARCHIE</a>
+                <a class="heading-h1 logo__footer" href="index.html" title="Ir a la home">ARCHIE</a>
             </div>
             <div class="footer__right">
                 <div class="footer__content">
@@ -738,7 +759,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light">ENVIAR</button>
+                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>

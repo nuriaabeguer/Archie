@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="media/mosca.png">
@@ -41,27 +42,27 @@
         <nav class="header__nav block">
             <h1>
                 <ul class="header__logo">
-                    <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a href="index.html" class="heading-h3" title="Ir a la home">ARCHI</a></li>
+                    <li><button id="trigger-menu" class="heading-h3 burger" title="Abrir el menú">E</button></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__block block">
                     <div class="popup-menu__top">
-                        <a href="index.html" class="heading-h3">ARCHIE</a>
-                        <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                        <a href="index.html" class="heading-h3" title="Ir a la home">ARCHIE</a>
+                        <button id="close-menu" class="close-popup heading-h3" title="Cerrar el menú"><i class="ri-close-large-line"></i></button>
                     </div>
                     <ul class="popup-menu__nav">
-                        <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                        <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
-                        <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
-                        <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
+                        <li><a class="menu-link" href="#" title="Ver el archivo del día">01. ARCHIVO DEL DÍA</a></li>
+                        <li><a class="menu-link" href="index.html#random" title="Ver el archivo aleatorio">02. ARCHIVO ALEATORIO</a></li>
+                        <li><a class="menu-link" href="collection.html" title="Ir a colección">03. COLECCIÓN</a></li>
+                        <li><a class="menu-link" href="about.html" title="Ir a About Us">04. ABOUT US</a></li>
                     </ul>
-                    <div class="span-row">
-                        <a class="span" href="#">INSTAGRAM</a>
-                        <a class="span" href="#contacto">¿ALGO QUE AÑADIR?</a>
-                    </div>
+                    <ul class="span-row">
+                        <li><a class="span" href="#" title="Ir a Instagram">INSTAGRAM</a></li>
+                        <li><a class="span" href="#contacto" title="Ir a contacto">¿ALGO QUE AÑADIR?</a></li>
+                    </ul>
                 </div>
             </div>
         </nav>
@@ -70,48 +71,48 @@
 
     <main>
         <!--------------- HERO ---------------->
-        <section class="hero section">
+        <div class="hero section">
             <div class="hero__block block">
                 <picture>
-                    <source srcset="media/hero-moneda-1.avif" type="image/avif">
-                    <source srcset="media/hero-moneda-1.webp" type="image/webp">
-                    <img class="hero__image moneda-cleo" alt="Moneda Cleopatra" src="media/hero-moneda-1.png">
+                    <source srcset="media/hero-moneda-cleopatra.avif" type="image/avif">
+                    <source srcset="media/hero-moneda-cleopatra.webp" type="image/webp">
+                    <img class="hero__image moneda-cleo" alt="Moneda Cleopatra" src="media/hero-moneda-cleopatra.png">
                 </picture>
                 <div class="hero__image postit__negro-farola">
-                    <img src="media/hero-postit-negro-1.svg" alt="¿Quien decidió como tienen que ser las farolas?">
+                    <img src="media/hero-postit-negro-farolas.svg" alt="¿Quien decidió como tienen que ser las farolas?">
                 </div>
                 <picture>
-                    <source srcset="media/hero-foto-2.avif" type="image/avif">
-                    <source srcset="media/hero-foto-2.webp" type="image/webp">
-                    <img class="hero__image foto__caras" src="media/hero-foto-2.jpg" alt="Cuadro Caras">
+                    <source srcset="media/hero-foto-caras.avif" type="image/avif">
+                    <source srcset="media/hero-foto-caras.webp" type="image/webp">
+                    <img class="hero__image foto__caras" src="media/hero-foto-caras.jpg" alt="Cuadro Caras">
                 </picture>
                 <picture>
-                    <source srcset="media/hero-postit-amarillo-1.avif" type="image/avif">
-                    <source srcset="media/hero-postit-amarillo-1.webp" type="image/webp">
-                    <img class="hero__image postit__amarillo-silla" src="media/hero-postit-amarillo-1.jpg" alt="Posit imagen silla">
+                    <source srcset="media/hero-postit-amarillo-silla.avif" type="image/avif">
+                    <source srcset="media/hero-postit-amarillo-silla.webp" type="image/webp">
+                    <img class="hero__image postit__amarillo-silla" src="media/hero-postit-amarillo-silla.jpg" alt="Posit imagen silla">
                 </picture>
                 <div class="hero__image postit__verde">
                     <img src="media/hero-postit-verde.svg" alt="¿Cual es la silla más perfecta de la historia?">
                 </div>
                 <picture>
-                    <source srcset="media/hero-foto-1.avif" type="image/avif">
-                    <source srcset="media/hero-foto-1.webp" type="image/webp">
-                    <img class="hero__image foto-niña" src="media/hero-foto-1.jpg" alt="Cuadro niña con gato">
+                    <source srcset="media/hero-foto-nina-gato.avif" type="image/avif">
+                    <source srcset="media/hero-foto-nina-gato.webp" type="image/webp">
+                    <img class="hero__image foto-nina" src="media/hero-foto-nina-gato.jpg" alt="Cuadro niña con gato">
                 </picture>
                 <picture>
-                    <source srcset="media/hero-foto-4.avif" type="image/avif">
-                    <source srcset="media/hero-foto-4.webp" type="image/webp">
-                    <img class="hero__image foto-emu" src="media/hero-foto-4.jpg" alt="Hombre con emús australianos">
+                    <source srcset="media/hero-foto-emus.avif" type="image/avif">
+                    <source srcset="media/hero-foto-emus.webp" type="image/webp">
+                    <img class="hero__image foto-emu" src="media/hero-foto-emus.jpg" alt="Hombre con emús australianos">
                 </picture>
                 <picture>
-                    <source srcset="media/hero-moneda-2.avif" type="image/avif">
-                    <source srcset="media/hero-moneda-2.webp" type="image/webp">
-                    <img class="hero__image moneda-julio" src="media/hero-moneda-2.png" alt="Moneda Julio César">
+                    <source srcset="media/hero-moneda-julio.avif" type="image/avif">
+                    <source srcset="media/hero-moneda-julio.webp" type="image/webp">
+                    <img class="hero__image moneda-julio" src="media/hero-moneda-julio.png" alt="Moneda Julio César">
                 </picture>
                 <picture>
-                    <source srcset="media/hero-foto-3.avif" type="image/avif">
-                    <source srcset="media/hero-foto-3.webp" type="image/webp">
-                    <img class="hero__image foto-barba" src="media/hero-foto-3.jpg" alt="Cuadro retrato con mosca">
+                    <source srcset="media/hero-foto-barba.avif" type="image/avif">
+                    <source srcset="media/hero-foto-barba.webp" type="image/webp">
+                    <img class="hero__image foto-barba" src="media/hero-foto-barba.jpg" alt="Cuadro retrato con mosca">
                 </picture>
                 <picture>
                     <source srcset="media/hero-sello.avif" type="image/avif">
@@ -121,26 +122,26 @@
                 <picture>
                     <source srcset="media/hero-postit-granada.avif" type="image/avif">
                     <source srcset="media/hero-postit-granada.webp" type="image/webp">
-                    <img class="hero__image postit-granada" src="media/hero-postit-granada.jpg" alt="postit imagen fruta granada">
+                    <img class="hero__image postit__granada" src="media/hero-postit-granada.jpg" alt="postit imagen fruta granada">
                 </picture>
                 <picture>
                     <source srcset="media/hero-postit-caravaggio.avif" type="image/avif">
                     <source srcset="media/hero-postit-caravaggio.webp" type="image/webp">
-                    <img class="hero__image postit-caravaggio" src="media/hero-postit-caravaggio.jpg" alt="postit retrato caravaggio">
+                    <img class="hero__image postit__caravaggio" src="media/hero-postit-caravaggio.jpg" alt="postit retrato caravaggio">
                 </picture>
                 <div class="hero__image postit__amarillo-romano">
-                    <img src="media/hero-postit-amarillo-2.svg" alt="Los romanos y el noble arte de no cocinar">
+                    <img src="media/hero-postit-amarillo-romanos.svg" alt="Los romanos y el noble arte de no cocinar">
                 </div>
                 <div class="hero__image postit__negro-cosas">
-                    <img src="media/hero-postit-negro-2.svg" alt="Cosas que no sabias que necesitabas saber">
+                    <img src="media/hero-postit-negro-saber.svg" alt="Cosas que no sabias que necesitabas saber">
                 </div>
                 <picture>
-                    <source srcset="media/hero-foto-5.avif" type="image/avif">
-                    <source srcset="media/hero-foto-5.webp" type="image/webp">
-                    <img class="hero__image foto-señor" src="media/hero-foto-5.jpg" alt="Retrato mujer fea">
+                    <source srcset="media/hero-foto-señora.avif" type="image/avif">
+                    <source srcset="media/hero-foto-señora.webp" type="image/webp">
+                    <img class="hero__image foto-senor" src="media/hero-foto-señora.jpg" alt="Retrato señora">
                 </picture>
             </div>
-        </section>
+        </div>
 
         <!---------------- YELLOW (ÚLTIMO ARTICULO) ---------------->
         <section class="yellow section">
@@ -226,7 +227,7 @@
                     </a>
                 </div>
                 <div class="last__card">
-                    <a class="last__card" href="#" title="#">
+                    <a class="last__card" href="silla.html" title="La mejor silla de la historia">
                         <div class="title">
                             <div class="title-row">
                                 <h3>LA MEJOR</h3>
@@ -311,12 +312,12 @@
         <!---------------- FAVORITES ---------------->
         <section class="favorites section">
             <div class="favorites__block block">
-                <div class="favorites__text">
-                    <p>Los favoritos del público (y los nuestros, que tampoco vamos a fingir imparcialidad). Una selección de artículos que han gustado especialmente, han generado preguntas o simplemente nos han hecho perder más tiempo del razonable investigando. Aquí están. No sabemos si te cambiarán la vida, pero alguna pestaña del navegador te van a abrir.</p>
+                <div class="favorites__heading">
+                    <h3 class="heading-h4">FAVORITOS</h3>
                 </div>
                 <ul class="favorites__cards">
                     <li>
-                        <a class="favorites__card" href="#" title="#">
+                        <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 19</span>
                                 <span>AUTOR ???</span>
@@ -330,7 +331,8 @@
                                 <picture>
                                     <source srcset="media/home-cleopatra-hover.avif" type="image/avif">
                                     <source srcset="media/home-cleopatra-hover.webp" type="image/webp">
-                                    <img class="image image-hover" src="media/home-cleopatra-hover.jpg" alt="Retrato Cleopatra - Filtro amarillo" loading="lazy">
+                                    <img class="image image-hover" src="media/home-cleopatra-hover.jpg"
+                                        alt="Retrato Cleopatra - Filtro amarillo" loading="lazy">
                                 </picture>
                             </div>
                             <div class="title">
@@ -357,12 +359,14 @@
                                 <picture class="picture">
                                     <source srcset="media/home-helechos.avif" type="image/avif">
                                     <source srcset="media/home-helechos.webp" type="image/webp">
-                                    <img class="image" src="media/home-helechos.jpg" alt="Ilustración fanáticos helechos" loading="lazy">
+                                    <img class="image" src="media/home-helechos.jpg" alt="Ilustración fanáticos helechos"
+                                        loading="lazy">
                                 </picture>
                                 <picture>
                                     <source srcset="media/home-helechos-hover.avif" type="image/avif">
                                     <source srcset="media/home-helechos-hover.webp" type="image/webp">
-                                    <img class="image image-hover" src="media/home-helechos-hover.jpg" alt="Ilustración fanáticos helechos - Filtro amarillo" loading="lazy">
+                                    <img class="image image-hover" src="media/home-helechos-hover.jpg"
+                                        alt="Ilustración fanáticos helechos - Filtro amarillo" loading="lazy">
                                 </picture>
                             </div>
                             <div class="title">
@@ -380,7 +384,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="favorites__card" href="emu.html" title="La guerra de los emú">
+                        <a class="favorites__card" href="emu.html" title="Australia y su guerra contra los emús">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 03</span>
                                 <span>AUTOR ??</span>
@@ -394,7 +398,8 @@
                                 <picture>
                                     <source srcset="media/home-emu-hover.avif" type="image/avif">
                                     <source srcset="media/home-emu-hover.webp" type="image/webp">
-                                    <img class="image image-hover" src="media/home-emu-hover.jpg" alt="Postal The Emu War - Filtro Amarillo" loading="lazy">
+                                    <img class="image image-hover" src="media/home-emu-hover.jpg"
+                                        alt="Postal The Emu War - Filtro Amarillo" loading="lazy">
                                 </picture>
                             </div>
                             <div class="title">
@@ -424,7 +429,7 @@
                     <h4>(NOS lo vas a agradecer)</h4>
                 </div>
                 <p>Hay muchas formas de explicar qué es ARCHIE, aunque, si nos paramos a pensarlo, explicar algo implica necesariamente entenderlo primero, y no estamos seguros de que ese sea nuestro caso, porque  preguntas, acabaron convirtiéndose en otras preguntas, que a su vez dieron lugar a nuevas preguntas y así sucesivamente hasta que un día nos encontramos leyendo sobre la historia de las farolas a las dos de la mañana, sin saber muy bien qué había pasado ni en qué momento habíamos perdido el control de nuestras vidas, pero con una cantidad de información sobre alumbrado público que, sinceramente, no le deseamos a nadie. Y es que quizá la curiosidad sea precisamente eso, una incapacidad bastante incómoda para dejar las cosas como están, una necesidad de rascar un poquito más, de mirar debajo de la alfombra, detrás del cuadro y dentro de ese cajón que todo el mundo tiene en casa y en el que conviven pilas gastadas, cables misteriosos y garantías de electrodomésticos que ya no existen. Tal vez por eso nos interesa tanto la historia, el arte, el diseño y todas esas cosas que parecen perfectamente normales hasta que alguien decide hacer una pregunta que nadie había pedido, porque entonces resulta que una silla puede tener más drama que una telenovela y una mosca pintada puede convertirse en el acontecimiento más interesante de tu semana. En fin, que podríamos seguir hablando de esto durante bastante tiempo, probablemente más del necesario, pero tampoco queremos convertir esta página en una experiencia de lectura obligatoria ni que tengas que pedir un café para llegar al final. Si has conseguido leer hasta aquí, enhorabuena, tienes una paciencia admirable y quizá deberías dedicarla a algo más productivo.</p>
-                <a class="btn btn-light" href="about.html">DESCUBRIR</a>
+                <a class="btn btn-light" href="about.html" title="Descubrir">DESCUBRIR</a>
             </div>
         </section>
 
@@ -435,17 +440,17 @@
         <div class="footer__block block">
             <div class="footer__left">
                 <ul class="footer__links">
-                    <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="#random">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ver archivo del día">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="collection.html" title="Ver colección">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#random" title="Ver archivo aleatorio">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
                     <!--La IA me indicó como poner el href para que llevara a una sección conreta en otra página-->
-                    <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="about.html" title="Ver About Us">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
-                    <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ir a Instagram">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
-                <a class="heading-h1 logo__footer" href="index.html">ARCHIE</a>
+                <a class="heading-h1 logo__footer" href="index.html" title="Ir a la home">ARCHIE</a>
             </div>
             <div class="footer__right">
                 <div class="footer__content">
@@ -481,7 +486,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light">ENVIAR</button>
+                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>
@@ -495,46 +500,35 @@
 <!-- REVISIONES SEGÚN LA RÚBRICA --> 
 
 <!-- target = _blank ponerlo en enlaces externos (lo tendre que poner e el de la ia)--> 
-<!-- title en los enlaces --> 
-
-<!-- cambiar el title de todas las páginas --> 
 <!-- los div que forman los archivos en la pagina de colección deberian ser un ul?? --> 
 <!-- enctype en form??? --> 
 
-<!-- poner loading=lazy en la img y alt en todas las fotos--> 
 
+<!-- 
 
+PREGUNTAS
 
+- !!!!! El h1 en el logo es válido??
+- !!!!!! Meta tags (SEO) -> Pasa algo si copio y pego la misma del index y solo cambio los title ??? 
 
+- Que hago con los links q no llevan a ningun sitio??
+- Porque si le doy ha archivo aleatorio no de cierra el menu??
 
-<!-- PREGUNTAS
-- Que hago con el H1?? -> <h1>ARCHIE: curiosidades, dramas históricos y datos innecesarios</h1>.
-- Como hago responsive los span del popup-menu
-- Tiene que ser si o si un button en el header para hacer la animacion de JS? -> TODO LO QUE LLAMA A JS TIENE QUE SER <button>
-- No me cuadra bien la E del header con la X del popup
-- En que contenedor pongo los helechos?
+- Imágenes pixeladas
+- Symbol (SVG) -> Cuentan los svg que estan dentro de <img> ??
 
+- Los div que forman los archivos en la pagina de colección deberian ser un ul??
 
-
-https://quto.dev/es/tools/css-specificity-calculator/
-https://metatags.io/
-
-Light House -> PAGE SPEED INSIGHT -> Para comprobar seo, accesibilidad... 
-
-
-
-
-- Margen en movil en el popup
-- El h1 en el logo es válido?
+- Como hago lo de Preconnect?
+- input, textarea con &:focus y outline: none -> Esto esta bien en el css del form ???
+- Las propiedades de background es necesario agruparlas?: background-image: background-position: background-repeat: background-size:
+- media en picture / source -> Rubrica -> HTML - Imágenes:
+- Porque no me va lighthouse???
 
 
 COSAS PENDIENTES
 
-- Posist de ABOUT
 - Posits en algunas paginas
-- Cambiar el popup a button
 - Revisar que titles y alts esten bien puestos
-
-
 
 -->

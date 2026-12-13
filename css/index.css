@@ -5,7 +5,7 @@
 
 @font-face {
     font-family: "Overused Grotesk";
-    src: url("../fonts/OverusedGrotesk-VF.ttf") format("truetype");
+    src: url("../fonts/overused-grotesk-vf.ttf") format("truetype");
     font-weight: 300 900;
     font-style: normal;
     font-display: swap;
@@ -95,6 +95,14 @@ ul, ol {
     list-style: none;
 }
 
+button {
+    border: none;
+    background: none;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
 
 /********************** COMPONENTS **********************/
 /********** ENCABEZADOS **********/
@@ -155,10 +163,6 @@ a.link {
     opacity: 100%;
     letter-spacing: .1125rem;
 
-    &:hover {
-        opacity: 30%;
-    }
-
     transition: opacity 200ms;
 }
 
@@ -195,11 +199,6 @@ a.link {
 
         padding: var(--size-xxs) var(--size-xs);
     }
-    
-
-    &:hover {
-        opacity: 80%;
-    }
 
     transition: opacity 350ms;
 }
@@ -209,10 +208,6 @@ a.menu-link {
     letter-spacing: .5rem; 
     opacity: 100%;
 
-    &:hover {
-        opacity: 70%;
-    }
-
     transition: opacity 200ms;
 }
 
@@ -220,6 +215,23 @@ a.menu-link {
 .uppercase {
     text-transform: uppercase;
 }
+
+a,
+button {
+    &:hover {
+        opacity: 70%;
+    }
+
+    &:active {
+        opacity: 60%;
+    }
+
+    &:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+}
+
 
 /********** FORM **********/
 
@@ -380,6 +392,8 @@ label {
     min-height: 100vh;
     width: 100vw;
 
+    padding: 0 var(--size-md);
+
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -482,7 +496,7 @@ label {
     box-shadow: none;
 }
 
-.foto-niña {
+.foto-nina {
     width: 17.5rem;
     top: 18%;
     left: 2%;
@@ -528,7 +542,7 @@ label {
     z-index: 3;
 }
 
-.postit-granada {
+.postit__granada {
     width: 15.625rem;
     top: 60%;
     left: 9%;
@@ -536,7 +550,7 @@ label {
     z-index: 0;
 }
 
-.postit-caravaggio {
+.postit__caravaggio {
     width: 15.3125rem;
     bottom: 5%;
     left: 35%;
@@ -561,7 +575,7 @@ label {
     box-shadow: none;
 }
 
-.foto-señor {
+.foto-senor {
     width: 13.4375rem;
     bottom: 10%;
     right: 1%;
@@ -749,20 +763,19 @@ label {
     gap: var(--size-xxl);
 }
 
-.favorites__text {
-    display: flex;
-    justify-content: end;
-
-    & p {
-        width: 50%;
-        text-align: justify;
-    }
-}
-
+/* La IA me ayudó a ajustar bien el grid-template-columns para evitar un scroll horizontal en móvil*/
 .favorites__cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(330px,1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--size-lg);
+
+    @media (min-width: 640px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 1024px) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 .favorites__card {
@@ -800,6 +813,7 @@ label {
 
     & p {
         width: 70%;
+        font-weight: 100;            
     }
 }
 
@@ -812,22 +826,18 @@ label {
     text-transform: uppercase;
 
     & h3 {
-        font-family: "IBM Plex Mono";
-        font-size: clamp(2rem, 5vw, 4rem);
-        font-weight: 600;
+        font: 600 clamp(1.5rem, 5vw, 4rem) "IBM Plex Mono";
     }
 
     & h4 {
-        text-align: right;
-        font-family: "IBM Plex Mono";
-        font-size: clamp(1rem, 5vw, 3rem);
-        font-weight: 500;
+        font: 500 clamp(1rem, 5vw, 3rem) "IBM Plex Mono";
     }
 
     position: absolute;
     top: 20%;
     right: 5%;
 }
+
 
 
 
@@ -1086,6 +1096,7 @@ label {
 .postit__about {
     position: absolute;
     width: 15.625rem;
+    box-shadow: var(--shadow);
 }
 
 .about__silla {
@@ -1145,6 +1156,61 @@ label {
     flex: 3 1 350px;
 }
 
+.about__negro-farolas {
+    bottom: 0;
+    left: 25%;
+    z-index: 1;
+}
+
+.about__postit-cleopatra {
+    top: 30%;
+    left: 15%;
+    transform: rotate(-10deg);
+
+    z-index: 2;
+}
+
+.about__negro-frutas {
+    bottom: 25%;
+    right: 5%;
+    transform: rotate(5deg);
+    z-index: 1;
+}
+
+.about__perro {
+    top: 2%;
+    right: 5%;
+    transform: rotate(-5deg);
+    z-index: 2;
+}
+
+.about__postit-vater {
+    bottom: 2%;
+    right: 5%;
+    transform: rotate(5deg);
+    z-index: 5; 
+}
+
+.about__postit-eiffel {
+    top: 2%;
+    left: 25%;
+    transform: rotate(-1deg);
+    z-index: -1;
+}
+
+.about__postit-sorpresa {
+    bottom: 5%;
+    left: 2%;
+    transform: rotate(5deg);
+    z-index: -1;
+}
+
+.about__postit-sillas {
+    top: 2%;
+    left: 2%;
+    transform: rotate(7deg);
+    z-index: 3;
+}
 
 
 /********************** INTERESES **********************/
@@ -1293,6 +1359,10 @@ label {
 
 /************************ 2 COLUMNS ***********************/
 
+.archive-flex {
+    position: relative;
+}
+
 .archive-flex__block {
     display: flex;
     gap: var(--size-md);
@@ -1306,7 +1376,9 @@ label {
     display: flex;
     flex-direction: column;
 
-    gap: var(--size-md)
+    gap: var(--size-md);
+
+    position: relative;
 }
 
 .archive-flex__left {
@@ -1323,18 +1395,35 @@ label {
     flex: 1 1 300px;
 }
 
-.postit-archives {
+.postit__archives {
     position: absolute;
     bottom: 0;
     left: 0;
 
     transform: rotate(9deg);
 
-    width: 250px;
+    width: 15.625rem;
+}
+
+.big-hero-archives__image {
+    position: relative;
+}
+
+.postit__portada {
+    top: 5%;
+    right: 5%;
+    z-index: 5;
+    transform: rotate(0deg);
+}
+
+.cleopatra-postit-flipando {
+    width: 9.375rem;
 }
 
 .segundo {
-    order: -1;
+    @media (min-width: 700px) {
+        order: -1;
+    }
 }
 
 .postit__left {
@@ -1357,9 +1446,8 @@ label {
 
 .carta-pokemon {
     height: auto;
-    transform: rotate(4deg);
+    transform: rotate(-7deg);
     padding: var(--size-sm);
-    box-shadow: var(--shadow);
 }
 
 .emu-postit {
@@ -1417,7 +1505,60 @@ height: auto;
     justify-content: center;
 }
 
+.helechos {
+    overflow: hidden;
+}
 
+.helechos-ilustracion {
+    position: absolute;
+    max-width: 21.875rem;
+    z-index: -1;
+}
+
+.helechos-ilustracion__top-right {
+    top: 0;
+    right: -20%;
+    transform: rotate(-50deg);
+}
+
+.helechos-ilustracion__top-left {
+    bottom: 0;
+    left: -20%;
+    transform: rotate(50deg);
+}
+
+.helechos-last {
+    padding-bottom: 18.75rem;
+}
+
+.helechos-ilustracion__bottom-left {
+    bottom: 30%;
+    left: -20%;
+    transform: rotate(50deg);
+}
+
+.helechos-ilustracion__bottom-center {
+    max-width: 25rem;
+    bottom: -10%;
+    left: 10%;
+}
+
+.helechos-ilustracion__bottom-center-right {
+    bottom: -10%;
+    right: 5%;
+}
+
+.helechos-ilustracion__right {
+    bottom: 0%;
+    right: -20%;
+    transform: rotate(-50deg);
+}
+
+.helechos-ilustracion__bottom-right {
+    bottom: -15%;
+    right: -25%;
+    transform: rotate(-50deg);
+}
 
 /************************ COMMENTS ***********************/
 .comments {
@@ -1454,12 +1595,8 @@ height: auto;
 
 .comments__buttons {
     display: flex;
+    justify-content: end;
     gap: var(--size-sm);
-
-    @media (min-width: 1024px) {
-        width: 100%;
-        justify-content: space-between;
-    }
 
 }
 
@@ -1545,6 +1682,10 @@ height: auto;
 
     @media (max-width: 1024px) {
         letter-spacing: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+        letter-spacing: 1rem;
     }
 }
 

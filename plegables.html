@@ -4,42 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El drama estético de los contenedores de basura | ARCHIE</title>
+    <title>El drama de los muebles plegables | ARCHIE</title>
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="media/mosca.png">
     <script defer src="js/index.js"></script>
+
+    <!-- META TAGS -->
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="ARCHIE — Curiosidades, dramas históricos y datos innecesarios" />
+    <meta name="description" content="Revista de curiosidades, arte y dramas históricos: objetos absurdos y preguntas que nadie había pedido. Datos innecesarios con los que ser insoportable." />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io/" />
+    <meta property="og:title" content="ARCHIE — Curiosidades, dramas históricos y datos innecesarios" />
+    <meta property="og:description" content="Revista de curiosidades, arte y dramas históricos: objetos absurdos y preguntas que nadie había pedido. Datos innecesarios con los que ser insoportable." />
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io/" />
+    <meta property="twitter:title" content="ARCHIE — Curiosidades, dramas históricos y datos innecesarios" />
+    <meta property="twitter:description" content="Revista de curiosidades, arte y dramas históricos: objetos absurdos y preguntas que nadie había pedido. Datos innecesarios con los que ser insoportable." />
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <!-- Meta Tags Generated with https://metatags.io -->
 </head>
 
 
 <body>
 
-    <!---------------- HEADER -------------->
     <header class="header section">
         <nav class="header__nav block">
             <h1>
                 <ul class="header__logo">
-                    <li><a href="index.html" class="heading-h3">ARCHI</a></li>
-                    <li><a id="trigger-menu" href="#popup-menu" class="heading-h3 burger">E</a></li>
+                    <li><a href="index.html" class="heading-h3" title="Ir a la home">ARCHI</a></li>
+                    <li><button id="trigger-menu" class="heading-h3 burger" title="Abrir el menú">E</button></li>
                 </ul>
             </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__block block">
                     <div class="popup-menu__top">
-                        <a href="index.html" class="heading-h3">ARCHIE</a>
-                        <a id="close-menu" class="close-popup heading-h3" href="#"><i class="ri-close-large-line"></i></a>
+                        <a href="index.html" class="heading-h3" title="Ir a la home">ARCHIE</a>
+                        <button id="close-menu" class="close-popup heading-h3" title="Cerrar el menú"><i class="ri-close-large-line"></i></button>
                     </div>
                     <ul class="popup-menu__nav">
-                        <li><a class="menu-link" href="#">01. ARCHIVO DEL DÍA</a></li>
-                        <li><a class="menu-link" href="#random">02. ARCHIVO ALEATORIO</a></li>
-                        <li><a class="menu-link" href="collection.html">03. COLECCIÓN</a></li>
-                        <li><a class="menu-link" href="about.html">04. ABOUT US</a></li>
+                        <li><a class="menu-link" href="#" title="Ver el archivo del día">01. ARCHIVO DEL DÍA</a></li>
+                        <li><a class="menu-link" href="index.html#random" title="Ver el archivo aleatorio">02. ARCHIVO ALEATORIO</a></li>
+                        <li><a class="menu-link" href="collection.html" title="Ir a colección">03. COLECCIÓN</a></li>
+                        <li><a class="menu-link" href="about.html" title="Ir a About Us">04. ABOUT US</a></li>
                     </ul>
-                    <div class="span-row">
-                        <a class="span" href="#">INSTAGRAM</a>
-                        <a class="span" href="#contacto">¿ALGO QUE AÑADIR?</a>
-                    </div>
+                    <ul class="span-row">
+                        <li><a class="span" href="#" title="Ir a Instagram">INSTAGRAM</a></li>
+                        <li><a class="span" href="#contacto" title="Ir a contacto">¿ALGO QUE AÑADIR?</a></li>
+                    </ul>
                 </div>
             </div>
         </nav>
@@ -71,8 +91,7 @@
                     <picture class="yellow__image">
                         <source srcset="media/plegable-portada-amarillo.avif" type="image/avif">
                         <source srcset="media/plegable-portada-amarillo.webp" type="image/webp">
-                        <img class="img-hero-archives" src="media/plegable-portada-amarillo.jpg"
-                            alt="La fuente, Duchamp - Filtro amarillo">
+                        <img class="img-hero-archives" src="media/plegable-portada-amarillo.jpg" alt="Silla plegable de director - Filtro amarillo">
                     </picture>
                 </div>
                 <div class="span-row">
@@ -99,7 +118,7 @@
                 <picture>
                     <source srcset="media/plegable-portada.avif" type="image/avif">
                     <source srcset="media/plegable-portada.webp" type="image/webp">
-                    <img class="img-big-hero-archives" src="media/plegable-portada.jpg" alt="La fuente, Duchamp">
+                    <img class="img-big-hero-archives" src="media/plegable-portada.jpg" alt="Silla plegable de director" loading="lazy">
                 </picture>
             </div>
         </section>
@@ -122,7 +141,7 @@
                     <picture>
                         <source srcset="media/plegable-sims.avif" type="image/avif">
                         <source srcset="media/plegable-sims.webp" type="image/webp">
-                        <img class="img-archive" src="media/plegable-sims.jpg" alt="Duchamp junto a su obra La Fuente">
+                        <img class="img-archive" src="media/plegable-sims.jpg" alt="Cama avatible, Sims 4" loading="lazy">
                     </picture>
                 </div>
             </div>
@@ -141,7 +160,7 @@
                     <picture>
                         <source srcset="media/plegable-playa.avif" type="image/avif">
                         <source srcset="media/plegable-playa.webp" type="image/webp">
-                        <img class="img-archive" src="media/plegable-playa.png" alt="Retrato Duchamp">
+                        <img class="img-archive" src="media/plegable-playa.png" alt="Silla plegable de playa" loading="lazy">
                     </picture>
                 </div>
             </div>
@@ -164,7 +183,7 @@
                     <picture>
                         <source srcset="media/plegable-mesa.avif" type="image/avif">
                         <source srcset="media/plegable-mesa.webp" type="image/webp">
-                        <img class="img-archive" src="media/plegable-mesa.jpg" alt="Firma R. Mutt">
+                        <img class="img-archive" src="media/plegable-mesa.jpg" alt="Mesa plegable" loading="lazy">
                     </picture>
                 </div>
             </div>
@@ -195,10 +214,10 @@
         <section class="comments section">
             <div class="comments__block block">
                 <div class="comments__heading">
-                    <h4>COMENTARIOS</h4>
+                    <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="#"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="#"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
+                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
                     </div>
                 </div>
                 <div class="comments__comments">
@@ -225,11 +244,11 @@
         <section class="favorites section">
             <div class="favorites__block block">
                 <div class="favorites__heading">
-                    <h4>FAVORITOS</h4>
+                    <h3 class="heading-h4">FAVORITOS</h3>
                 </div>
                 <ul class="favorites__cards">
                     <li>
-                        <a class="favorites__card" href="#" title="#">
+                        <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 19</span>
                                 <span>AUTOR ???</span>
@@ -262,7 +281,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="favorites__card" href="#" title="#">
+                        <a class="favorites__card" href="helechos.html" title="La humanidad y su obsesión con los helechos">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 06</span>
                                 <span>AUTOR ?</span>
@@ -296,7 +315,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="favorites__card" href="#" title="#">
+                        <a class="favorites__card" href="emu.html" title="Australia y su guerra contra los emús">
                             <div class="span-row">
                                 <span>ARCHIVO Nº - 03</span>
                                 <span>AUTOR ??</span>
@@ -340,17 +359,17 @@
         <div class="footer__block block">
             <div class="footer__left">
                 <ul class="footer__links">
-                    <li><a href="#">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="collection.html">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
-                    <li><a href="index.html#random">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ver archivo del día">ARCHIVO DEL DÍA<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="collection.html" title="Ver colección">COLECCIÓN<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="index.html#random" title="Ver archivo aleatorio">ARCHIVO ALEATORIO<i class="ri-arrow-right-up-line"></i></a></li>
                     <!--La IA me indicó como poner el href para que llevara a una sección conreta en otra página-->
-                    <li><a href="about.html">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="about.html" title="Ver About Us">ABOUT US<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
-                    <li><a href="#">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ir a Instagram">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
-                <a class="heading-h1 logo__footer" href="index.html">ARCHIE</a>
+                <a class="heading-h1 logo__footer" href="index.html" title="Ir a la home">ARCHIE</a>
             </div>
             <div class="footer__right">
                 <div class="footer__content">
@@ -387,7 +406,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light">ENVIAR</button>
+                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>
