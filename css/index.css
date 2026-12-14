@@ -98,6 +98,7 @@ ul, ol {
 button {
     border: none;
     background: none;
+    color: inherit;
 
     &:hover {
         cursor: pointer;
