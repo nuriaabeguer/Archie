@@ -5,7 +5,7 @@
 
 @font-face {
     font-family: "Overused Grotesk";
-    src: url("../fonts/overused-grotesk-vf.ttf") format("truetype");
+    src: url("../fonts/overusedgrotesk-vf.woff2") format("woff2-variations");
     font-weight: 300 900;
     font-style: normal;
     font-display: swap;
