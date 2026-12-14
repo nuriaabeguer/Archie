@@ -3,12 +3,6 @@
 Maquetación en HTML y CSS de **ARCHIE**, una revista de curiosidades, arte y dramas históricos ("datos innecesarios con los que ser insoportable").
 Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previamente en Figma.
 
-## Enlaces
-
-- **Repositorio:** https://github.com/nuriaabeguer/Archie.git
-- **Diseño en Figma (PEC 3):** [PEGA AQUÍ EL ENLACE DE FIGMA] (captura en `media/figma-referencia.jpg`, si la añades)
-- **Web publicada (opcional):** [ENLACE DE GITHUB PAGES, si lo activas]
-
 ## Tecnologías
 
 - HTML5 semántico (`header`, `nav`, `main`, `section`, `article`, `footer`).
