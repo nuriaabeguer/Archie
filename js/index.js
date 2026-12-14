@@ -9,3 +9,11 @@ TRIGGER_MENU.addEventListener('click', () => {
 CLOSE_MENU.addEventListener('click', () => {
     POPUP_MENU.classList.remove('active')
 })
+
+const MENU_LINKS = POPUP_MENU.querySelectorAll('a')
+
+MENU_LINKS.forEach((link) => {
+    link.addEventListener('click', () => {
+        POPUP_MENU.classList.remove('active')
+    })
+})

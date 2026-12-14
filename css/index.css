@@ -381,6 +381,10 @@ label {
 .header__logo {
     display: flex;
     justify-content: space-between;
+
+    & h1 {
+        line-height: 0;
+    }
 }
 
 
@@ -393,10 +397,6 @@ label {
     width: 100vw;
 
     padding: 0 var(--size-md);
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
 
     position: fixed;
     top: 0;
@@ -664,7 +664,7 @@ label {
     box-shadow: var(--shadow);
 
     @media (max-width: 768px) {
-        padding: var(--size-sm)
+        padding: var(--size-sm);
     }
 }
 
@@ -790,7 +790,7 @@ label {
     align-items: center;
 
     border-bottom: 1px solid var(--color-dark);
-    padding-bottom: var(--size-lg)
+    padding-bottom: var(--size-lg);
 }
 
 /*********************** ABOUT US **********************/
@@ -1089,7 +1089,7 @@ label {
     position: relative;
     min-height: 18.75rem;
 
-    flex: 1 1 300px;
+    flex: 3 1 350px;
 }
 
 .postit__about {
@@ -1149,10 +1149,6 @@ label {
     gap: var(--size-md);
 
     flex: 1 1 350px;
-}
-
-.postits__group {
-    flex: 3 1 350px;
 }
 
 .about__negro-farolas {
@@ -1385,7 +1381,7 @@ label {
 
     display: flex;
     flex-direction: column;
-    gap: var(--size-sm)
+    gap: var(--size-sm);
 }
 
 .archive-flex__right {
@@ -1411,6 +1407,8 @@ label {
 .postit__portada {
     top: 5%;
     right: 5%;
+    bottom: auto;
+    left: auto;
     z-index: 5;
     transform: rotate(0deg);
 }
@@ -1476,9 +1474,6 @@ label {
     display: flex;
     flex-direction: column;
     gap: var(--size-sm);
-}
-
-.archive-gird__column {
     align-items: start;
 }
 
@@ -1569,21 +1564,18 @@ height: auto;
     display: flex;
     flex-direction: column;
 
-    gap: var(--size-xxl)
+    gap: var(--size-xxl);
 }
 
 .comments__heading {
     display: flex;
     justify-content: space-between;
-    align-items: end;ç
+    align-items: end;
 
     border-bottom: 1px solid var(--color-dark);
-    padding-bottom: var(--size-xl);
+    padding: 0 0 var(--size-xl) 0;
 
     flex-wrap: wrap;
-
-    border-bottom: 1px solid var(--color-dark);
-    padding-bottom: var(--size-lg)
 
     @media (min-width: 1024px) {
         justify-content: end;

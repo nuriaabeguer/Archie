@@ -40,12 +40,10 @@
     <!---------------- HEADER -------------->
     <header class="header section">
         <nav class="header__nav block">
-            <h1>
                 <ul class="header__logo">
-                    <li><a href="index.html" class="heading-h3" title="Ir a la home">ARCHI</a></li>
+                    <li><h1><a href="index.html" class="heading-h3" title="Ir a la home">ARCHI</a></h1></li>
                     <li><button id="trigger-menu" class="heading-h3 burger" title="Abrir el menú">E</button></li>
                 </ul>
-            </h1>
 
             <div id="popup-menu">
                 <div class="popup-menu__block block">
@@ -60,7 +58,7 @@
                         <li><a class="menu-link" href="about.html" title="Ir a About Us">04. ABOUT US</a></li>
                     </ul>
                     <ul class="span-row">
-                        <li><a class="span" href="#" title="Ir a Instagram">INSTAGRAM</a></li>
+                        <li><a class="span" href="#" title="Ir a Instagram" target="_blank">INSTAGRAM</a></li>
                         <li><a class="span" href="#contacto" title="Ir a contacto">¿ALGO QUE AÑADIR?</a></li>
                     </ul>
                 </div>
@@ -169,7 +167,7 @@
                         <img src="./media/home-basura.jpg" alt="Contenedores Madrid" loading="lazy">
                     </picture>
                 </div>
-                <div class="span-row">
+                <div class="span-row span-row-random">
                     <span>ARCHIVO Nº - 32</span>
                     <a class="btn btn-dark" href="basura.html" title="Ir al archivo">DESCUBRIR</a>
                     <span>AUTOR ?</span>
@@ -448,7 +446,7 @@
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
-                    <li><a href="#" title="Ir a Instagram">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="#" title="Ir a Instagram" target="_blank">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <a class="heading-h1 logo__footer" href="index.html" title="Ir a la home">ARCHIE</a>
             </div>
@@ -497,56 +495,17 @@
 
 
 
-<!-- REVISIONES SEGÚN LA RÚBRICA
-
-- target = _blank ponerlo en enlaces externos (lo tendre que poner e el de la ia)
-- enctype en form??? 
-
+<!-- 
 
 PREGUNTAS
 
-- README.md -> Lo podemos hacer con IA no? Los enlaces de Github, Figma y Vercel se ponen en el readme?
-
-- Porque si le doy ha archivo aleatorio no de cierra el menu??
-
-- !!!!! El h1 en el logo es válido??
-- !!!!!! Meta tags (SEO) -> Pasa algo si copio y pego la misma del index y solo cambio los title ??? 
-- Los div q forman los archivos en la pagina de colección deberian ser un ul?? -> hero y collection con ul??? ✅
-
-- Que hago con los links q no llevan a ningun sitio?? -> ✅
-
-- Xq no me va la posicion en los postits de portada: manet y cleopatra
-
-
+- README.md ->  Los enlaces de Github, Figma y Vercel se ponen en el readme?
 - Imágenes pixeladas
-- Symbol (SVG) -> Cuentan los svg que estan dentro de <img> ??
-
 - Xq algunas fotos no cargan en Vercel??
 
-
-- Como hago lo de Preconnect?
 - input, textarea con &:focus y outline: none -> Esto esta bien en el css del form ???
-- Las propiedades de background es necesario agruparlas?: background-image: background-position: background-repeat: background-size:
 - media en picture / source -> Rubrica -> HTML - Imágenes:
-- El lighthouse tambien hay ue hacerlo en mobil??
-
-
-postit__portada {
-    top: 5%;
-    right: 5%;
-    z-index: 5;
-    transform: rotate(0deg);
-}
-
-.postit__archives {
-    position: absolute;
-    /* bottom: 0; */
-    /* left: 0; */
-    transform: rotate(9deg);
-    width: 15.625rem;
-}
-
-
+- enctype en form??? 
 
 
 JS
@@ -558,12 +517,10 @@ JS
 
 PENDIENTE
 
-- añadir etiqueta article envolviendo todo
 - img basura esta pixelada
 - arreglar img carta pokemon
 - arreglar img helechos
 - arreglar img veronese
-- revisar que no falte ningun ; en css
 
 
 -->
