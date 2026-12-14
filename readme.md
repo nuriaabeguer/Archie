@@ -8,7 +8,7 @@ Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previament
 - HTML5 semántico (`header`, `nav`, `main`, `section`, `article`, `footer`).
 - CSS propio en un único archivo (`css/index.css`), con variables CSS (`:root`), CSS anidado y nomenclatura BEM.
 - JavaScript mínimo (menú emergente), con `defer` y `addEventListener`.
-- Tipografías: Overused Grotesk (local, en `fonts/`) e IBM Plex Mono (Google Fonts).
+- Tipografías: Overused Grotesk (local, en `fonts/`, formato `woff2`) e IBM Plex Mono (Google Fonts).
 - Iconos: [Remix Icon](https://remixicon.com/).
 - Imágenes en AVIF, WebP y JPG/PNG mediante `<picture>`, con `alt` y carga diferida (`loading="lazy"`).
 
@@ -25,7 +25,7 @@ Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previament
 ├── js/
 │   └── index.js
 ├── fonts/
-│   └── overused-grotesk-vf.ttf
+│   └── overusedgrotesk-vf.woff2
 └── media/
 ```
 
@@ -40,7 +40,7 @@ En total son **25 páginas**.
 | `about.html` | About Us: qué es ARCHIE, investigación, intereses y filosofía. |
 
 **Artículos (22):** `arbitro`, `basura`, `caravaggio`, `chandal`, `cleopatra`, `eiffel`, `emu`, `farolas`, `granada`, `helechos`, `manet`, `mosca`, `papa`, `perro`, `pink`, `plegables`, `purpura`, `romanos`, `silla`, `vater`, `veronesse` y `zendaya` (todas con extensión `.html`).
-Comparten la misma estructura: hero del artículo, bloques de texto con imágenes y post-its, comentarios, otros favoritos y footer con formulario. Cada una tiene su propio `title`.
+Comparten la misma estructura: hero del artículo, bloques de texto con imágenes y post-its dentro de un `<article>`, comentarios, otros favoritos y footer con formulario. Cada una tiene su propio `title` y metadatos para compartir (Open Graph).
 
 ## Componentes creados
 
@@ -51,7 +51,7 @@ Comparten la misma estructura: hero del artículo, bloques de texto con imágene
 
 ### Navegación
 - **Header y navegación** (`.header`, `.header__nav`): logo y botón de menú, fijos en la parte superior.
-- **Menú emergente** (`#popup-menu`, `.popup-menu__top`, `.popup-menu__nav`, `.menu-link`): pantalla completa con los enlaces principales y los secundarios (`.span-row`). Se abre y se cierra con JavaScript añadiendo y quitando la clase `.active`.
+- **Menú emergente** (`#popup-menu`, `.popup-menu__top`, `.popup-menu__nav`, `.menu-link`): pantalla completa con los enlaces principales y los secundarios (`.span-row`). Se abre y se cierra con JavaScript añadiendo y quitando la clase `.active`, y también se cierra al pulsar cualquiera de sus enlaces.
 
 ### Elementos reutilizables
 - **Botones** (`.btn`, `.btn-dark`, `.btn-light`, `.btn-dark-small`) y **enlaces** (`.link`), con estados `hover`, `active` y `focus-visible`.
@@ -70,7 +70,7 @@ Comparten la misma estructura: hero del artículo, bloques de texto con imágene
 
 ## Bloques interactivos (PEC 5)
 
-Estos bloques dependen de JavaScript. En esta PEC dejo preparada la estructura HTML y los estilos, y están marcados en el código con un comentario `<!-- PEC 5 (JS): ... -->`. Se completarán en la PEC 5.
+Estos bloques dependen de JavaScript. En esta PEC dejo preparada la estructura HTML y los estilos, y los identifico en esta tabla para completarlos en la PEC 5.
 
 | Bloque | Dónde | Qué se hará en la PEC 5 |
 |---|---|---|
@@ -80,18 +80,20 @@ Estos bloques dependen de JavaScript. En esta PEC dejo preparada la estructura H
 | Me gusta / No me gusta | Los 22 artículos (`.comments__buttons`) | Contador de votos. |
 | Comentarios | Los 22 artículos (`.comments`) | Añadir y mostrar comentarios. |
 | Formulario de contacto | Footer de las 25 páginas (`#contacto`, con `action="#"`) | Validación y envío. |
+| Enlaces de Instagram, Tess y `??????` | Menú y footer (Instagram), `collection.html` (Tess y filtro `??????`) | Todavía llevan a `#`; se les dará destino más adelante. |
 
 El único bloque interactivo ya funcional es el **menú emergente** (`#popup-menu`), que se abre y se cierra con `js/index.js` añadiendo y quitando la clase `.active`.
 
 ## Cambios respecto al diseño
 
-La maquetación es muy fiel al diseño de Figma. Los cambios son ajustes para que la web funcione mejor en pantallas pequeñas y en distintos dispositivos:
+La maquetación sigue la estructura, los colores, las tipografías y la composición del diseño de Figma, pero **no es 100 % fiel en los paddings, los espacios y los tamaños**. He preferido ajustarlos para conseguir un mejor comportamiento responsive en distintos dispositivos. Los cambios principales son:
 
-- **Tamaños de tipografía**: se usan `clamp()` y unidades relativas (`rem`, `vw`) para que los títulos se adapten al ancho de pantalla.
-- **Espacios, paddings y gaps**: se han unificado en una escala de variables (`--size-*`) y se reducen en móvil.
-- **Alturas**: las alturas fijas se han sustituido por `min-height` para evitar desbordes.
+- **Paddings, márgenes y espacios**: se han unificado en una escala de variables (`--size-*`) y se reducen en móvil, por lo que no coinciden al píxel con las medidas de Figma.
+- **Tamaños**: los tamaños de tipografía, imágenes y elementos se adaptan con `clamp()` y unidades relativas (`rem`, `vw`, `%`) en lugar de valores fijos.
+- **Alturas**: las alturas fijas se han sustituido por `min-height` para evitar desbordamientos.
 - **Composición responsive**: en móvil, el hero y las rejillas se reorganizan (una sola columna, reordenación de elementos y títulos que bajan de línea).
 - **Rejilla de favoritos**: pasa de 3 a 2 y a 1 columna según el ancho, para evitar scroll horizontal.
+- **Imágenes**: algunas imágenes que aparecían en el diseño original no se han incluido en la web final, porque quedaban mejor sin ellas en la maquetación responsive.
 - **Encabezados**: se ha respetado la jerarquía `h1`, `h2`, `h3`... en todas las páginas, y se usan las clases `.heading-hN` para conservar el aspecto del diseño.
 - **Accesibilidad**: todos los enlaces y botones tienen `title`, las imágenes tienen `alt` descriptivo y los elementos interactivos tienen estados de foco.
 
@@ -127,4 +129,4 @@ flowchart TD
 
 ## Cómo ver el proyecto
 
-Es una web estática: basta con abrir `index.html` en el navegador, o usar la extensión Live Server de VS Code.
+La web está publicada en https://archie-sigma-bay.vercel.app/. En local, al ser una web estática, basta con abrir `index.html` en el navegador, o usar la extensión Live Server de VS Code.
