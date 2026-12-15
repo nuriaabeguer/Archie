@@ -1459,6 +1459,10 @@ label {
     height: auto;
     bottom: 0px;
     right: 30px;
+
+    @media (max-width: 768px) {
+        display: none;
+        }
 }
 
 .archive-gird__block {
