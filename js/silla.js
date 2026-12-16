@@ -23,15 +23,8 @@ function changeImage () {
     }, 300)
 }
 
-function startInterval() {
-    animInterval = setInterval(changeImage, TIMER)
-}
+/*
+- Tengo que escribir las imagen normal y la hover?? Y que formato cojo??
+*/
 
-function stopInterval() {
-    clearInterval(animInterval)
-}
 
-IMAGEN_ROTATIVA.addEventListener('mouseenter', stopInterval)
-IMAGEN_ROTATIVA.addEventListener('mouseleave', startInterval)
-
-startInterval()
