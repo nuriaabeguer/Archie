@@ -7,7 +7,8 @@ const archivos = [
         alt: 'Contenedores de Madrid', 
         altHover: 'Contenedores de Madrid - Filtro amarillo', 
         title: 'El drama estético de los contenedores de basura', 
-        nombre: 'EL DRAMA ESTÉTICO DE LOS CONTENEDORES DE BASURA'
+        nombre: 'EL DRAMA ESTÉTICO DE LOS CONTENEDORES DE BASURA',
+        favorito: true
     },
     
     { 
@@ -42,15 +43,42 @@ const archivos = [
         title: 'La (absurda) guerra de los colores', 
         nombre: 'LA (ABSURDA) GUERRA DE LOS COLORES'
     },
+
+        { 
+        numero: 18, 
+        pagina: 'cleopatra.html', 
+        imagen: 'collection-cleopatra', 
+        imagenHover:'collection-cleopatra-hover', 
+        alt: 'Retrato Cleopatra', 
+        altHover: 'Retrato Cleopatra - Filtro amarillo', 
+        title: 'Cleopatra y su traumático drama amoroso (y de estado)', 
+        nombre: 'CLEOPATRA Y SU TRAUMÁTICO DRAMA AMOROSO (Y DE ESTADO)'
+    },
+
+    { 
+        numero: 17, 
+        pagina: 'romanos.html', 
+        imagen: 'collection-romano', 
+        imagenHover:'collection-romano-hover', 
+        alt: 'Encaustica romana', 
+        altHover: 'Encaustica romana - Filtro amarillo', 
+        title: 'Los romanos y el noble arte de no cocinar', 
+        nombre: 'LOS ROMANOS Y EL NOBLE ARTE DE NO COCINAR'
+    },
 ]
+
+
+
+
+
+
+let favoritos = archivos.filter(post => post.favorito)
+console.log(favoritos)
 
 /*
     PREGUNTAS
-- Tengo que escribir las imagen normal y la hover?? Y que formato cojo??
-- Debería preparar alguna cualidad para los filtros??
+
 - Y como hago lo de archivo random??? Algo de math??
+- Que hago con Tess?? Porque no entra dentro del boton random y es un filtro diferente -> Se queda en HTML
 
-- Que hago con Tess?? Porque no entra dentro del boton random y es un filtro diferente
-
-- mouseEnter -> Movimientos postits
  */

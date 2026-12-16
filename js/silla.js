@@ -1,10 +1,10 @@
 let images = [
-    'silla-perfil-derecho.png',
-    'silla-lateral-derecho.png',
-    'silla-trasero.png',
-    'silla-lateral-izquierdo.png',
-    'silla-perfil-izquierdo.png',
-    'silla-frontal.png'
+    'silla-perfil-derecho',
+    'silla-lateral-derecho',
+    'silla-trasero',
+    'silla-lateral-izquierdo',
+    'silla-perfil-izquierdo,
+    'silla-frontal'
 ]
 
 let currentIndex = 0
@@ -23,8 +23,16 @@ function changeImage () {
     }, 300)
 }
 
-/*
-- Tengo que escribir las imagen normal y la hover?? Y que formato cojo??
-*/
+function startInterval() {
+    animInterval = setInterval(changeImage, TIMER)
+}
 
+function stopInterval() {
+    clearInterval(animInterval)
+}
+
+IMAGEN_ROTATIVA.addEventListener('mouseenter', stopInterval)
+IMAGEN_ROTATIVA.addEventListener('mouseleave', startInterval)
+
+startInterval()
 
