@@ -1487,7 +1487,13 @@ label {
 }
 
 .silla__perfil, .romanos-postit-ticket {
-height: auto;
+    height: auto;
+    
+    &:hover {
+        transform: scale(1.1);
+    }
+
+    transition: transform 0.3s;
 }
 
 .cleopatra-cuno {
