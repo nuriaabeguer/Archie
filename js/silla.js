@@ -1,26 +1,32 @@
-let images = [
+const IMAGES = [
     'silla-perfil-derecho',
     'silla-lateral-derecho',
     'silla-trasero',
     'silla-lateral-izquierdo',
-    'silla-perfil-izquierdo,
+    'silla-perfil-izquierdo',
     'silla-frontal'
 ]
 
-let currentIndex = 0
+let currentImage = 0
 let animInterval
 
-const TIMER = 1000
-const IMAGEN_ROTATIVA = document.getElementById('imagen-rotativa')
+const TIMER = 500
+
+const IMAGEN_ROTATIVA_PNG = document.getElementById('imagen-rotativa-png')
+const IMAGEN_ROTATIVA_WEBP = document.getElementById('imagen-rotativa-webp')
+const IMAGEN_ROTATIVA_AVIF = document.getElementById('imagen-rotativa-avif')
 
 function changeImage () {
     setTimeout(() => {
-        currentIndex++
-        if (currentIndex >= images.length) {
-            currentIndex = 0
+        currentImage++
+        if (currentImage >= IMAGES.length) {
+            currentImage = 0
         }
-        IMAGEN_ROTATIVA.src = images[currentIndex]
-    }, 300)
+
+        IMAGEN_ROTATIVA_PNG.src = `./media/${IMAGES[currentImage]}.png`
+        IMAGEN_ROTATIVA_WEBP.srcset = `./media/${IMAGES[currentImage]}.webp`
+        IMAGEN_ROTATIVA_AVIF.srcset = `./media/${IMAGES[currentImage]}.avif`
+    }, 100)
 }
 
 function startInterval() {
@@ -31,8 +37,7 @@ function stopInterval() {
     clearInterval(animInterval)
 }
 
-IMAGEN_ROTATIVA.addEventListener('mouseenter', stopInterval)
-IMAGEN_ROTATIVA.addEventListener('mouseleave', startInterval)
+IMAGEN_ROTATIVA_PNG.addEventListener('mouseenter', stopInterval)
+IMAGEN_ROTATIVA_PNG.addEventListener('mouseleave', startInterval)
 
 startInterval()
-
