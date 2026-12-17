@@ -8,7 +8,7 @@ const ARCHIVOS = [
         altHover: 'Contenedores de Madrid - Filtro amarillo',
         title: 'El drama estético de los contenedores de basura',
         nombre: 'EL DRAMA ESTÉTICO DE LOS CONTENEDORES DE BASURA',
-        favorite: false
+        favorito: false
     },
 
     {
@@ -20,7 +20,7 @@ const ARCHIVOS = [
         altHover: 'Torero Muerto, Manet - Filtro amarillo',
         title: 'El drama estético de los contenedores de basura',
         nombre: 'MANET: HOMBRE DE MECHA (MUY) CORTA Y LARGO EGO',
-        favorite: true
+        favorito: true
     },
 
     {
@@ -32,7 +32,7 @@ const ARCHIVOS = [
         altHover: 'Egg Chair - Filtro amarillo',
         title: 'La mejor silla de la historia (según nosotros)',
         nombre: 'LA MEJOR SILLA DE LA HISTORIA (SEGÚN NOSOTROS)',
-        favorite: true
+        favorito: true
     },
 
     {
@@ -44,7 +44,7 @@ const ARCHIVOS = [
         altHover: 'Barbie - Filtro amarillo',
         title: 'La (absurda) guerra de los colores',
         nombre: 'LA (ABSURDA) GUERRA DE LOS COLORES',
-        favorite: false
+        favorito: false
     },
 
     {
@@ -56,7 +56,7 @@ const ARCHIVOS = [
         altHover: 'Retrato Cleopatra - Filtro amarillo',
         title: 'Cleopatra y su traumático drama amoroso (y de estado)',
         nombre: 'CLEOPATRA Y SU TRAUMÁTICO DRAMA AMOROSO (Y DE ESTADO)',
-        favorite: true
+        favorito: true
     },
 
     {
@@ -68,7 +68,7 @@ const ARCHIVOS = [
         altHover: 'Encaustica romana - Filtro amarillo',
         title: 'Los romanos y el noble arte de no cocinar',
         nombre: 'LOS ROMANOS Y EL NOBLE ARTE DE NO COCINAR',
-        favorite: false
+        favorito: false
     },
 
     {
@@ -264,38 +264,55 @@ const ARCHIVOS = [
     }
 ]
 
-let postsContent = document.getElementById('posts-grid')
-let masAntiguos = document.getElementById('antiguos')
-let favoritos = document.getElementById('favoritos')
 
-ARCHIVOS.forEach((element) => {
-    let archivo = document.createElement('li')
-    archivo.classList.add('image__content')
-    archivo.classList.add('image__content--text')
-    archivo.classList.add('archives__content')
+const FILTRO_RECIENTES = document.getElementById('recientes')
+const FILTRO_ANTIGUOS = document.getElementById('antiguos')
+const FILTRO_FAVORITOS = document.getElementById('favoritos')
+const FILTRO_TESS = document.getElementById('tess')
 
-    archivo.innerHTML = `
-        <a href="${element.pagina}" title="${element.title}">
-            <picture class="picture">
-                    <source srcset="./media/${element.imagen}.avif" type="image/avif">
-                    <source srcset="./media/${element.imagen}.webp" type="image/webp">
-                    <img class="image" src="./media/${element.imagen}.jpg" alt="${element.alt}" loading="lazy">
-            </picture>
-            <picture>
-                <source srcset="./media/${element.imagenHover}.avif" type="image/avif">
-                <source srcset="./media/${element.imagenHover}.webp" type="image/webp">
-                <img class="image image-hover" src="./media/${element.imagenHover}.jpg" alt="${element.altHover}" loading="lazy">
-            </picture>
-            <div class="title archives__title">
-                <span>ARCHIVO Nº-${element.numero}</span>
-                <div class="title-row">
-                    <h4>${element.nombre}</h4>
+const ARCHIVOS_OLD = ARCHIVOS.toReversed()
+const ARCHIVOS_FAV = ARCHIVOS.filter(archivo => archivo.favorito == true)
+
+let archivesContent = document.getElementById('posts-grid')
+
+FILTRO_RECIENTES.addEventListener('click', () => {createArvhivos(ARCHIVOS)})
+FILTRO_ANTIGUOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_OLD)})
+FILTRO_FAVORITOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_FAV)})
+FILTRO_TESS.addEventListener('click', tess())
+
+function createArvhivos(array) {
+    archivesContent.innerHTML = ''
+    array.forEach((element) => {
+        let archivo = document.createElement('li')
+        archivo.classList.add('image__content')
+        archivo.classList.add('image__content--text')
+        archivo.classList.add('archives__content')
+
+        archivo.innerHTML = `
+            <a href="${element.pagina}" title="${element.title}">
+                <picture class="picture">
+                        <source srcset="./media/${element.imagen}.avif" type="image/avif">
+                        <source srcset="./media/${element.imagen}.webp" type="image/webp">
+                        <img class="image" src="./media/${element.imagen}.jpg" alt="${element.alt}" loading="lazy">
+                </picture>
+                <picture>
+                    <source srcset="./media/${element.imagenHover}.avif" type="image/avif">
+                    <source srcset="./media/${element.imagenHover}.webp" type="image/webp">
+                    <img class="image image-hover" src="./media/${element.imagenHover}.jpg" alt="${element.altHover}" loading="lazy">
+                </picture>
+                <div class="title archives__title">
+                    <span>ARCHIVO Nº-${element.numero}</span>
+                    <div class="title-row">
+                        <h4>${element.nombre}</h4>
+                    </div>
                 </div>
-            </div>
-        </a>
-    `
-    postsContent.appendChild(archivo)
-})
+            </a>
+        `
+        archivesContent.appendChild(archivo)
+    })
+}
+
+createArvhivos(ARCHIVOS)
 
 function tess() {
     let tess = document.createElement('li')
@@ -323,17 +340,15 @@ tess()
 
 
 
-if (favoritos == true) {
-}
-
-if (masAntiguos == true) {
-    ARCHIVOS.reverse()
-}
-
-
-
 /*
-    PREGUNTAS
-- Y como hago lo de archivo random???
-- No se como aplicar los filtros.
+PREGUNTAS
+- Y como hago lo de archivo random??? -> Math
+
+- Delay en el hero segun scroll?? Y en los postit?? -> parallax effects scroll 
+
+PARALLAX EFFECTS SCROLL -> Delay según scroll
+- Crear varias clases (rapido, lento...) -> querySelectorAll -> for each
+- Si se pone en negativo el scrollY el postit sube = - scrollY
+- Poner al CSS u transition transform 0.2 para que vaya más suave
+
  */

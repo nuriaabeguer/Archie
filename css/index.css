@@ -167,6 +167,14 @@ a.link {
     transition: opacity 200ms;
 }
 
+button.link {
+    font: var(--font-link);
+    opacity: 100%;
+    letter-spacing: .1125rem;
+
+    transition: opacity 200ms;
+}
+
 .btn {
     font: var(--font-link);
     letter-spacing: .1125rem;
