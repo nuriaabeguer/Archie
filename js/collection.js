@@ -280,6 +280,9 @@ FILTRO_ANTIGUOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_OLD)})
 FILTRO_FAVORITOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_FAV)})
 FILTRO_TESS.addEventListener('click', tess())
 
+createArvhivos(ARCHIVOS)
+
+
 function createArvhivos(array) {
     archivesContent.innerHTML = ''
     array.forEach((element) => {
