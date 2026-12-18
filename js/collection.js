@@ -18,8 +18,8 @@ const ARCHIVOS = [
         imagenHover: 'collection-torero-hover',
         alt: 'Torero Muerto, Manet',
         altHover: 'Torero Muerto, Manet - Filtro amarillo',
-        title: 'El drama estético de los contenedores de basura',
-        nombre: 'MANET: HOMBRE DE MECHA (MUY) CORTA Y LARGO EGO',
+        title: 'Manet: un hombre de mecha (muy) corta y largo ego',
+        nombre: 'MANET: UN HOMBRE DE MECHA (MUY) CORTA Y LARGO EGO',
         favorito: true
     },
 
@@ -246,7 +246,7 @@ const ARCHIVOS = [
         imagenHover: 'collection-farola-hover',
         alt: 'Hombre cambiando bombilla',
         altHover: 'Hombre cambiando bombilla - Filtro amarillo',
-        title: '¿Quien pueso una bombilla encima de un palo?',
+        title: '¿Quien puso una bombilla encima de un palo?',
         nombre: '¿QUIÉN PUSO UNA BOMBILLA ENCIMA DE UN PALO?',
         favorito: false
     },
@@ -278,9 +278,6 @@ let archivesContent = document.getElementById('posts-grid')
 FILTRO_RECIENTES.addEventListener('click', () => {createArvhivos(ARCHIVOS)})
 FILTRO_ANTIGUOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_OLD)})
 FILTRO_FAVORITOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_FAV)})
-FILTRO_TESS.addEventListener('click', tess())
-
-createArvhivos(ARCHIVOS)
 
 
 function createArvhivos(array) {
@@ -316,6 +313,7 @@ function createArvhivos(array) {
 }
 
 createArvhivos(ARCHIVOS)
+tess()
 
 function tess() {
     let tess = document.createElement('li')
@@ -324,7 +322,7 @@ function tess() {
     tess.classList.add('archives__content')
 
     tess.innerHTML = `
-        <a id="tess" href="#" title="Tess" target="_blank">
+        <a href="#" title="Tess" target="_blank">
             <picture class="picture">
                 <source srcset="./media/collection-tess.avif" type="image/avif">
                 <source srcset="./media/collection-tess.webp" type="image/webp">
@@ -336,18 +334,22 @@ function tess() {
             </div>
         </a>
     `
-    postsContent.appendChild(tess)
+    archivesContent.appendChild(tess)
 }
 
-tess()
+FILTRO_TESS.addEventListener('click', () => {
+    archivesContent.innerHTML = ''
+    tess()
+})
+
+
+
+
 
 
 
 /*
 PREGUNTAS
-- Y como hago lo de archivo random??? -> Math
-
-- Delay en el hero segun scroll?? Y en los postit?? -> parallax effects scroll 
 
 PARALLAX EFFECTS SCROLL -> Delay según scroll
 - Crear varias clases (rapido, lento...) -> querySelectorAll -> for each

@@ -384,7 +384,7 @@ label {
 
     position: fixed;
     width: 100%;
-    z-index: 10;
+    z-index: 9;
 }
 
 .header__logo {
@@ -1652,6 +1652,8 @@ label {
 .footer {
     background-color: var(--color-dark);
     color: var(--color-light);
+
+    z-index: 10;
 }
 
 .footer__block {
