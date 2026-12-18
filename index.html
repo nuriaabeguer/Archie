@@ -9,7 +9,8 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
-    <script defer src="js/collection.js"></script>
+    <script defer src="js/random.js"></script>
+    <script defer src="js/postits.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -54,7 +55,7 @@
                     </div>
                     <ul class="popup-menu__nav">
                         <li><a class="menu-link" href="basura.html" title="Ver el archivo del día">01. ARCHIVO DEL DÍA</a></li>
-                        <li><button class="menu-link random-archive" title="Ver el archivo aleatorio">02\\. ARCHIVO ALEATORIO</button></li>
+                        <li><button class="menu-link archive-random" title="Ver el archivo aleatorio">02. ARCHIVO ALEATORIO</button></li>
                         <li><a class="menu-link" href="collection.html" title="Ir a colección">03. COLECCIÓN</a></li>
                         <li><a class="menu-link" href="about.html" title="Ir a About Us">04. ABOUT US</a></li>
                     </ul>
@@ -75,69 +76,69 @@
                 <picture>
                     <source srcset="./media/hero-moneda-cleopatra.avif" type="image/avif">
                     <source srcset="./media/hero-moneda-cleopatra.webp" type="image/webp">
-                    <img class="hero__image moneda-cleo" alt="Moneda Cleopatra" src="./media/hero-moneda-cleopatra.png">
+                    <img class="hero__image moneda-cleo rapido" alt="Moneda Cleopatra" src="./media/hero-moneda-cleopatra.png">
                 </picture>
-                <div class="hero__image postit__negro-farola">
+                <div class="hero__image postit__negro-farola lento">
                     <img src="./media/hero-postit-negro-farolas.svg" alt="¿Quien decidió como tienen que ser las farolas?">
                 </div>
                 <picture>
                     <source srcset="./media/hero-foto-caras.avif" type="image/avif">
                     <source srcset="./media/hero-foto-caras.webp" type="image/webp">
-                    <img class="hero__image foto__caras" src="./media/hero-foto-caras.jpg" alt="Cuadro Caras">
+                    <img class="hero__image foto__caras medio" src="./media/hero-foto-caras.jpg" alt="Cuadro Caras">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-postit-amarillo-silla.avif" type="image/avif">
                     <source srcset="./media/hero-postit-amarillo-silla.webp" type="image/webp">
-                    <img class="hero__image postit__amarillo-silla" src="./media/hero-postit-amarillo-silla.jpg" alt="Posit imagen silla" fetchpriority="high">
+                    <img class="hero__image postit__amarillo-silla lento" src="./media/hero-postit-amarillo-silla.jpg" alt="Posit imagen silla" fetchpriority="high">
                 </picture>
-                <div class="hero__image postit__verde">
+                <div class="hero__image postit__verde lento">
                     <img src="./media/hero-postit-verde.svg" alt="¿Cual es la silla más perfecta de la historia?">
                 </div>
                 <picture>
                     <source srcset="./media/hero-foto-nina-gato.avif" type="image/avif">
                     <source srcset="./media/hero-foto-nina-gato.webp" type="image/webp">
-                    <img class="hero__image foto-nina" src="./media/hero-foto-nina-gato.jpg" alt="Cuadro niña con gato">
+                    <img class="hero__image foto-nina lento" src="./media/hero-foto-nina-gato.jpg" alt="Cuadro niña con gato">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-foto-emus.avif" type="image/avif">
                     <source srcset="./media/hero-foto-emus.webp" type="image/webp">
-                    <img class="hero__image foto-emu" src="./media/hero-foto-emus.jpg" alt="Hombre con emús australianos">
+                    <img class="hero__image foto-emu medio" src="./media/hero-foto-emus.jpg" alt="Hombre con emús australianos">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-moneda-julio.avif" type="image/avif">
                     <source srcset="./media/hero-moneda-julio.webp" type="image/webp">
-                    <img class="hero__image moneda-julio" src="./media/hero-moneda-julio.png" alt="Moneda Julio César">
+                    <img class="hero__image moneda-julio rapido" src="./media/hero-moneda-julio.png" alt="Moneda Julio César">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-foto-barba.avif" type="image/avif">
                     <source srcset="./media/hero-foto-barba.webp" type="image/webp">
-                    <img class="hero__image foto-barba" src="./media/hero-foto-barba.jpg" alt="Cuadro retrato con mosca">
+                    <img class="hero__image foto-barba medio" src="./media/hero-foto-barba.jpg" alt="Cuadro retrato con mosca">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-sello.avif" type="image/avif">
                     <source srcset="./media/hero-sello.webp" type="image/webp">
-                    <img class="hero__image sello" src="./media/hero-sello.png" alt="Sello australiano emú">
+                    <img class="hero__image sello medio" src="./media/hero-sello.png" alt="Sello australiano emú">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-postit-granada.avif" type="image/avif">
                     <source srcset="./media/hero-postit-granada.webp" type="image/webp">
-                    <img class="hero__image postit__granada" src="./media/hero-postit-granada.jpg" alt="postit imagen fruta granada">
+                    <img class="hero__image postit__granada medio" src="./media/hero-postit-granada.jpg" alt="postit imagen fruta granada">
                 </picture>
                 <picture>
                     <source srcset="./media/hero-postit-caravaggio.avif" type="image/avif">
                     <source srcset="./media/hero-postit-caravaggio.webp" type="image/webp">
-                    <img class="hero__image postit__caravaggio" src="./media/hero-postit-caravaggio.jpg" alt="postit retrato caravaggio">
+                    <img class="hero__image postit__caravaggio rapido" src="./media/hero-postit-caravaggio.jpg" alt="postit retrato caravaggio">
                 </picture>
-                <div class="hero__image postit__amarillo-romano">
+                <div class="hero__image postit__amarillo-romano medio">
                     <img src="./media/hero-postit-amarillo-romanos.svg" alt="Los romanos y el noble arte de no cocinar">
                 </div>
-                <div class="hero__image postit__negro-cosas">
+                <div class="hero__image postit__negro-cosas rapido">
                     <img src="./media/hero-postit-negro-saber.svg" alt="Cosas que no sabias que necesitabas saber">
                 </div>
                 <picture>
                     <source srcset="./media/hero-foto-senora.avif" type="image/avif">
                     <source srcset="./media/hero-foto-senora.webp" type="image/webp">
-                    <img class="hero__image foto-senor" src="./media/hero-foto-senora.jpg" alt="Retrato señora">
+                    <img class="hero__image foto-senor rapido" src="./media/hero-foto-senora.jpg" alt="Retrato señora">
                 </picture>
             </div>
         </div>
@@ -282,7 +283,7 @@
                 </div>
                 <div class="span-row span-row-random">
                     <span>ARCHIVO ALEATORIO</span>
-                    <button id="yellow_random-archive" class="btn btn-dark" title="Descubrir archivo aleatorio">DESCUBRIR</button>
+                    <button class="btn btn-dark archive-random" title="Descubrir archivo aleatorio">DESCUBRIR</button>
                     <span>AUTOR ? - ? - ???</span>
                 </div>
             </div>

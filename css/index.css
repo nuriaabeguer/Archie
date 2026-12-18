@@ -220,6 +220,15 @@ a.menu-link {
     transition: opacity 200ms;
 }
 
+button.menu-link {
+    font: var(--font-menu-link);
+    letter-spacing: .5rem;
+    text-align: justify;
+    opacity: 100%;
+
+    transition: opacity 200ms;
+}
+
 
 .uppercase {
     text-transform: uppercase;
@@ -370,6 +379,12 @@ label {
 }
 
 
+
+/********** ANIMACIONES **********/
+
+.lento, .medio, .rapido {
+    transition: transform 0.2s;
+}
 
 
 

@@ -1,13 +1,13 @@
 # ARCHIE
 
 Maquetación en HTML y CSS de **ARCHIE**, una revista de curiosidades, arte y dramas históricos ("datos innecesarios con los que ser insoportable").
-Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previamente en Figma.
+Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previamente en Figma, y ampliado en la PEC 05 con interacciones en JavaScript.
 
 ## Tecnologías
 
 - HTML5 semántico (`header`, `nav`, `main`, `section`, `article`, `footer`).
 - CSS propio en un único archivo (`css/index.css`), con variables CSS (`:root`), CSS anidado y nomenclatura BEM.
-- JavaScript mínimo (menú emergente), con `defer` y `addEventListener`.
+- JavaScript en archivos externos (`js/`), cargados con `defer`. Todas las interacciones se enlazan con `addEventListener`, sin JavaScript en línea en el HTML (`onclick`, etc.).
 - Tipografías: Overused Grotesk (local, en `fonts/`, formato `woff2`) e IBM Plex Mono (Google Fonts).
 - Iconos: [Remix Icon](https://remixicon.com/).
 - Imágenes en AVIF, WebP y JPG/PNG mediante `<picture>`, con `alt` y carga diferida (`loading="lazy"`).
@@ -23,7 +23,11 @@ Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previament
 ├── css/
 │   └── index.css
 ├── js/
-│   └── index.js
+│   ├── index.js        (menú emergente, en las 25 páginas)
+│   ├── random.js       (datos de los 22 archivos + archivo aleatorio, en las 25 páginas)
+│   ├── collection.js   (filtros de la colección, solo en collection.html)
+│   ├── silla.js        (silla giratoria, solo en silla.html)
+│   └── postits.js      (parallax del hero, solo en index.html)
 ├── fonts/
 │   └── overusedgrotesk-vf.woff2
 └── media/
@@ -63,26 +67,72 @@ Comparten la misma estructura: hero del artículo, bloques de texto con imágene
 - **Hero con collage** (`.hero`, `.hero__image`): composición de imágenes con posiciones absolutas, adaptada a móvil.
 - **Último archivo** (`.yellow`, `.span-row-random`): franja amarilla con el archivo destacado.
 - **Tarjeta informativa** (`.info__card`), **últimos archivos** (`.last`), **favoritos** (`.favorites__cards`, 1 columna en móvil, 2 en tablet y 3 en escritorio) y **archivo aleatorio**.
-- **Colección** (`.banner-small`, `.filtros`, `.archives`): banner, lista de filtros y rejilla de archivos.
+- **Colección** (`.banner-small`, `.filtros`, `.archives`): banner, lista de filtros y rejilla de archivos (las tarjetas se generan con JavaScript).
 - **About** (`.hero-about`, `.introduction`, `.investigation`, `.intereses`, `.philosophy`): secciones con rejillas que pasan a una columna en móvil.
 - **Artículos** (`.hero-archives`, `.big-hero-archives`, `.archive-blood`, `.archive-flex`, `.archive-grid`): hero del artículo y bloques de texto con imagen. En `.archive-flex`, la clase `.segundo` invierte el orden (imagen a la izquierda) solo a partir de 700 px, para que en móvil el texto quede siempre entre dos imágenes.
 - **Comentarios** (`.comments`), **footer** (`.footer`) y **formulario** de contacto (`.form`), con `label` asociados a cada campo.
 
-## Bloques interactivos (PEC 5)
+## Interacciones con JavaScript (PEC 05)
 
-Estos bloques dependen de JavaScript. En esta PEC dejo preparada la estructura HTML y los estilos, y los identifico en esta tabla para completarlos en la PEC 5.
+Todo el JavaScript está en archivos externos dentro de `js/`, cargados con `defer`, y se organiza con selección de elementos del DOM (`getElementById`, `querySelectorAll`), eventos (`click`, `scroll`, `mouseenter`, `mouseleave`) y manipulación de clases, atributos y estilos.
 
-| Bloque | Dónde | Qué se hará en la PEC 5 |
+| Interacción | Archivo | Páginas donde aparece |
 |---|---|---|
-| Filtros de la colección | `collection.html` (`.filtros`) | Ordenar y filtrar las tarjetas: más recientes, más antiguos y favoritos. |
-| Archivo aleatorio | `index.html` (botón DESCUBRIR de la sección `#random`) y enlace del menú y del footer | Llevar a un artículo elegido al azar. |
-| Archivo del día | Menú emergente y footer de las 25 páginas | Llevar al archivo del día. |
-| Me gusta / No me gusta | Los 22 artículos (`.comments__buttons`) | Contador de votos. |
-| Comentarios | Los 22 artículos (`.comments`) | Añadir y mostrar comentarios. |
-| Formulario de contacto | Footer de las 25 páginas (`#contacto`, con `action="#"`) | Validación y envío. |
-| Enlaces de Instagram, Tess y `??????` | Menú y footer (Instagram), `collection.html` (Tess y filtro `??????`) | Todavía llevan a `#`; se les dará destino más adelante. |
+| Menú emergente | `js/index.js` | Las 25 páginas |
+| Archivo aleatorio | `js/random.js` | Botón del menú en las 25 páginas; botón DESCUBRIR en `index.html` |
+| Filtros de la colección | `js/collection.js` | `collection.html` |
+| Silla giratoria | `js/silla.js` | `silla.html` |
+| Parallax del hero | `js/postits.js` | `index.html` |
 
-El único bloque interactivo ya funcional es el **menú emergente** (`#popup-menu`), que se abre y se cierra con `js/index.js` añadiendo y quitando la clase `.active`.
+### Menú emergente
+El botón **E** del header abre el menú (añade la clase `.active` a `#popup-menu`) y el botón de cerrar lo cierra (la quita). Con `querySelectorAll` y `forEach`, cada enlace del menú también lo cierra al pulsarlo, para que los enlaces que llevan a una sección de la misma página funcionen bien.
+
+### Archivo aleatorio
+`js/random.js` contiene el array `ARCHIVOS` con los 22 archivos. Cada archivo es un objeto con su número, su página, sus imágenes (normal y hover), sus textos alternativos, su título, su nombre y si es favorito. Los botones con la clase `.archive-random` (el del menú y el botón DESCUBRIR de la home) escuchan el `click`: se calcula una posición al azar entre 0 y el último elemento del array (`Math.random` y `Math.round`, limitada a la última posición) y se redirige a la página de ese archivo con `window.location.href`. La tarjeta de Tess no forma parte del array, así que nunca sale en el aleatorio. El enlace "Archivo aleatorio" del footer lleva a la sección `#random` de la home, donde está el botón.
+
+### Filtros de la colección
+Las tarjetas de `collection.html` ya no están escritas a mano en el HTML: se generan a partir del array `ARCHIVOS` con `forEach`, `createElement`, `innerHTML` y `appendChild`. Una función recibe una lista de archivos, vacía el contenedor y dibuja las tarjetas de esa lista. Cada filtro la llama con una lista distinta:
+
+- **Más recientes:** el array tal cual (del archivo 22 al 1).
+- **Más antiguos:** una copia invertida del array (`toReversed()`), sin modificar el original.
+- **Favoritos:** los archivos con `favorito: true` (con `filter`).
+- **??????:** vacía la lista y muestra solo la tarjeta de Tess.
+
+Al cargar la página se muestran los 22 archivos y la tarjeta de Tess al final.
+
+### Silla giratoria
+En `silla.html`, la foto de la silla cambia entre 6 vistas (perfil derecho, lateral derecho, trasero, lateral izquierdo, perfil izquierdo y frontal) para simular que gira. Un `setInterval` cambia la imagen cada pocos cientos de milisegundos: se actualiza el `src` de la `<img>` y el `srcset` de los dos `<source>` de `<picture>` (AVIF y WebP), para que el navegador cargue siempre el formato correcto. Al pasar el ratón por encima (`mouseenter`) se detiene con `clearInterval`, y al salir (`mouseleave`) se reanuda.
+
+### Parallax del hero
+En la home, las imágenes del hero tienen una de tres clases (`.lento`, `.medio` o `.rapido`). Con el evento `scroll`, cada grupo se desplaza en vertical (`translateY`) una fracción distinta del scroll, y esa diferencia de velocidad da sensación de profundidad. En CSS, una `transition` de 0,2 s suaviza el movimiento.
+
+```mermaid
+flowchart TD
+    subgraph Aleatorio
+        click["Clic en un botón .archive-random<br/>(menú o DESCUBRIR)"] --> pos["Posición al azar entre 0 y el último<br/>elemento de ARCHIVOS"]
+        pos --> go["window.location.href = ARCHIVOS[posición].pagina"]
+        go --> articulo["Se abre un archivo al azar"]
+    end
+
+    subgraph Filtros
+        recientes["MÁS RECIENTES"] --> dibujar["Vaciar la lista<br/>y dibujar tarjetas"]
+        antiguos["MÁS ANTIGUOS<br/>(copia invertida)"] --> dibujar
+        favoritos["FAVORITOS<br/>(filter favorito)"] --> dibujar
+        tessf["??????"] --> solotess["Vaciar la lista<br/>y dibujar solo Tess"]
+    end
+```
+
+## Bloques de la PEC 04 que dependían de JavaScript
+
+En la PEC 04 identifiqué varios bloques que necesitaban JavaScript. Estado en esta entrega:
+
+| Bloque | Dónde | Estado |
+|---|---|---|
+| Filtros de la colección | `collection.html` (`.filtros`) | **Terminado.** Más recientes, más antiguos, favoritos y `??????`. |
+| Archivo aleatorio | `index.html` (botón DESCUBRIR) y botón del menú | **Terminado.** Lleva a un artículo elegido al azar. |
+| Archivo del día | Menú emergente y footer de las 25 páginas | Enlace directo al archivo más reciente (`basura.html`), sin JavaScript. |
+
+He priorizado las interacciones que aportan más a la navegación y a la experiencia de la web (menú, filtros, archivo aleatorio, silla giratoria y parallax). La maquetación de la PEC 04 de los bloques no implementados se mantiene intacta.
 
 ## Cambios respecto al diseño
 
