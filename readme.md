@@ -132,7 +132,7 @@ En la PEC 04 identifiqué varios bloques que necesitaban JavaScript. Estado en e
 | Archivo aleatorio | `index.html` (botón DESCUBRIR) y botón del menú | **Terminado.** Lleva a un artículo elegido al azar. |
 | Archivo del día | Menú emergente y footer de las 25 páginas | Enlace directo al archivo más reciente (`basura.html`), sin JavaScript. |
 
-He priorizado las interacciones que aportan más a la navegación y a la experiencia de la web (menú, filtros, archivo aleatorio, silla giratoria y parallax). La maquetación de la PEC 04 de los bloques no implementados se mantiene intacta.
+He priorizado las interacciones que aportan más a la navegación y a la experiencia de la web (menú, filtros, archivo aleatorio, silla giratoria y parallax).
 
 ## Cambios respecto al diseño
 

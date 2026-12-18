@@ -7,16 +7,27 @@ const VELOCIDAD_RAPIDA = document.querySelectorAll('.rapido')
 
 window.addEventListener('scroll', () => {
     VELOCIDAD_LENTA.forEach((element) => {
-        lento = scrollY / 2
-        element.style.transform = `translateY(${lento}px)`
+        const LENTO = scrollY / 2
+        element.style.transform = `translateY(${LENTO}px)`
     })
     VELOCIDAD_MEDIA.forEach((element) => {
-        medio = scrollY / 3
+        const MEDIO = scrollY / 3
 
-        element.style.transform = `translateY(${medio}px)`
+        element.style.transform = `translateY(${MEDIO}px)`
     })
     VELOCIDAD_RAPIDA.forEach((element) => {
-        rapido = scrollY / 5
-        element.style.transform = `translateY(${rapido}px)`
+        const RAPIDO = scrollY / 5
+        element.style.transform = `translateY(${RAPIDO}px)`
     })
 })
+
+
+
+
+/*
+
+- Me quitan la inclinacion, que hago??
+- Parte de la rúbrica:
+    - Lightbox / Acordeón / Tabs: Has implementado los módulos como Lightbox / Acordeón / Tabs acorde al diseño
+
+*/
