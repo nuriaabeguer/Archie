@@ -11,12 +11,12 @@ const ARCHIVOS_FAV = ARCHIVOS.filter(archivo => archivo.favorito == true)
 
 let archivesContent = document.getElementById('posts-grid')
 
-FILTRO_RECIENTES.addEventListener('click', () => {createArvhivos(ARCHIVOS)})
-FILTRO_ANTIGUOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_OLD)})
-FILTRO_FAVORITOS.addEventListener('click', () => {createArvhivos(ARCHIVOS_FAV)})
+FILTRO_RECIENTES.addEventListener('click', () => {createArchivos(ARCHIVOS)})
+FILTRO_ANTIGUOS.addEventListener('click', () => {createArchivos(ARCHIVOS_OLD)})
+FILTRO_FAVORITOS.addEventListener('click', () => {createArchivos(ARCHIVOS_FAV)})
 
 
-function createArvhivos(array) {
+function createArchivos(array) {
     archivesContent.innerHTML = ''
     array.forEach((element) => {
         let archivo = document.createElement('li')
@@ -48,7 +48,7 @@ function createArvhivos(array) {
     })
 }
 
-createArvhivos(ARCHIVOS)
+createArchivos(ARCHIVOS)
 tess()
 
 function tess() {

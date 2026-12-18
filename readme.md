@@ -134,6 +134,8 @@ En la PEC 04 identifiqué varios bloques que necesitaban JavaScript. Estado en e
 
 He priorizado las interacciones que aportan más a la navegación y a la experiencia de la web (menú, filtros, archivo aleatorio, silla giratoria y parallax).
 
+Los enlaces de Instagram, los botones de Me gusta / No me gusta, los comentarios y el formulario de contacto no tienen interacción en esta entrega, por lo que no llevan a ninguna parte ni responden a ninguna acción.
+
 ## Cambios respecto al diseño
 
 La maquetación sigue la estructura, los colores, las tipografías y la composición del diseño de Figma, pero **no es 100 % fiel en los paddings, los espacios y los tamaños**. He preferido ajustarlos para conseguir un mejor comportamiento responsive en distintos dispositivos. Los cambios principales son:
