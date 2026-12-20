@@ -193,7 +193,7 @@ button.link {
         color: var(--color-green);
     }
 
-        &.btn--dark-small {
+    &.btn--dark-small {
         font: var(--font-link-small);
 
         background-color: var(--color-green);

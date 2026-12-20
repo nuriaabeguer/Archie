@@ -25,6 +25,7 @@ Proyecto de la PEC 04 (HTML y CSS), partiendo de un diseño realizado previament
 ├── js/
 │   ├── index.js        (menú emergente, en las 25 páginas)
 │   ├── random.js       (datos de los 22 archivos + archivo aleatorio, en las 25 páginas)
+│   ├── comments.js     (popup de Me gusta / No me gusta, en los 22 artículos)
 │   ├── collection.js   (filtros de la colección, solo en collection.html)
 │   ├── silla.js        (silla giratoria, solo en silla.html)
 │   └── postits.js      (parallax del hero, solo en index.html)
@@ -44,7 +45,7 @@ En total son **25 páginas**.
 | `about.html` | About Us: qué es ARCHIE, investigación, intereses y filosofía. |
 
 **Artículos (22):** `arbitro`, `basura`, `caravaggio`, `chandal`, `cleopatra`, `eiffel`, `emu`, `farolas`, `granada`, `helechos`, `manet`, `mosca`, `papa`, `perro`, `pink`, `plegables`, `purpura`, `romanos`, `silla`, `vater`, `veronesse` y `zendaya` (todas con extensión `.html`).
-Comparten la misma estructura: hero del artículo, bloques de texto con imágenes y post-its dentro de un `<article>`, comentarios, otros favoritos y footer con formulario. Cada una tiene su propio `title` y metadatos para compartir (Open Graph).
+Comparten la misma estructura: hero del artículo, bloques de texto con imágenes y post-its dentro de un `<article>`, comentarios con popup de valoración, otros favoritos y footer con formulario. Cada una tiene su propio `title` y metadatos para compartir (Open Graph).
 
 ## Componentes creados
 
@@ -69,8 +70,8 @@ Comparten la misma estructura: hero del artículo, bloques de texto con imágene
 - **Tarjeta informativa** (`.info__card`), **últimos archivos** (`.last`), **favoritos** (`.favorites__cards`, 1 columna en móvil, 2 en tablet y 3 en escritorio) y **archivo aleatorio**.
 - **Colección** (`.banner-small`, `.filtros`, `.archives`): banner, lista de filtros y rejilla de archivos (las tarjetas se generan con JavaScript).
 - **About** (`.hero-about`, `.introduction`, `.investigation`, `.intereses`, `.philosophy`): secciones con rejillas que pasan a una columna en móvil.
-- **Artículos** (`.hero-archives`, `.big-hero-archives`, `.archive-blood`, `.archive-flex`, `.archive-grid`): hero del artículo y bloques de texto con imagen. En `.archive-flex`, la clase `.segundo` invierte el orden (imagen a la izquierda) solo a partir de 700 px, para que en móvil el texto quede siempre entre dos imágenes.
-- **Comentarios** (`.comments`), **footer** (`.footer`) y **formulario** de contacto (`.form`), con `label` asociados a cada campo.
+- **Artículos** (`.hero-archives`, `.big-hero-archives`, `.archive-blood`, `.archive-flex`, `.archive-grid`): hero del artículo y bloques de texto con imagen. En `.archive-flex`, la clase `.siguiente` invierte el orden (imagen a la izquierda) solo a partir de 700 px, para que en móvil el texto quede siempre entre dos imágenes.
+- **Comentarios** (`.comments`, `.comments__vote`, `.comments__popup`), **footer** (`.footer`) y **formulario** de contacto (`.form`), con `label` asociados a cada campo.
 
 ## Interacciones con JavaScript (PEC 05)
 
@@ -80,6 +81,7 @@ Todo el JavaScript está en archivos externos dentro de `js/`, cargados con `def
 |---|---|---|
 | Menú emergente | `js/index.js` | Las 25 páginas |
 | Archivo aleatorio | `js/random.js` | Botón del menú en las 25 páginas; botón DESCUBRIR en `index.html` |
+| Popup de Me gusta / No me gusta | `js/comments.js` | Los 22 artículos |
 | Filtros de la colección | `js/collection.js` | `collection.html` |
 | Silla giratoria | `js/silla.js` | `silla.html` |
 | Parallax del hero | `js/postits.js` | `index.html` |
@@ -89,6 +91,9 @@ El botón **E** del header abre el menú (añade la clase `.active` a `#popup-me
 
 ### Archivo aleatorio
 `js/random.js` contiene el array `ARCHIVOS` con los 22 archivos. Cada archivo es un objeto con su número, su página, sus imágenes (normal y hover), sus textos alternativos, su título, su nombre y si es favorito. Los botones con la clase `.archive-random` (el del menú y el botón DESCUBRIR de la home) escuchan el `click`: se calcula una posición al azar entre 0 y el último elemento del array (`Math.random` y `Math.round`, limitada a la última posición) y se redirige a la página de ese archivo con `window.location.href`. La tarjeta de Tess no forma parte del array, así que nunca sale en el aleatorio. El enlace "Archivo aleatorio" del footer lleva a la sección `#random` de la home, donde está el botón.
+
+### Popup de Me gusta / No me gusta
+En cada artículo, los dos botones de valoración comparten la clase `.comments__vote`. Con `querySelectorAll` y `forEach` se escucha el `click` de ambos, y al pulsar cualquiera se añade la clase `.active` a `#comments__popup`, que muestra el mensaje "Gracias por darnos tu opinión" sobre un fondo difuminado. El botón de cerrar (`#comments__close-popup`) quita la clase `.active`. El popup solo agradece la opinión: no guarda los votos.
 
 ### Filtros de la colección
 Las tarjetas de `collection.html` ya no están escritas a mano en el HTML: se generan a partir del array `ARCHIVOS` con `forEach`, `createElement`, `innerHTML` y `appendChild`. Una función recibe una lista de archivos, vacía el contenedor y dibuja las tarjetas de esa lista. Cada filtro la llama con una lista distinta:
@@ -114,6 +119,11 @@ flowchart TD
         go --> articulo["Se abre un archivo al azar"]
     end
 
+    subgraph Popup
+        voto["Clic en ME GUSTA / NO ME GUSTA<br/>(.comments__vote)"] --> abrir["#comments__popup recibe .active"]
+        abrir --> cerrar["Clic en cerrar<br/>(se quita .active)"]
+    end
+
     subgraph Filtros
         recientes["MÁS RECIENTES"] --> dibujar["Vaciar la lista<br/>y dibujar tarjetas"]
         antiguos["MÁS ANTIGUOS<br/>(copia invertida)"] --> dibujar
@@ -130,11 +140,12 @@ En la PEC 04 identifiqué varios bloques que necesitaban JavaScript. Estado en e
 |---|---|---|
 | Filtros de la colección | `collection.html` (`.filtros`) | **Terminado.** Más recientes, más antiguos, favoritos y `??????`. |
 | Archivo aleatorio | `index.html` (botón DESCUBRIR) y botón del menú | **Terminado.** Lleva a un artículo elegido al azar. |
+| Botones Me gusta / No me gusta | Los 22 artículos (`.comments__vote`) | **Terminado.** Abren un popup de agradecimiento. |
 | Archivo del día | Menú emergente y footer de las 25 páginas | Enlace directo al archivo más reciente (`basura.html`), sin JavaScript. |
 
-He priorizado las interacciones que aportan más a la navegación y a la experiencia de la web (menú, filtros, archivo aleatorio, silla giratoria y parallax).
+He priorizado las interacciones que aportan más a la navegación y a la experiencia de la web (menú, filtros, archivo aleatorio, popup de valoración, silla giratoria y parallax).
 
-Los enlaces de Instagram, los botones de Me gusta / No me gusta, los comentarios y el formulario de contacto no tienen interacción en esta entrega, por lo que no llevan a ninguna parte ni responden a ninguna acción.
+Los enlaces de Instagram abren la cuenta en una pestaña nueva. Los botones de Me gusta / No me gusta no guardan los votos, los comentarios son texto fijo y el formulario de contacto no envía datos a ningún sitio en esta entrega.
 
 ## Cambios respecto al diseño
 
@@ -151,7 +162,7 @@ La maquetación sigue la estructura, los colores, las tipografías y la composic
 
 ## Navegación
 
-El header y el menú emergente, presentes en todas las páginas, llevan a Inicio, Colección y About Us. La colección enlaza a los 22 artículos, el inicio enlaza a 5 artículos destacados y todos los artículos enlazan a tres favoritos (Cleopatra, Emú y Helechos).
+El header y el menú emergente, presentes en todas las páginas, llevan a Inicio, Colección y About Us. La colección enlaza a los 22 artículos, el inicio enlaza a 5 artículos destacados y los artículos enlazan a otros favoritos (Cleopatra, Emú y Helechos).
 
 ```mermaid
 flowchart TD
@@ -181,4 +192,4 @@ flowchart TD
 
 ## Cómo ver el proyecto
 
-La web está publicada en https://archie-sigma-bay.vercel.app/. En local, al ser una web estática, basta con abrir `index.html` en el navegador, o usar la extensión Live Server de VS Code.
+La web está publicada en https://archie-sigma-bay.vercel.app/. En local, al ser una web estática, basta con abrir `index.html` en el navegador, o usar la extensión Live Preview de VS Code.

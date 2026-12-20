@@ -19,12 +19,3 @@ window.addEventListener('scroll', () => {
         element.style.transform = `translateY(${RAPIDO}px)`
     })
 })
-
-
-/*
-
-- Me quitan la inclinacion, que hago??
-- Parte de la rúbrica:
-    - Lightbox / Acordeón / Tabs: Has implementado los módulos como Lightbox / Acordeón / Tabs acorde al diseño
-
-*/
