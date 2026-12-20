@@ -58,7 +58,7 @@ Comparten la misma estructura: hero del artículo, bloques de texto con imágene
 - **Menú emergente** (`#popup-menu`, `.popup-menu__top`, `.popup-menu__nav`, `.menu-link`): pantalla completa con los enlaces principales y los secundarios (`.span-row`). Se abre y se cierra con JavaScript añadiendo y quitando la clase `.active`, y también se cierra al pulsar cualquiera de sus enlaces.
 
 ### Elementos reutilizables
-- **Botones** (`.btn`, `.btn-dark`, `.btn-light`, `.btn-dark-small`) y **enlaces** (`.link`), con estados `hover`, `active` y `focus-visible`.
+- **Botones** (`.btn`, `.btn--dark`, `.btn--light`, `.btn--dark-small`) y **enlaces** (`.link`), con estados `hover`, `active` y `focus-visible`.
 - **Títulos en "río"** (`.title-row`): palabras de un mismo título distribuidas en fila a lo ancho, que bajan de línea en pantallas pequeñas.
 - **Tarjetas con imagen y hover** (`.image__content--text`, `.image-hover`): al pasar el ratón aparece una segunda imagen (con filtro amarillo) y el título.
 - **Post-its** (`.postit__*`, `.postits__group`): imágenes en posición absoluta y ligeramente giradas, que dan el aspecto de collage.

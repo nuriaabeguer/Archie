@@ -10,6 +10,7 @@
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
     <script defer src="js/random.js"></script>
+    <script defer src="js/comments.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -73,7 +74,7 @@
         <section class="hero-archives section">
             <div class="hero-archives__block block">
                 <div class="span-row">
-                    <span>ARCHIVO Nº-22</span>
+                    <span>ARCHIVO Nº-17</span>
                     <span>AUTOR ??</span>
                 </div>
                 <div class="yellow__content">
@@ -161,7 +162,7 @@
                         <p>¿Y qué se comía exactamente? Pues los restos arqueológicos nos han permitido conocer algunas de las posibilidades. Se han encontrado evidencias de alimentos como cereales, legumbres, frutos secos, frutas y productos de origen animal. En Pompeya, por ejemplo, el análisis de los restos conservados en recipientes y desagües ha permitido identificar ingredientes y reconstruir parte de la alimentación de sus habitantes.</p>
                         <p>Uno de los descubrimientos más curiosos apareció en un thermopolium de Pompeya excavado en 2020. El establecimiento conservaba un mostrador decorado con pinturas de animales y restos de comida en sus recipientes. Entre ellos se identificaron ingredientes como cerdo, cabra, pescado y caracoles. Una especie de menú degustación romano que, sinceramente, no sabemos si pediríamos, pero desde luego tiene más personalidad que una ensalada triste de supermercado.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <img class="img-archive romanos-postit-ticket" src="./media/romanos-postit-ticket.svg" alt="Ticket ficticio de un termopolio" loading="lazy">
                     </div>
                 </div>
@@ -179,7 +180,7 @@
                         <p>Así que la próxima vez que pidamos comida para llevar porque nos da una pereza monumental cocinar, podemos consolarnos pensando que hace casi dos mil años alguien en Pompeya estaba haciendo exactamente lo mismo. Probablemente sin repartidor, sin notificaciones en el móvil y sin poder dejar una reseña de una estrella porque le habían puesto demasiadas aceitunas.</p>
                         <p>Aunque, conociendo a los romanos, seguro que también se quejaban del precio.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/romanos-mesa.avif" type="image/avif">
                             <source srcset="./media/romanos-mesa.webp" type="image/webp">
@@ -196,27 +197,34 @@
                 <div class="comments__heading">
                     <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <button class="btn btn--dark-small comments__vote" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</button>
+                        <button class="btn btn--dark-small comments__vote" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</button>
+
+                        <div id="comments__popup" class="comments__popup">
+                            <div class="comments__popup-content">
+                                <button id="comments__close-popup" class="comments__close-popup" title="Cerrar popup"><i class="ri-close-large-line"></i></button>
+                                <p>Gracias por darnos tu opinión.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="comments__comments">
-                    <div class="comments__comment">
+                <ul class="comments__comments">
+                    <li class="comments__comment">
                         <h4>Martina Soler</h4>
                         <p>No sabía que necesitaba leer esto hasta que lo he leído. Ahora tengo más preguntas que respuestas, pero al menos tengo criterio. O eso quiero creer.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Javier Andreu</h4>
                         <p>He entrado por curiosidad y he salido cuestionándome absolutamente todo. Gracias, Archie. Mi estabilidad mental os lo agradece (creo).</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Lucas Lopez</h4>
                         <p>Una lectura necesaria, aunque nadie la hubiera pedido. Como tantas cosas en esta vida, pero esta al menos tiene sentido del humor.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -230,7 +238,7 @@
                     <li>
                         <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
-                                <span>ARCHIVO Nº - 19</span>
+                                <span>ARCHIVO Nº - 18</span>
                                 <span>AUTOR ???</span>
                             </div>
                             <div class="image__content">
@@ -385,7 +393,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
+                    <button type="submit" class="btn btn--light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>

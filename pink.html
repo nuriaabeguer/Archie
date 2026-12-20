@@ -10,6 +10,7 @@
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
     <script defer src="js/random.js"></script>
+    <script defer src="js/comments.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -73,7 +74,7 @@
         <section class="hero-archives section">
             <div class="hero-archives__block block">
                 <div class="span-row">
-                    <span>ARCHIVO Nº-22</span>
+                    <span>ARCHIVO Nº-19</span>
                     <span>AUTOR ??</span>
                 </div>
                 <div class="yellow__content">
@@ -161,7 +162,7 @@
                         <p>En diciembre de 2016 lanzó Pinkest Pink, un pigmento rosa fluorescente que puso a la venta por internet con una condición bastante peculiar: no podía comprarlo Anish Kapoor, ni nadie que trabajase para él, ni nadie que tuviera intención de entregárselo. Para completar la operación, Semple añadió una declaración legal en la tienda online en la que el comprador tenía que confirmar que no era Kapoor. Básicamente, un control de acceso cromático.</p>
                         <p>La idea era una protesta contra la exclusividad del Vantablack, pero también una forma de demostrar lo ridículo que podía resultar apropiarse de algo tan aparentemente universal como un color. Y funcionó. El rosa empezó a venderse como churros y artistas de todo el mundo se sumaron a la iniciativa.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/pink-pinkest.avif" type="image/avif">
                             <source srcset="./media/pink-pinkest.webp" type="image/webp">
@@ -200,7 +201,7 @@
                         <p>Al final, lo que empezó como una discusión sobre quién podía utilizar una sustancia muy concreta terminó abriendo un debate bastante interesante sobre la propiedad intelectual, el acceso a los materiales artísticos y hasta dónde puede llegar la exclusividad en el mundo del arte.</p>
                         <p>Eso sí, nosotros nos quedamos con una pregunta: ¿qué necesidad había de llegar a este punto? Imaginaos que Picasso hubiera prohibido a todo el mundo utilizar el azul. O que alguien se hubiera apropiado del beige y ahora tuvieras que pedir autorización para pintar una pared del salón.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/pink-vs.avif" type="image/avif">
                             <source srcset="./media/pink-vs.webp" type="image/webp">
@@ -223,27 +224,34 @@
                 <div class="comments__heading">
                     <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <button class="btn btn--dark-small comments__vote" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</button>
+                        <button class="btn btn--dark-small comments__vote" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</button>
+
+                        <div id="comments__popup" class="comments__popup">
+                            <div class="comments__popup-content">
+                                <button id="comments__close-popup" class="comments__close-popup" title="Cerrar popup"><i class="ri-close-large-line"></i></button>
+                                <p>Gracias por darnos tu opinión.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="comments__comments">
-                    <div class="comments__comment">
+                <ul class="comments__comments">
+                    <li class="comments__comment">
                         <h4>Martina Soler</h4>
                         <p>No sabía que necesitaba leer esto hasta que lo he leído. Ahora tengo más preguntas que respuestas, pero al menos tengo criterio. O eso quiero creer.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Javier Andreu</h4>
                         <p>He entrado por curiosidad y he salido cuestionándome absolutamente todo. Gracias, Archie. Mi estabilidad mental os lo agradece (creo).</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Lucas Lopez</h4>
                         <p>Una lectura necesaria, aunque nadie la hubiera pedido. Como tantas cosas en esta vida, pero esta al menos tiene sentido del humor.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -257,7 +265,7 @@
                     <li>
                         <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
-                                <span>ARCHIVO Nº - 19</span>
+                                <span>ARCHIVO Nº - 18</span>
                                 <span>AUTOR ???</span>
                             </div>
                             <div class="image__content">
@@ -412,7 +420,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
+                    <button type="submit" class="btn btn--light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>

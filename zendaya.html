@@ -10,6 +10,7 @@
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
     <script defer src="js/random.js"></script>
+    <script defer src="js/comments.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -72,7 +73,7 @@
         <section class="hero-archives section">
             <div class="hero-archives__block block">
                 <div class="span-row">
-                    <span>ARCHIVO Nº-22</span>
+                    <span>ARCHIVO Nº-14</span>
                     <span>AUTOR ??</span>
                 </div>
                 <div class="yellow__content">
@@ -155,7 +156,7 @@
                         <p>Y es que aquí aparece un concepto interesante: la moda de archivo. En lugar de utilizar únicamente prendas recién salidas de una colección, se recuperan diseños históricos, piezas vintage y creaciones de grandes casas de moda que vuelven a adquirir protagonismo décadas después. Es una forma de conservar y reinterpretar la historia de la indumentaria. Vamos, que Zendaya no solo se viste: a veces parece que está haciendo una visita guiada por la historia de la moda, pero sin audioguía.</p>
                         <p>También está el llamado method dressing, que consiste en adaptar los estilismos de una promoción cinematográfica al universo de la película. Durante la promoción de Dune, por ejemplo, sus looks incorporaron referencias futuristas y elementos inspirados en la estética de la ciencia ficción. Para Challengers, en cambio, aparecieron referencias al tenis, los uniformes deportivos y una estética mucho más relacionada con el mundo de la película. Es decir, que mientras el resto vamos a una premiere con lo primero que encontramos limpio en el armario, ella va vestida como si el departamento de vestuario hubiese decidido no terminar nunca su jornada laboral.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/zendaya-dune-plata.avif" type="image/avif">
                             <source srcset="./media/zendaya-dune-plata.webp" type="image/webp">
@@ -195,7 +196,7 @@
                         <p>Pero si dentro de doscientos años alguien estudia la cultura visual de principios del siglo XXI, es bastante probable que encuentre unas cuantas fotografías suyas.</p>
                         <p>Y esperamos que para entonces alguien haya tenido la decencia de conservar el vestido de Mugler.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/zendaya-primer-plano.avif" type="image/avif">
                             <source srcset="./media/zendaya-primer-plano.webp" type="image/webp">
@@ -221,27 +222,34 @@
                 <div class="comments__heading">
                     <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <button class="btn btn--dark-small comments__vote" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</button>
+                        <button class="btn btn--dark-small comments__vote" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</button>
+
+                        <div id="comments__popup" class="comments__popup">
+                            <div class="comments__popup-content">
+                                <button id="comments__close-popup" class="comments__close-popup" title="Cerrar popup"><i class="ri-close-large-line"></i></button>
+                                <p>Gracias por darnos tu opinión.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="comments__comments">
-                    <div class="comments__comment">
+                <ul class="comments__comments">
+                    <li class="comments__comment">
                         <h4>Martina Soler</h4>
                         <p>No sabía que necesitaba leer esto hasta que lo he leído. Ahora tengo más preguntas que respuestas, pero al menos tengo criterio. O eso quiero creer.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Javier Andreu</h4>
                         <p>He entrado por curiosidad y he salido cuestionándome absolutamente todo. Gracias, Archie. Mi estabilidad mental os lo agradece (creo).</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Lucas Lopez</h4>
                         <p>Una lectura necesaria, aunque nadie la hubiera pedido. Como tantas cosas en esta vida, pero esta al menos tiene sentido del humor.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -255,7 +263,7 @@
                     <li>
                         <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
-                                <span>ARCHIVO Nº - 19</span>
+                                <span>ARCHIVO Nº - 18</span>
                                 <span>AUTOR ???</span>
                             </div>
                             <div class="image__content">
@@ -410,7 +418,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
+                    <button type="submit" class="btn btn--light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>

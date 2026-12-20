@@ -183,17 +183,17 @@ button.link {
 
     opacity: 100%;
 
-    &.btn-dark{
+    &.btn--dark{
         background-color: var(--color-green);
         color: var(--color-yellow); 
     }
     
-    &.btn-light{
+    &.btn--light{
         background-color: var(--color-yellow);
         color: var(--color-green);
     }
 
-        &.btn-dark-small {
+        &.btn--dark-small {
         font: var(--font-link-small);
 
         background-color: var(--color-green);
@@ -665,6 +665,7 @@ label {
 }
 
 .info__card {
+    min-width: 0;
     padding: var(--size-xxl);
 
     background-image: url(../media/home-fondo-info.jpg);
@@ -684,6 +685,14 @@ label {
 
     @media (max-width: 768px) {
         padding: var(--size-sm);
+
+        & h2 {
+            font-size: 1.5rem;
+        }
+
+        & p {
+            font-size: .875rem;
+        }
     }
 }
 
@@ -715,6 +724,12 @@ label {
     gap: var(--size-sm);
 }
 
+.last__link {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+}
+
 .last__card:nth-child(1) {
     grid-column: 1 / 2;
 
@@ -741,6 +756,11 @@ label {
 
 /********************** COLECCIÓN **********************/
 
+.collection {
+    overflow: hidden;
+
+}
+
 .collection__block {
     display: flex;
     justify-content: center;
@@ -760,6 +780,10 @@ label {
     gap: var(--size-xxl);
 
     box-shadow: var(--shadow);
+
+    @media (max-width: 768px) {
+        padding: var(--size-sm);
+    }
 }
 
 .collection__postit-title {
@@ -1432,7 +1456,7 @@ label {
     width: 9.375rem;
 }
 
-.segundo {
+.siguiente {
     @media (min-width: 700px) {
         order: -1;
     }
@@ -1653,7 +1677,7 @@ label {
     align-items: center;
     justify-content: center;
 
-    z-index: 5;
+    z-index: 10;
 
     &.active {
         display: flex;

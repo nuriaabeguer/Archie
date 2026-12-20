@@ -10,6 +10,7 @@
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
     <script defer src="js/random.js"></script>
+    <script defer src="js/comments.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -137,7 +138,7 @@
                     <div class="archive-flex__left">
                         <p>Para entender esta historia tenemos que viajar a California, finales de los noventa. Allí, Pamela Skaist-Levy y Gela Nash-Taylor fundaron Juicy Couture en 1997. La marca empezó vendiendo camisetas, pero en 2001 tuvo una idea que cambiaría el destino de los conjuntos deportivos para siempre: fabricar chándales de velour, un tejido de tacto aterciopelado, suave y con un brillo muy particular. No era exactamente el terciopelo tradicional, pero tenía ese aspecto lujoso que hacía pensar que una podía estar tirada en el sofá y, al mismo tiempo, pertenecer a una familia de millonarios.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/hilton-modelos.avif" type="image/avif">
                             <source srcset="./media/hilton-modelos.webp" type="image/webp">
@@ -172,7 +173,7 @@
                         <p>En España, mientras tanto, teníamos nuestro propio icono de la comodidad: el chándal gris de Chenoa. Que no era de terciopelo ni pretendía ser lujo, pero se convirtió en historia de la televisión después de que la cantante apareciera con él durante la famosa rueda de prensa de 2002. Aquel conjunto gris, asociado para siempre a uno de los momentos más comentados de la primera edición de Operación Triunfo, demostró que no hacen falta strass ni una cuenta bancaria millonaria para convertir un chándal en patrimonio cultural. Chenoa no necesitaba Juicy Couture. Chenoa tenía un chándal y una exclusiva que dar.</p>
                         <p>Con el paso de los años, la fiebre Juicy fue perdiendo fuerza. La crisis económica de 2008 y el cambio de tendencias hicieron que aquel maximalismo de colores pastel, logos gigantes y brilli-brilli empezara a parecer bastante pasado de vueltas. Pero la moda es cíclica y, como siempre, internet decidió que era hora de recuperarlo. La estética Y2K volvió, las celebrities desempolvaron sus conjuntos y el chándal de terciopelo regresó a las tiendas.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/hilton-chenoa.avif" type="image/avif">
                             <source srcset="./media/hilton-chenoa.webp" type="image/webp">
@@ -205,27 +206,34 @@
                 <div class="comments__heading">
                     <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <button class="btn btn--dark-small comments__vote" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</button>
+                        <button class="btn btn--dark-small comments__vote" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</button>
+
+                        <div id="comments__popup" class="comments__popup">
+                            <div class="comments__popup-content">
+                                <button id="comments__close-popup" class="comments__close-popup" title="Cerrar popup"><i class="ri-close-large-line"></i></button>
+                                <p>Gracias por darnos tu opinión.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="comments__comments">
-                    <div class="comments__comment">
+                <ul class="comments__comments">
+                    <li class="comments__comment">
                         <h4>Martina Soler</h4>
                         <p>No sabía que necesitaba leer esto hasta que lo he leído. Ahora tengo más preguntas que respuestas, pero al menos tengo criterio. O eso quiero creer.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Javier Andreu</h4>
                         <p>He entrado por curiosidad y he salido cuestionándome absolutamente todo. Gracias, Archie. Mi estabilidad mental os lo agradece (creo).</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Lucas Lopez</h4>
                         <p>Una lectura necesaria, aunque nadie la hubiera pedido. Como tantas cosas en esta vida, pero esta al menos tiene sentido del humor.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -239,7 +247,7 @@
                     <li>
                         <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
-                                <span>ARCHIVO Nº - 19</span>
+                                <span>ARCHIVO Nº - 18</span>
                                 <span>AUTOR ???</span>
                             </div>
                             <div class="image__content">
@@ -396,7 +404,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
+                    <button type="submit" class="btn btn--light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>

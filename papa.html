@@ -10,6 +10,7 @@
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
     <script defer src="js/random.js"></script>
+    <script defer src="js/comments.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -73,7 +74,7 @@
         <section class="hero-archives section">
             <div class="hero-archives__block block">
                 <div class="span-row">
-                    <span>ARCHIVO Nº-22</span>
+                    <span>ARCHIVO Nº-04</span>
                     <span>AUTOR ??</span>
                 </div>
                 <div class="yellow__content">
@@ -139,7 +140,7 @@
                         <p>Todo empezó con una pelea por el poder. Para entender por qué alguien consideró buena idea juzgar a un cadáver, tenemos que retroceder un poquito.</p>
                         <p>Estamos en el siglo IX, una época en la que Italia es un tablero de ajedrez político y los grandes poderes se disputan territorios, coronas y la influencia sobre el papado. Ser papa no consiste únicamente en dirigir la Iglesia: también significa tener una enorme capacidad para decidir quién obtiene legitimidad y quién puede reclamar el poder.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/papa-formoso.avif" type="image/avif">
                             <source srcset="./media/papa-formoso.webp" type="image/webp">
@@ -190,7 +191,7 @@
                         </ul>
                         <p>No sabemos qué dijo exactamente el diácono ni cuánto margen tuvo para defender a Formoso. Lo que sí sabemos es que el cadáver fue presentado en el tribunal y que el juicio se celebró. El procedimiento era real; la situación, digna de una película de humor negro.</p>
                     </div>
-                    <div class="archive-flex__right segundo"></div>
+                    <div class="archive-flex__right siguiente"></div>
                 </div>
             </section>
 
@@ -230,7 +231,7 @@
                         <p>Pero Esteban VI todavía no había terminado. Al poco tiempo, el cuerpo volvió a ser exhumado y arrojado al río Tíber. Porque, aparentemente, ni siquiera después de condenarlo, quitarle las vestiduras y mutilarlo había quedado suficientemente claro que el papa reinante no estaba contento con él.</p>
                         <p>Formoso había pasado de ocupar el trono de San Pedro a terminar en el fondo de un río. Una trayectoria profesional complicada, incluso para los estándares del siglo IX.</p>
                     </div>
-                    <div class="archive-flex__right segundo">
+                    <div class="archive-flex__right siguiente">
                         <picture>
                             <source srcset="./media/papa-puno.avif" type="image/avif">
                             <source srcset="./media/papa-puno.webp" type="image/webp">
@@ -267,7 +268,7 @@
                         <p>Todo para intentar borrar su legado y reforzar el poder de la facción rival.</p>
                         <p>Y nosotros que nos quejamos cuando nos llega una notificación administrativa un viernes por la tarde.</p>
                     </div>
-                    <div class="archive-flex__right segundo"></div>
+                    <div class="archive-flex__right siguiente"></div>
                 </div>
             </section>
 
@@ -285,27 +286,34 @@
                 <div class="comments__heading">
                     <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <button class="btn btn--dark-small comments__vote" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</button>
+                        <button class="btn btn--dark-small comments__vote" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</button>
+
+                        <div id="comments__popup" class="comments__popup">
+                            <div class="comments__popup-content">
+                                <button id="comments__close-popup" class="comments__close-popup" title="Cerrar popup"><i class="ri-close-large-line"></i></button>
+                                <p>Gracias por darnos tu opinión.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="comments__comments">
-                    <div class="comments__comment">
+                <ul class="comments__comments">
+                    <li class="comments__comment">
                         <h4>Martina Soler</h4>
                         <p>No sabía que necesitaba leer esto hasta que lo he leído. Ahora tengo más preguntas que respuestas, pero al menos tengo criterio. O eso quiero creer.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Javier Andreu</h4>
                         <p>He entrado por curiosidad y he salido cuestionándome absolutamente todo. Gracias, Archie. Mi estabilidad mental os lo agradece (creo).</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                    <div class="comments__comment">
+                    </li>
+                    <li class="comments__comment">
                         <h4>Lucas Lopez</h4>
                         <p>Una lectura necesaria, aunque nadie la hubiera pedido. Como tantas cosas en esta vida, pero esta al menos tiene sentido del humor.</p>
                         <span><i class="ri-thumb-up-line"></i>ME GUSTA</span>
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -319,7 +327,7 @@
                     <li>
                         <a class="favorites__card" href="cleopatra.html" title="Cleopatra y su traumático drama amorodo (y de estado)">
                             <div class="span-row">
-                                <span>ARCHIVO Nº - 19</span>
+                                <span>ARCHIVO Nº - 18</span>
                                 <span>AUTOR ???</span>
                             </div>
                             <div class="image__content">
@@ -474,7 +482,7 @@
                             <input id="source" name="source" type="url" placeholder="Fuente" required>
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-light" title="Enviar">ENVIAR</button>
+                    <button type="submit" class="btn btn--light" title="Enviar">ENVIAR</button>
                 </form>
             </div>
         </div>
