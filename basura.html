@@ -10,6 +10,7 @@
     <link rel="icon" href="./media/favicon.png">
     <script defer src="js/index.js"></script>
     <script defer src="js/random.js"></script>
+    <script defer src="js/comments.js"></script>
 
     <!-- META TAGS -->
     <!-- Primary Meta Tags -->
@@ -58,7 +59,7 @@
                         <li><a class="menu-link" href="about.html" title="Ir a About Us">04. ABOUT US</a></li>
                     </ul>
                     <ul class="span-row">
-                        <li><a class="span" href="#" title="Ir a Instagram" target="_blank">INSTAGRAM</a></li>
+                        <li><a class="span" href="https://www.instagram.com/accounts/login/" title="Ir a Instagram" target="_blank" rel="noreferrer">INSTAGRAM</a></li>
                         <li><a class="span" href="#contacto" title="Ir a contacto">¿ALGO QUE AÑADIR?</a></li>
                     </ul>
                 </div>
@@ -202,8 +203,15 @@
                 <div class="comments__heading">
                     <h3 class="heading-h4">COMENTARIOS</h3>
                     <div class="comments__buttons">
-                        <a class="btn btn-dark-small" href="#" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</a>
-                        <a class="btn btn-dark-small" href="#" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</a>
+                        <button class="btn btn-dark-small comments__vote" title="Me gusta"><i class="ri-thumb-up-line"></i>ME GUSTA</button>
+                        <button class="btn btn-dark-small comments__vote" title="No me gusta"><i class="ri-thumb-down-line"></i>NO ME GUSTA</button>
+
+                        <div id="comments__popup" class="comments__popup">
+                            <div class="comments__popup-content">
+                                <button id="comments__close-popup" class="comments__close-popup" title="Cerrar popup"><i class="ri-close-large-line"></i></button>
+                                <p>Gracias por darnos tu opinión.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="comments__comments">
@@ -352,7 +360,7 @@
                 </ul>
                 <ul class="footer__social">
                     <li><span>SÍGUENOS</span></li>
-                    <li><a href="#" title="Ir a Instagram" target="_blank">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
+                    <li><a href="https://www.instagram.com/accounts/login/" title="Ir a Instagram" target="_blank" rel="noreferrer">INSTAGRAM<i class="ri-arrow-right-up-line"></i></a></li>
                 </ul>
                 <a class="heading-h1 logo__footer" href="index.html" title="Ir a la home">ARCHIE</a>
             </div>

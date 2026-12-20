@@ -1,6 +1,3 @@
-
-
-
 const FILTRO_RECIENTES = document.getElementById('recientes')
 const FILTRO_ANTIGUOS = document.getElementById('antiguos')
 const FILTRO_FAVORITOS = document.getElementById('favoritos')
@@ -11,12 +8,16 @@ const ARCHIVOS_FAV = ARCHIVOS.filter(archivo => archivo.favorito == true)
 
 let archivesContent = document.getElementById('posts-grid')
 
-FILTRO_RECIENTES.addEventListener('click', () => {createArchivos(ARCHIVOS)})
-FILTRO_ANTIGUOS.addEventListener('click', () => {createArchivos(ARCHIVOS_OLD)})
-FILTRO_FAVORITOS.addEventListener('click', () => {createArchivos(ARCHIVOS_FAV)})
+FILTRO_RECIENTES.addEventListener('click', () => {createArchives(ARCHIVOS)})
+FILTRO_ANTIGUOS.addEventListener('click', () => {createArchives(ARCHIVOS_OLD)})
+FILTRO_FAVORITOS.addEventListener('click', () => {createArchives(ARCHIVOS_FAV)})
 
+FILTRO_TESS.addEventListener('click', () => {
+    archivesContent.innerHTML = ''
+    tess()
+})
 
-function createArchivos(array) {
+function createArchives(array) {
     archivesContent.innerHTML = ''
     array.forEach((element) => {
         let archivo = document.createElement('li')
@@ -48,7 +49,7 @@ function createArchivos(array) {
     })
 }
 
-createArchivos(ARCHIVOS)
+createArchives(ARCHIVOS)
 tess()
 
 function tess() {
@@ -58,7 +59,7 @@ function tess() {
     tess.classList.add('archives__content')
 
     tess.innerHTML = `
-        <a href="#" title="Tess" target="_blank">
+        <a href="https://tess-nine-psi.vercel.app/" title="Tess" target="_blank" rel="noreferrer">
             <picture class="picture">
                 <source srcset="./media/collection-tess.avif" type="image/avif">
                 <source srcset="./media/collection-tess.webp" type="image/webp">
@@ -73,8 +74,3 @@ function tess() {
     archivesContent.appendChild(tess)
 }
 
-
-FILTRO_TESS.addEventListener('click', () => {
-    archivesContent.innerHTML = ''
-    tess()
-})
