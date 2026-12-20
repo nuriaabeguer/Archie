@@ -479,7 +479,7 @@ label {
     width: 17.5rem;
     top: 0%;
     left: 18%;
-    transform: rotate(16.149deg);
+    rotate: 16.149deg;
     z-index: 2;
     box-shadow: none;
 }
@@ -488,7 +488,7 @@ label {
     width: 21.875rem;
     top: 10%;
     left: 35%;
-    transform: rotate(-2.746deg);
+    rotate: -2.746deg;
     z-index: 5;
 
     @media (max-width: 768px) {
@@ -502,7 +502,7 @@ label {
     width: 17.5rem;
     top: 5%;
     right: 20%;
-    transform: rotate(-22.99deg);
+    rotate: -22.99deg;
     z-index: 1;
 }
 
@@ -510,7 +510,7 @@ label {
     width: 17.5rem;
     top: 0%;
     right: 3%;
-    transform: rotate(-7.29deg);
+    rotate: -7.29deg;
     z-index: 0;
     box-shadow: none;
 }
@@ -526,7 +526,7 @@ label {
     width: 23.125rem;
     top: 43%;
     left: 23%;
-    transform: rotate(5.897deg);
+    rotate: 5.897deg;
     z-index: 3;
 
     @media (max-width: 768px) {
@@ -548,7 +548,7 @@ label {
     width: 16.25rem;
     top: 30%;
     right: 2%;
-    transform: rotate(5.867deg);
+    rotate: 5.867deg;
     z-index: 3;
 }
 
@@ -556,7 +556,7 @@ label {
     width: 10.625rem;
     top: 45%;
     left: 1%;
-    transform: rotate(-7.83deg);
+    rotate: -7.83deg;
     box-shadow: none;
     z-index: 3;
 }
@@ -565,7 +565,7 @@ label {
     width: 15.625rem;
     top: 60%;
     left: 9%;
-    transform: rotate(7.571deg);
+    rotate: 7.571deg;
     z-index: 0;
 }
 
@@ -580,7 +580,7 @@ label {
     width: 17.5rem;
     bottom: 13%;
     right: 30%;
-    transform: rotate(-10.534deg);
+    rotate: -10.534deg;
     z-index: 2;
     box-shadow: none;
 }
@@ -589,7 +589,7 @@ label {
     width: 17.5rem;
     bottom: 9%;
     right: 12%;
-    transform: rotate(12.013deg);
+    rotate: 12.013deg;
     z-index: 1;
     box-shadow: none;
 }
