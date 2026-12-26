@@ -7,14 +7,14 @@ const IMAGES = [
     'silla-frontal'
 ]
 
-let currentImage = 0
-let animInterval
-
 const TIMER = 400
 
 const IMAGEN_ROTATIVA_PNG = document.getElementById('imagen-rotativa-png')
 const IMAGEN_ROTATIVA_WEBP = document.getElementById('imagen-rotativa-webp')
 const IMAGEN_ROTATIVA_AVIF = document.getElementById('imagen-rotativa-avif')
+
+let currentImage = 0
+let animInterval
 
 function changeImage () {
     setTimeout(() => {
