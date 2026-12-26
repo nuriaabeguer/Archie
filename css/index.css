@@ -479,7 +479,7 @@ label {
     width: 17.5rem;
     top: 0%;
     left: 18%;
-    rotate: 16.149deg;
+    rotate: 16.149deg; /* Solución que encontre en MDN para que el JS no rompa las rotaciones de las imagenes*/
     z-index: 2;
     box-shadow: none;
 }
@@ -1665,7 +1665,7 @@ label {
 
 .comments__popup {
     background-color: var(--color-overlay);
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px); /* Encotre está propiedad en MDN para desenfocar el fondo que quedad etras del PupUp*/
 
     position: fixed;
     top: 0;
