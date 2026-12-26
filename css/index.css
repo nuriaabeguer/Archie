@@ -1665,7 +1665,7 @@ label {
 
 .comments__popup {
     background-color: var(--color-overlay);
-    backdrop-filter: blur(5px); /* Encotre está propiedad en MDN para desenfocar el fondo que quedad etras del PupUp*/
+    backdrop-filter: blur(5px); /* Encotre está propiedad en MDN para desenfocar el fondo que queda detrás del popup*/
 
     position: fixed;
     top: 0;
